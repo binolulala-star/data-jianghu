@@ -1,0 +1,439 @@
+{
+ "battles": {
+  "clone": {
+   "boss": "boss_clone",
+   "boss_fade_per_turn": 0.18,
+   "fallback_cards": true,
+   "hand_size": 4,
+   "scene_id": "3-5",
+   "shuffle_cards": true,
+   "support": true,
+   "turns": [
+    {
+     "correct": "t_seal",
+     "distractors": [
+      "d_combine",
+      "c_index",
+      "x_again"
+     ],
+     "hint": "論述說「詳細」，但沒說「出處」在哪裡。",
+     "line": "我的答案又長又詳細，所以一定對！",
+     "result": "出處印一壓：整段答案，一頁出處都對不上。",
+     "wrong": [
+      {
+       "speaker": "narrator",
+       "text": "谷民們點點頭：「說得這麼詳細，應該是真的吧？」",
+       "type": "say"
+      }
+     ]
+    },
+    {
+     "correct": "m_precision",
+     "distractors": [
+      "r_page",
+      "s_source",
+      "s_filter"
+     ],
+     "hint": "找得「多」，和找得「準」，是兩回事。",
+     "line": "我把全谷的書都讀了，找得最多！",
+     "result": "一千本裡只有三本有用。找得多，不等於找得準。",
+     "wrong": [
+      {
+       "cast": [
+        "xiaowang",
+        {
+         "fx": "purple",
+         "id": "boss_clone"
+        },
+        "puppet",
+        "shensuanzi"
+       ],
+       "type": "fx"
+      },
+      {
+       "speaker": "narrator",
+       "text": "塔裡多冒出一隻失控木偶，嘎吱嘎吱地揮著手。",
+       "type": "say"
+      }
+     ]
+    },
+    {
+     "correct": "r_ranger",
+     "distractors": [
+      "r_page",
+      "r_link",
+      "d_cond"
+     ],
+     "hint": "複雜的問題，要查好幾次、邊查邊判斷。",
+     "line": "這題很複雜，我一步就能答完！",
+     "result": "遊俠一路查、一路修正，分身那一步答案漏掉的三件事，全被找了出來。",
+     "wrong": [
+      {
+       "speaker": "narrator",
+       "text": "錯誤的答案傳到谷裡，大水車又停了一下。",
+       "type": "say"
+      }
+     ]
+    },
+    {
+     "correct": "a_rules",
+     "distractors": [
+      "t_skills",
+      "t_mcp",
+      "s_scene"
+     ],
+     "hint": "能做什麼、做到哪、交出什麼，要先說清楚。",
+     "line": "Agent 想做什麼都可以！",
+     "result": "三條規矩一亮，失控木偶全都停下手腳。",
+     "wrong": [
+      {
+       "speaker": "narrator",
+       "text": "一隻失控木偶衝下塔，闖進了藏經閣。",
+       "type": "say"
+      }
+     ]
+    },
+    {
+     "correct": "y_verify",
+     "distractors": [
+      "t_seal",
+      "l_verify",
+      "l_context"
+     ],
+     "hint": "附上出處還不夠，要一句一句驗。",
+     "line": "就算錯一句，其他句子都對啊！",
+     "result": "道姑的筆一句句掃過：錯的那句被挑出來，分身的整段話跟著崩塌。",
+     "wrong": [
+      {
+       "speaker": "boss_clone",
+       "text": "哈哈！附了出處又怎樣？錯的那句還在裡面！",
+       "type": "say"
+      }
+     ]
+    }
+   ],
+   "version": 2
+  },
+  "heart": {
+   "boss": "boss_heart",
+   "boss_fade_per_turn": 0.13,
+   "fallback_cards": true,
+   "hand_size": 4,
+   "scene_id": "4-4",
+   "shuffle_cards": true,
+   "support": true,
+   "turns": [
+    {
+     "correct": "t_seal",
+     "distractors": [
+      "g_clear",
+      "m_precision",
+      "l_context"
+     ],
+     "hint": "流暢不等於有依據：要的是出處。",
+     "line": "我說得這麼流暢，誰會懷疑？",
+     "result": "出處印一壓，流暢的句子一句也對不上原卷。",
+     "shadow": "boss_mist",
+     "shadow_from": "序章",
+     "wrong": [
+      {
+       "speaker": "narrator",
+       "text": "看台上的人點點頭：「說得這麼順，應該是真的吧？」",
+       "type": "say"
+      }
+     ]
+    },
+    {
+     "correct": "k_matrix",
+     "distractors": [
+      "r_ranger",
+      "g_access",
+      "s_filter"
+     ],
+     "hint": "不是全部一起做，要先排先後。",
+     "line": "萬事都值得做，全部一起來！",
+     "result": "影響力和可行性一排，真正該先做的只有一件。",
+     "shadow": "boss_chart",
+     "shadow_from": "第一章",
+     "wrong": [
+      {
+       "speaker": "narrator",
+       "text": "六件事同時開工，沒有一件做完。",
+       "type": "say"
+      }
+     ]
+    },
+    {
+     "correct": "s_authority",
+     "distractors": [
+      "g_trace",
+      "y_verify",
+      "r_link"
+     ],
+     "hint": "一項資料，只認一個權威來源。",
+     "line": "兩個版本都對，你選不出來！",
+     "result": "一項資料只認一個權威來源，雙生妖合而為一。",
+     "shadow": "boss_twin",
+     "shadow_from": "第二章",
+     "wrong": [
+      {
+       "speaker": "narrator",
+       "text": "神算子今天說 350、明天說 280，鐵心聽得一頭霧水。",
+       "type": "say"
+      }
+     ]
+    },
+    {
+     "correct": "k_four",
+     "distractors": [
+      "r_page",
+      "t_seal",
+      "g_manage"
+     ],
+     "hint": "複雜的題目，要一步一步來：定任務、取證據、組應用、驗成果。",
+     "line": "這題很複雜，我一步答完！",
+     "result": "定任務、取證據、組應用、驗成果：一步就答完的答案，漏掉的三件事全被找出來。",
+     "shadow": "boss_clone",
+     "shadow_from": "第三章",
+     "wrong": [
+      {
+       "speaker": "narrator",
+       "text": "一步就答完的答案，漏掉了維修單。",
+       "type": "say"
+      }
+     ]
+    },
+    {
+     "correct": "g_apply",
+     "distractors": [
+      "g_trace",
+      "g_clear",
+      "l_context"
+     ],
+     "hint": "改好還不夠，舊版要停用、要通知所有用過的人。",
+     "line": "經書改了也沒人知道，舊的照樣流傳！",
+     "result": "舊版停用、各派接到通知，殘影無處可藏。",
+     "shadow": "boss_heart",
+     "shadow_from": "終章・紫色殘影",
+     "wrong": [
+      {
+       "speaker": "narrator",
+       "text": "崆峒派還在練第四版，又摔了一次。",
+       "type": "say"
+      }
+     ]
+    },
+    {
+     "correct": "g_manage",
+     "distractors": [
+      "g_access",
+      "a_rules",
+      "s_authority"
+     ],
+     "hint": "每一部都要有人掛名負責。",
+     "line": "萬部經書，總有一部沒人管！",
+     "result": "每部真經都有人掛名負責，心魔找不到縫隙。",
+     "shadow": "boss_heart",
+     "shadow_from": "終章",
+     "wrong": [
+      {
+       "speaker": "narrator",
+       "text": "一部沒人管的經書悄悄改了一個字，誰也沒發現。",
+       "type": "say"
+      }
+     ]
+    }
+   ],
+   "version": 2
+  },
+  "mist": {
+   "boss": "boss_mist",
+   "boss_fade_per_turn": 0.3,
+   "scene_id": "1-4",
+   "shuffle_cards": true,
+   "time_limit": null,
+   "turns": [
+    {
+     "cards": [
+      {
+       "correct": true,
+       "desc": "替書補上書名和主題",
+       "id": "c_title",
+       "name": "書名標籤",
+       "result": "書頁上浮現書名，書恢復了身分！"
+      },
+      {
+       "correct": false,
+       "desc": "把沒名字的書全部燒掉",
+       "id": "c_burn",
+       "name": "燒書令",
+       "result": "書頁燃起火光……書院的可信度下降了。"
+      }
+     ],
+     "line": "這本書沒有名字，所以它沒有價值，燒了吧！",
+     "retry_hint": "妖怪說「沒有名字就沒有價值」。書本身沒壞，它缺的是什麼？"
+    },
+    {
+     "cards": [
+      {
+       "correct": true,
+       "desc": "標註作者、版本和日期",
+       "id": "c_author",
+       "name": "作者與日期籤",
+       "result": "作者和日期一一浮現，這本書可以判斷能不能用了！"
+      },
+      {
+       "correct": false,
+       "desc": "讓神算子推測年份",
+       "id": "c_guess",
+       "name": "神算子猜一下",
+       "result": "神算子：「這本嘛……三百年前寫的！不對，五百年！」（毫無根據）"
+      }
+     ],
+     "line": "就算有書名，也不知道是誰寫的、哪一年寫的、還能不能用！",
+     "retry_hint": "這次質疑的是誰寫的、哪一年寫的、還能不能用。哪張卡補得上這些？"
+    },
+    {
+     "cards": [
+      {
+       "correct": true,
+       "desc": "依主題和用途建立目錄",
+       "id": "c_catalog",
+       "name": "書院目錄",
+       "result": "目錄成形，迷霧散去！"
+      },
+      {
+       "correct": false,
+       "desc": "把更多書堆進書院",
+       "id": "c_more",
+       "name": "再多搬一些書",
+       "result": "書堆得更高，霧更濃了……"
+      }
+     ],
+     "line": "書這麼多，你們永遠找不到想要的那一本！",
+     "retry_hint": "問題不在某一本書，而是書太多、找不到。"
+    }
+   ]
+  },
+  "twin2": {
+   "boss": "boss_twin",
+   "boss_fade_per_turn": 0.18,
+   "fallback_cards": true,
+   "hand_size": 4,
+   "scene_id": "2-5",
+   "shuffle_cards": true,
+   "time_limit": null,
+   "turns": [
+    {
+     "correct": "s_authority",
+     "distractors": [
+      "x_average",
+      "x_bignum",
+      "s_quality"
+     ],
+     "line": "350 刻火！白紙黑字寫著！",
+     "result": "試火場核准的試火錄，才是權威來源。宣傳單上的 350 化成了紙灰。",
+     "retry_hint": "白紙黑字不等於可信。這卷是從哪裡來的？",
+     "wrong": [
+      {
+       "speaker": "shensuanzi",
+       "text": "（點頭）白紙黑字……好像也有道理？",
+       "type": "say"
+      }
+     ]
+    },
+    {
+     "correct": "c_basis",
+     "distractors": [
+      "s_authority",
+      "s_filter",
+      "x_average"
+     ],
+     "line": "200 刻火！這卷也是試火場的！",
+     "result": "出處印一亮：這卷是天元元年的舊式玄鐵甲試火錄。同樣出自試火場，版本和適用對象都不同。",
+     "retry_hint": "數字不一樣，也許是條件不一樣。看看兩卷各是在什麼情況下測的。",
+     "wrong": [
+      {
+       "actor": "boss_twin",
+       "add": "split3",
+       "type": "fx"
+      },
+      {
+       "speaker": "narrator",
+       "text": "雙生妖長出第三個頭，三張嘴同時報出三個數字。",
+       "type": "say"
+      }
+     ]
+    },
+    {
+     "correct": "i_gappage",
+     "distractors": [
+      "x_ssz",
+      "x_skip",
+      "s_meta"
+     ],
+     "line": "缺頁的地方寫著「可耐千刻火」！",
+     "result": "老匠人的手抄攤開：第三個時辰起，內襯焦化。哪有什麼千刻火。",
+     "retry_hint": "這句話正好落在缺頁裡。缺頁上寫了什麼，有誰真的看過？",
+     "ssz_card_triggers_hallucination": true,
+     "wrong": [
+      {
+       "actor": "shensuanzi",
+       "add": "purple",
+       "type": "fx"
+      },
+      {
+       "speaker": "shensuanzi",
+       "text": "（羅盤飛轉）千刻火……聽起來很合理啊……",
+       "type": "say"
+      },
+      {
+       "actor": "shensuanzi",
+       "remove": "purple",
+       "type": "fx"
+      }
+     ]
+    },
+    {
+     "correct": "d_define",
+     "distractors": [
+      "l_context",
+      "c_index",
+      "x_bignum"
+     ],
+     "line": "火候三級就是三百刻火！",
+     "no_repenalty_for_cleared_turns": true,
+     "on_wrong_goto_turn": 3,
+     "result": "對照表一亮：火候三級是 260～290 刻火，不是 300。",
+     "retry_hint": "「火候三級」到底是多少？先查清楚定義。",
+     "wrong": [
+      {
+       "speaker": "narrator",
+       "text": "推理鏈「喀」地斷了一節。小王只好回到上一回合，重新接起來。",
+       "type": "say"
+      }
+     ]
+    },
+    {
+     "correct": "d_combine",
+     "distractors": [
+      "x_yes",
+      "x_no",
+      "c_link"
+     ],
+     "line": "答案只有「能」或「不能」！",
+     "result": "四條事實排成一列，事實和推論分得清清楚楚：可以通過，但沒有安全餘裕。",
+     "retry_hint": "真正的答案常常帶著條件。把幾份證據合起來看。",
+     "wrong": [
+      {
+       "speaker": "boss_twin",
+       "text": "看吧，你也只能二選一！",
+       "type": "say"
+      }
+     ]
+    }
+   ],
+   "version": 2
+  }
+ }
+}

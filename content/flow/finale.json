@@ -1,0 +1,96 @@
+{
+ "chapter_label": "出師試煉",
+ "nodes": [
+  {
+   "bg": "inn",
+   "cast": [
+    "xiaowang",
+    "yunsou",
+    "shensuanzi"
+   ],
+   "id": "4-6",
+   "type": "scene"
+  },
+  {
+   "speaker": "yunsou",
+   "text": "（擺出十二枚新竹籤）入門那天，你抽過一次竹籤。今天再抽一次，看看你這一路學到了什麼。",
+   "type": "say"
+  },
+  {
+   "set": "posttest",
+   "type": "quiz"
+  },
+  {
+   "type": "prepost"
+  },
+  {
+   "type": "ending_eval"
+  },
+  {
+   "type": "ending_play"
+  },
+  {
+   "bg": "farewell",
+   "cast": [
+    "xiaowang",
+    "yunsou",
+    "shensuanzi"
+   ],
+   "id": "4-7",
+   "type": "scene"
+  },
+  {
+   "speaker": "yunsou",
+   "text": "真經做好了，江湖的事還沒完。把你學的帶回去，一部一部，從最卡的那一件開始。",
+   "type": "say"
+  },
+  {
+   "speaker": "yunsou",
+   "text": "臨走前，把你自己工作上最卡的一件事，照這一路學的寫下來。這張場景卡，就是你下山後的第一招。",
+   "type": "say"
+  },
+  {
+   "id": "4-7-work",
+   "type": "workcard"
+  },
+  {
+   "speaker": "shensuanzi",
+   "text": "（握著口袋裡的光點）這一次，我會先說出處。",
+   "type": "say"
+  },
+  {
+   "speaker": "narrator",
+   "text": "小王背起行囊，走下青石鎮的石階。身後，客棧的燈一盞一盞亮了起來。",
+   "type": "say"
+  },
+  {
+   "speaker": "narrator",
+   "text": "一個月後，青石鎮的鐵匠鋪，三年來第一次升起了爐火。",
+   "type": "say"
+  },
+  {
+   "cast": [
+    "xiaowang",
+    "shifu",
+    "shensuanzi"
+   ],
+   "type": "fx"
+  },
+  {
+   "speaker": "shifu",
+   "text": "（捧著真經，一句一句對著出處翻）……這一回，每一句都查得到。",
+   "type": "say"
+  },
+  {
+   "speaker": "xiaowang",
+   "text": "師父，開爐吧。",
+   "type": "say"
+  },
+  {
+   "type": "credits"
+  },
+  {
+   "type": "certificate"
+  }
+ ]
+}

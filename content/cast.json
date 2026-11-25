@@ -1,0 +1,249 @@
+{
+ "characters": {
+  "acai": {
+   "face": "👩‍🎨",
+   "name": "阿彩",
+   "role": "NPC"
+  },
+  "aqing": {
+   "face": "👧",
+   "name": "阿青",
+   "role": "流雲派弟子"
+  },
+  "asong": {
+   "face": "👦",
+   "name": "阿松",
+   "role": "流雲派弟子"
+  },
+  "azhu": {
+   "face": "🧑",
+   "name": "阿竹",
+   "role": "流雲派弟子"
+  },
+  "boss_chart": {
+   "face": "📈",
+   "name": "圖表封印妖",
+   "pain": "pain1",
+   "role": "妖怪"
+  },
+  "boss_clone": {
+   "face": "🕶️",
+   "name": "假神算子",
+   "role": "幻覺心魔分身"
+  },
+  "boss_ghost": {
+   "face": "👻",
+   "name": "獨門心法鬼",
+   "pain": "pain4",
+   "role": "妖怪"
+  },
+  "boss_heart": {
+   "face": "👁️",
+   "name": "幻覺心魔",
+   "role": "妖怪・幻覺心魔本尊"
+  },
+  "boss_mist": {
+   "face": "🌫️",
+   "name": "無名迷霧妖",
+   "pain": "pain3",
+   "role": "小Boss"
+  },
+  "boss_twin": {
+   "face": "🐍",
+   "name": "矛盾雙生妖",
+   "pain": "pain2",
+   "role": "妖怪"
+  },
+  "cai": {
+   "face": "✂️",
+   "name": "書匠阿裁",
+   "role": "書匠坊"
+  },
+  "cangjing": {
+   "face": "📚",
+   "name": "藏經閣主",
+   "role": "存派掌門"
+  },
+  "chief": {
+   "face": "👨‍🦳",
+   "name": "村長",
+   "role": "NPC"
+  },
+  "cook": {
+   "face": "👩‍🍳",
+   "name": "伙房大嬸",
+   "role": "NPC"
+  },
+  "danlu": {
+   "face": "🧙",
+   "name": "丹爐老人",
+   "role": "煉派掌門"
+  },
+  "daogu": {
+   "face": "🧘",
+   "name": "驗證道姑",
+   "role": "Agent 隊友"
+  },
+  "fuzi": {
+   "face": "🧓",
+   "name": "夫子",
+   "role": "NPC"
+  },
+  "heart_voice": {
+   "face": "",
+   "name": "？？？",
+   "role": "遠方傳來的聲音"
+  },
+  "innkeeper": {
+   "face": "🧔",
+   "name": "客棧老闆",
+   "role": "NPC"
+  },
+  "jianke": {
+   "face": "🗡️",
+   "name": "比對劍客",
+   "role": "Agent 隊友"
+  },
+  "laojiang": {
+   "face": "👴",
+   "name": "老匠人",
+   "role": "NPC"
+  },
+  "lulu": {
+   "face": "👴",
+   "name": "老轆",
+   "role": "水車匠"
+  },
+  "master": {
+   "face": "🧑‍🦳",
+   "name": "老師傅",
+   "role": "NPC"
+  },
+  "mohen": {
+   "face": "🧔",
+   "name": "墨衡",
+   "role": "百工谷主・用派掌門"
+  },
+  "narrator": {
+   "face": "📜",
+   "name": "旁白",
+   "role": "system"
+  },
+  "popo": {
+   "face": "👵",
+   "name": "拾遺婆婆",
+   "role": "收派掌門"
+  },
+  "puppet": {
+   "face": "🪆",
+   "name": "失控木偶",
+   "role": "機關"
+  },
+  "shensuanzi": {
+   "face": "🕶️",
+   "name": "神算子",
+   "role": "隊友（AI）"
+  },
+  "shifu": {
+   "face": "",
+   "name": "師父",
+   "role": "青石鎮鐵匠"
+  },
+  "shuoshu": {
+   "face": "📜",
+   "name": "說書人",
+   "role": "NPC・茶棚說書"
+  },
+  "smith_a": {
+   "face": "👨‍🏭",
+   "name": "鐵匠甲",
+   "role": "NPC"
+  },
+  "smith_b": {
+   "face": "🧑‍🏭",
+   "name": "鐵匠乙",
+   "role": "NPC"
+  },
+  "suo": {
+   "face": "👩",
+   "name": "阿梭",
+   "role": "織坊"
+  },
+  "system": {
+   "face": "⚙️",
+   "name": "系統",
+   "role": "system"
+  },
+  "tao": {
+   "face": "🧑",
+   "name": "阿陶",
+   "role": "窯場"
+  },
+  "tiexin": {
+   "face": "🧔",
+   "name": "鐵心",
+   "role": "鑄劍山莊莊主"
+  },
+  "tongyi": {
+   "face": "🧑‍🏫",
+   "name": "通譯先生",
+   "role": "懂派掌門"
+  },
+  "tongzi": {
+   "face": "🧒",
+   "name": "檢索童子",
+   "role": "Agent 隊友"
+  },
+  "villager": {
+   "face": "🧑‍🌾",
+   "name": "村民",
+   "role": "NPC"
+  },
+  "xiaowang": {
+   "face": "🧑",
+   "name": "小王",
+   "role": "主角"
+  },
+  "yue": {
+   "face": "🧔",
+   "name": "岳衡山",
+   "role": "武林盟主"
+  },
+  "yunsou": {
+   "face": "👴",
+   "name": "雲叟",
+   "role": "導師"
+  }
+ },
+ "backgrounds": {
+  "academy": "南區書院",
+  "armory": "兵器庫",
+  "cangjing": "藏經閣",
+  "clouds": "雲海與藏經塔（過場）",
+  "danlu": "丹爐坊",
+  "dusk": "村口黃昏",
+  "farewell": "山路道別",
+  "gate": "鑄劍山莊大門",
+  "gu_gate": "百工谷入口",
+  "hall": "山莊大廳",
+  "inn": "青石鎮客棧",
+  "kitchen": "山莊伙房",
+  "laojiang": "老匠人工坊",
+  "lunjian": "論劍峰・武林大會",
+  "lunjian_night": "論劍台・暗夜",
+  "master": "北區老師傅宅",
+  "painter": "東區畫坊",
+  "sancha": "三條尋經道",
+  "shufang": "書匠坊",
+  "side_hall": "藏經閣偏廳",
+  "smithy": "西區鐵匠鋪",
+  "square": "村中廣場",
+  "sunset": "夕陽下的百工谷",
+  "tower": "機關塔頂",
+  "village": "四方村全景",
+  "wanjuan": "萬卷窟",
+  "wanjuan_deep": "萬卷窟深處",
+  "wheel": "工坊廣場・大水車",
+  "yiyan": "譯言堂"
+ }
+}

@@ -1,0 +1,2150 @@
+{
+ "meta": {
+  "title": "數據江湖：可信真經傳",
+  "build": "M1",
+  "version": "1.4",
+  "updated": "2026-11-25",
+  "scope": [
+   "prologue",
+   "ch1",
+   "pretest"
+  ],
+  "est_minutes": 39,
+  "language": "zh-Hant",
+  "notes": [
+   "人物、地名、產品和數值全部虛構，NPC 不影射真實部門",
+   "v1.1：1-6 選題陣法後取得「選題陣法卡」（開發規格書 4.5）",
+   "v1.1：可行性 8 個面向定名（課程名稱、武俠別名、白話說明）",
+   "v1.4：依 Day1 加強第一章：六迷思快問快答、說書三舊案、畫坊單位連鎖錯、同卷自相矛盾、POKT 病根分門（計分）、求救信改痛點公式、逐項達標、四階境界、六派地圖"
+  ]
+ },
+ "rules": {
+  "credibility_start": 100,
+  "mistake_penalty": 5,
+  "no_double_penalty_same_point": true,
+  "tutorial_trap_not_scored": [
+   "0-3"
+  ],
+  "ch1_rating": [
+   {
+    "rating": "甲",
+    "max_mistakes": 2
+   },
+   {
+    "rating": "乙",
+    "max_mistakes": 6
+   },
+   {
+    "rating": "丙",
+    "max_mistakes": 999
+   }
+  ],
+  "resume": "chapter_start",
+  "hallucination_mode": "fixed"
+ },
+ "characters": {
+  "narrator": {
+   "name": "旁白",
+   "face": "📜",
+   "role": "system"
+  },
+  "system": {
+   "name": "系統",
+   "face": "⚙️",
+   "role": "system"
+  },
+  "xiaowang": {
+   "name": "小王",
+   "face": "🧑",
+   "role": "主角"
+  },
+  "shensuanzi": {
+   "name": "神算子",
+   "face": "🕶️",
+   "role": "隊友（AI）"
+  },
+  "yunsou": {
+   "name": "雲叟",
+   "face": "👴",
+   "role": "導師"
+  },
+  "innkeeper": {
+   "name": "客棧老闆",
+   "face": "🧔",
+   "role": "NPC"
+  },
+  "chief": {
+   "name": "村長",
+   "face": "👨‍🦳",
+   "role": "NPC"
+  },
+  "acai": {
+   "name": "阿彩",
+   "face": "👩‍🎨",
+   "role": "NPC"
+  },
+  "smith_a": {
+   "name": "鐵匠甲",
+   "face": "👨‍🏭",
+   "role": "NPC"
+  },
+  "smith_b": {
+   "name": "鐵匠乙",
+   "face": "🧑‍🏭",
+   "role": "NPC"
+  },
+  "fuzi": {
+   "name": "夫子",
+   "face": "🧓",
+   "role": "NPC"
+  },
+  "master": {
+   "name": "老師傅",
+   "face": "🧑‍🦳",
+   "role": "NPC"
+  },
+  "boss_chart": {
+   "name": "圖表封印妖",
+   "face": "📈",
+   "role": "妖怪",
+   "pain": "pain1"
+  },
+  "boss_twin": {
+   "name": "矛盾雙生妖",
+   "face": "🐍",
+   "role": "妖怪",
+   "pain": "pain2"
+  },
+  "boss_mist": {
+   "name": "無名迷霧妖",
+   "face": "🌫️",
+   "role": "小Boss",
+   "pain": "pain3"
+  },
+  "boss_ghost": {
+   "name": "獨門心法鬼",
+   "face": "👻",
+   "role": "妖怪",
+   "pain": "pain4"
+  },
+  "shuoshu": {
+   "name": "說書人",
+   "face": "📜",
+   "role": "NPC・茶棚說書"
+  },
+  "villager": {
+   "name": "村民",
+   "face": "🧑‍🌾",
+   "role": "NPC"
+  }
+ },
+ "backgrounds": {
+  "clouds": "雲海與藏經塔（過場）",
+  "inn": "青石鎮客棧",
+  "village": "四方村全景",
+  "painter": "東區畫坊",
+  "smithy": "西區鐵匠鋪",
+  "academy": "南區書院",
+  "master": "北區老師傅宅",
+  "square": "村中廣場",
+  "dusk": "村口黃昏"
+ },
+ "handbook": {
+  "tip1": {
+   "title": "心法一：說得流暢，不等於說得正確",
+   "body": "神算子（AI）很擅長歸納和生成文字，但資料缺漏或互相矛盾時，可能把推測包裝成結論，也就是「幻覺」。判斷答案可不可信，第一步是看它有沒有出處。"
+  },
+  "tip2": {
+   "title": "心法二：Agent 是目標驅動的數位員工",
+   "body": "Agent 能自己規劃步驟、使用工具來完成任務，但仍然需要人設定目標、提供可靠的資料，並檢查成果。"
+  },
+  "pain1": {
+   "title": "痛點一：資訊鎖在圖表裡",
+   "body": "重要知識藏在圖片和圖表中，AI 和其他人都難以正確讀取。要把圖的意義、單位和條件寫成文字。"
+  },
+  "pain2": {
+   "title": "痛點二：文件說法不一致",
+   "body": "同一件事有不同版本和說法，不知道哪一份才是權威、最新的版本。要問清楚：什麼時候、誰寫的、適用在什麼情況。就算是同一卷，內文和表格也可能對不上；AI 該做的是把矛盾標出來，交給人判斷（AI 當篩子，人當判官）。"
+  },
+  "pain3": {
+   "title": "痛點三：缺乏目錄與 Metadata",
+   "body": "資料沒有書名、作者、日期、用途和分類，就找不到，也判斷不了能不能用。"
+  },
+  "pain4": {
+   "title": "痛點四：判斷力只留在個人腦中",
+   "body": "資深人員的經驗和判斷沒有被記錄，人一離開就失傳。要請他說出條件、依據和例外，並記錄下來。"
+  },
+  "tip3": {
+   "title": "心法三：先選對問題，再動手",
+   "body": "用「影響力 × 可行性」排序，先做價值高又做得到的事。可行性只要有一個面向只得 1 分，就先擱置，等條件補齊再做。"
+  },
+  "cases3": {
+   "title": "舊案三則：數字對了，事情還是會錯",
+   "body": "① 火星探測器：兩隊用的單位不同，數字都對，船卻燒毀了（定義要一致）。② 點火開關：零件改了設計卻沿用同一個編號，新舊分不清，召回延誤（版本要能辨識）。③ 試算表自動把基因代碼改成日期，錯的資料流進論文和資料庫（來源要能追）。資料越多、沒有治理，誤用風險越大。"
+  },
+  "pokt": {
+   "title": "心法：先分病根，再談 AI",
+   "body": "把問題寫成「因為（根因），所以（誰＋拿什麼＋做什麼＋卡在哪＋影響什麼）」，再把根因分成流程、組織、知識、技術（POKT）四類。流程、組織、知識的病，先補規矩和經驗；只有技術的病，才輪到 AI 出手。"
+  }
+ },
+ "items": {
+  "hb": {
+   "name": "修行手札",
+   "icon": "📖",
+   "desc": "自動記錄學到的心法和痛點。"
+  },
+  "tag": {
+   "name": "證據卡：書名標籤",
+   "icon": "🏷️",
+   "desc": "替資料補上書名、作者、日期、用途。第二章「補 Metadata」時使用。"
+  },
+  "fire": {
+   "name": "祕卷：老師傅的看火心得",
+   "icon": "🔥",
+   "desc": "老師傅說出的條件、依據和例外。第二章煉派的素材。"
+  },
+  "thanks": {
+   "name": "四方村感謝狀",
+   "icon": "📜",
+   "desc": "四方村村民的謝意。"
+  },
+  "book1": {
+   "name": "天書殘頁・擇題篇",
+   "icon": "📕",
+   "desc": "先選對問題，再動手。"
+  },
+  "card_matrix": {
+   "name": "選題陣法卡",
+   "icon": "🀄",
+   "desc": "用「影響力 × 可行性」排序，可行性有一項只得 1 分就先擱置。終章 Boss 戰第 2 回合使用。"
+  }
+ },
+ "flow": {
+  "prologue": {
+   "chapter_label": "序章・初入江湖",
+   "nodes": [
+    {
+     "type": "scene",
+     "id": "0-1",
+     "bg": "clouds",
+     "cast": [],
+     "skippable": true
+    },
+    {
+     "type": "say",
+     "speaker": "narrator",
+     "text": "數據江湖，武學原本靠前輩口耳相傳。"
+    },
+    {
+     "type": "say",
+     "speaker": "narrator",
+     "text": "某天，天下第一藏經塔崩塌，萬卷祕笈散落四方。有的殘缺，有的重複，有的互相矛盾。"
+    },
+    {
+     "type": "fx",
+     "fog": true
+    },
+    {
+     "type": "say",
+     "speaker": "narrator",
+     "text": "從此江湖上出現一股妖氣，叫做「幻覺心魔」。它最擅長的，是把謠言說得像真經。"
+    },
+    {
+     "type": "fx",
+     "fog": false
+    },
+    {
+     "type": "scene",
+     "id": "0-2",
+     "bg": "inn",
+     "cast": [
+      "xiaowang",
+      "innkeeper",
+      "shensuanzi"
+     ]
+    },
+    {
+     "type": "say",
+     "speaker": "xiaowang",
+     "text": "師父叫我下山，把「玄鐵甲」的鍛造法帶回來……可是江湖這麼大，祕卷這麼亂，從哪裡開始找？"
+    },
+    {
+     "type": "say",
+     "speaker": "innkeeper",
+     "text": "少俠是頭一次下山吧？想找什麼，可以問角落那位「神算子」。他號稱上知天文、下知地理，什麼都答得出來。"
+    },
+    {
+     "type": "say",
+     "speaker": "shensuanzi",
+     "text": "哈哈哈！少俠有緣。把你身上所有的卷子都給我，我一算就知道答案。"
+    },
+    {
+     "type": "scene",
+     "id": "0-3"
+    },
+    {
+     "type": "say",
+     "speaker": "system",
+     "text": "小王身上有 7 卷祕笈，都是各地撿來的，來源不明。"
+    },
+    {
+     "type": "choice",
+     "id": "0-3",
+     "scored": false,
+     "prompt": "要怎麼做？",
+     "options": [
+      {
+       "key": "A",
+       "label": "把 7 卷全部交給神算子",
+       "then": []
+      },
+      {
+       "key": "B",
+       "label": "先問神算子：「你是怎麼算的？」",
+       "then": [
+        {
+         "type": "say",
+         "speaker": "shensuanzi",
+         "text": "怎麼算？憑感覺嘛！來來來，卷子交出來就對了。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "scene",
+     "id": "0-3A"
+    },
+    {
+     "type": "fx",
+     "actor": "shensuanzi",
+     "add": "purple"
+    },
+    {
+     "type": "say",
+     "speaker": "shensuanzi",
+     "text": "（羅盤飛轉）算出來了！玄鐵甲用「三昧真火」鍛七天七夜，可以扛住任何烈火。我很確定，確定到沒有朋友！"
+    },
+    {
+     "type": "say",
+     "speaker": "xiaowang",
+     "text": "哇，好具體！那……出處是哪一卷？"
+    },
+    {
+     "type": "say",
+     "speaker": "shensuanzi",
+     "text": "出處？呃……大概是第三卷吧？還是第五卷？反正我說得這麼流暢，一定沒錯！"
+    },
+    {
+     "type": "fx",
+     "fog": true
+    },
+    {
+     "type": "say",
+     "speaker": "narrator",
+     "text": "小王翻開第三卷和第五卷，上面根本沒有「三昧真火」四個字。卷軸冒出淡紫色的光。"
+    },
+    {
+     "type": "say",
+     "speaker": "xiaowang",
+     "text": "……卷子裡沒有這句話！"
+    },
+    {
+     "type": "say",
+     "speaker": "shensuanzi",
+     "text": "（墨鏡滑下）哎呀，我只是把幾卷的內容「接起來」而已，聽起來很合理不是嗎？"
+    },
+    {
+     "type": "fx",
+     "fog": false
+    },
+    {
+     "type": "fx",
+     "actor": "shensuanzi",
+     "remove": "purple"
+    },
+    {
+     "type": "tip",
+     "hb": "tip1"
+    },
+    {
+     "type": "scene",
+     "id": "0-4",
+     "bg": "inn",
+     "cast": [
+      "xiaowang",
+      "yunsou",
+      "shensuanzi"
+     ]
+    },
+    {
+     "type": "say",
+     "speaker": "yunsou",
+     "text": "神算子又在騙小孩了？"
+    },
+    {
+     "type": "say",
+     "speaker": "shensuanzi",
+     "text": "唉唷，雲老前輩！我哪有騙，只是……還沒驗證而已。"
+    },
+    {
+     "type": "say",
+     "speaker": "yunsou",
+     "text": "少俠，祕卷散亂的時候，算得再快都沒用。要先把卷子整理清楚，答案才會可信。"
+    },
+    {
+     "type": "say",
+     "speaker": "xiaowang",
+     "text": "那要怎麼整理？"
+    },
+    {
+     "type": "say",
+     "speaker": "yunsou",
+     "text": "江湖上有六大門派，分別精通「收、煉、存、懂、用、管」六門功夫。你得一一拜師。不過在那之前，老夫得先看看你的根基。"
+    },
+    {
+     "type": "scene",
+     "id": "0-5"
+    },
+    {
+     "type": "say",
+     "speaker": "yunsou",
+     "text": "這 12 道題，答不出來也沒關係，老夫只是想知道你現在的功力。照直覺作答就好。"
+    },
+    {
+     "type": "quiz",
+     "set": "pretest",
+     "interludes": {
+      "4": "嗯，繼續。",
+      "8": "過半了，別急。"
+     },
+     "interlude_speaker": "yunsou"
+    },
+    {
+     "type": "say",
+     "speaker": "system",
+     "text": "根基評定完成。"
+    },
+    {
+     "type": "say",
+     "speaker": "yunsou",
+     "text": "（收起竹籤）嗯……有天分，但還沒開竅。"
+    },
+    {
+     "type": "gain",
+     "item": "hb"
+    },
+    {
+     "type": "scene",
+     "id": "0-6"
+    },
+    {
+     "type": "say",
+     "speaker": "shensuanzi",
+     "text": "雲老前輩，讓我跟著這孩子吧！我算得快，只要有人幫我把關，我還是很有用的！"
+    },
+    {
+     "type": "say",
+     "speaker": "yunsou",
+     "text": "（點頭）也好。少俠記住：神算子是好幫手，但你得當他的師父，不能當他的信徒。"
+    },
+    {
+     "type": "party_add",
+     "who": "shensuanzi"
+    },
+    {
+     "type": "say",
+     "speaker": "system",
+     "text": "神算子加入隊伍。\n特性【神速推演】：能快速整理和生成答案。\n弱點【無據妄言】：證據不足時，可能說出幻覺答案。"
+    },
+    {
+     "type": "tip",
+     "hb": "tip2"
+    },
+    {
+     "type": "say",
+     "speaker": "yunsou",
+     "text": "往東走是「四方村」。最近那裡妖氣很重，先去看看吧。"
+    },
+    {
+     "type": "chapter_end",
+     "chapter": "prologue",
+     "next": "ch1",
+     "show_result": false
+    }
+   ]
+  },
+  "ch1": {
+   "chapter_label": "第一章・四妖亂世",
+   "entry": [
+    {
+     "type": "scene",
+     "id": "1-1",
+     "bg": "village",
+     "cast": [
+      "xiaowang",
+      "chief",
+      "shensuanzi"
+     ]
+    },
+    {
+     "type": "fx",
+     "fog": true
+    },
+    {
+     "type": "say",
+     "speaker": "chief",
+     "text": "少俠來得正好！最近村裡有四隻妖怪作亂，大家什麼事都做不成了！"
+    },
+    {
+     "type": "say",
+     "speaker": "xiaowang",
+     "text": "四隻妖怪？"
+    },
+    {
+     "type": "say",
+     "speaker": "chief",
+     "text": "分別是「圖表封印妖」、「矛盾雙生妖」、「無名迷霧妖」和「獨門心法鬼」。牠們各占村子的一個角落。"
+    },
+    {
+     "type": "fx",
+     "fog": false
+    },
+    {
+     "type": "fx",
+     "cast": [
+      "xiaowang",
+      "chief",
+      "villager",
+      "shensuanzi"
+     ]
+    },
+    {
+     "type": "say",
+     "speaker": "villager",
+     "text": "少俠，聽說神算子什麼都會算？那把村裡的卷子全倒給他，不就好了？"
+    },
+    {
+     "type": "say",
+     "speaker": "shensuanzi",
+     "text": "（挺胸）那當然！……呃，其實也不一定。"
+    },
+    {
+     "type": "say",
+     "speaker": "xiaowang",
+     "text": "村裡流傳好多說法，到底哪些是真的？"
+    },
+    {
+     "type": "minigame",
+     "kind": "match",
+     "id": "1-1-myth",
+     "scored": false,
+     "prompt": "村民的六句話，哪些是真經、哪些是謠言？",
+     "note": "先點一句話，再點右邊的判斷。不計分，猜錯也沒關係。",
+     "items": [
+      {
+       "id": "m1",
+       "label": "只要數字寫對了，單位和說法不一樣也沒關係",
+       "answer": "false"
+      },
+      {
+       "id": "m2",
+       "label": "換一個更厲害的神算子，亂掉的卷子也能算對",
+       "answer": "false"
+      },
+      {
+       "id": "m3",
+       "label": "卷子全倒進藏經閣，神算子找得到，就能放心用",
+       "answer": "false"
+      },
+      {
+       "id": "m4",
+       "label": "神算子算得越快，錯的卷子也會錯得越快、越多",
+       "answer": "true"
+      },
+      {
+       "id": "m5",
+       "label": "只有本門才有的心得祕卷，別派很難學走",
+       "answer": "true"
+      },
+      {
+       "id": "m6",
+       "label": "能放心用的卷子，要有定義、版本、出處和借閱規矩",
+       "answer": "true"
+      }
+     ],
+     "targets": [
+      {
+       "id": "true",
+       "name": "真經",
+       "desc": "說得對"
+      },
+      {
+       "id": "false",
+       "name": "謠言",
+       "desc": "說錯了"
+      }
+     ],
+     "wrong_fx": {
+      "m1": "數字對了，單位不同照樣出事：一邊用斤、一邊用鈞，算得再準也會錯。",
+      "m2": "神算子再厲害，也救不了亂掉的卷子。卷子一樣亂，換誰都只能猜。",
+      "m3": "找得到，不代表可信、還有效、適用，也不代表你有權限看。",
+      "m4": "這句是真的。以前是人偶爾拿錯卷子，以後是神算子又快又多地拿錯。",
+      "m5": "這句是真的。神算子人人請得到，本門的心得祕卷才是別人學不走的。",
+      "m6": "這句是真的。定義、版本、出處、借閱規矩，是神算子判斷能不能用的依據。"
+     },
+     "on_success": [
+      {
+       "type": "say",
+       "speaker": "shensuanzi",
+       "text": "（擦汗）換一個更厲害的神算子也沒用，卷子亂，我照樣用猜的……"
+      },
+      {
+       "type": "say",
+       "speaker": "chief",
+       "text": "說到底，不是把卷子倒給神算子就好，是要讓他有憑有據地用對卷子。"
+      },
+      {
+       "type": "fx",
+       "cast": [
+        "xiaowang",
+        "chief",
+        "shensuanzi"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "guide",
+     "id": "g-ch1",
+     "title": "四方村的四種病根",
+     "fig": "pain4",
+     "points": [
+      "圖裡的知識讀不出來，AI 只能用猜的。",
+      "兩卷說法不一，AI 不知道該信哪一卷。",
+      "書沒有名字、沒有目錄，找不到，也不敢用。",
+      "判斷只在老師傅腦中，人一走就失傳。"
+     ],
+     "ref": "痛點一至四；Day 2 簡報 p5「Day 1 的觀念」",
+     "button": "進村"
+    },
+    {
+     "type": "say",
+     "speaker": "narrator",
+     "text": "村口茶棚裡，說書人正拍著醒木，講江湖上的舊案。"
+    },
+    {
+     "type": "choice",
+     "id": "1-1-story",
+     "scored": false,
+     "prompt": "要停下來聽說書嗎？",
+     "options": [
+      {
+       "key": "A",
+       "label": "坐下來聽（約一分鐘）",
+       "then": [
+        {
+         "type": "fx",
+         "cast": [
+          "xiaowang",
+          "shuoshu",
+          "shensuanzi"
+         ]
+        },
+        {
+         "type": "say",
+         "speaker": "shuoshu",
+         "text": "第一樁：兩座機關坊合造一艘飛天舟。一坊量力用「斤」，一坊用「鈞」，數字都沒算錯——飛天舟卻燒成一團火。"
+        },
+        {
+         "type": "say",
+         "speaker": "shuoshu",
+         "text": "第二樁：鑄劍坊改了劍柄的做法，卻沿用舊名號。新舊兩把劍分不清，出了事，查了好多年才查到是哪一把。"
+        },
+        {
+         "type": "say",
+         "speaker": "shuoshu",
+         "text": "第三樁：抄經房的抄錄機關，自作主張把幾個藥名改成了日子。錯字流進典籍，最後連藥名都只好改掉。"
+        },
+        {
+         "type": "say",
+         "speaker": "shuoshu",
+         "text": "（醒木一拍）各位看官，數字有了，不等於說法一致；卷子多了，沒人管，錯得也越多！"
+        },
+        {
+         "type": "fx",
+         "cast": [
+          "xiaowang",
+          "chief",
+          "shensuanzi"
+         ]
+        },
+        {
+         "type": "tip",
+         "hb": "cases3"
+        }
+       ]
+      },
+      {
+       "key": "B",
+       "label": "先去辦正事，之後再說",
+       "then": [
+        {
+         "type": "say",
+         "speaker": "xiaowang",
+         "text": "下次再來聽！"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "hub": {
+    "type": "map",
+    "title": "四方村：選一個區域前往",
+    "return_scene": {
+     "id": "1-1",
+     "bg": "village",
+     "cast": [
+      "xiaowang",
+      "shensuanzi"
+     ]
+    },
+    "center_label": "村中廣場",
+    "areas": [
+     {
+      "key": "master",
+      "label": "北區・老師傅宅",
+      "x": 50,
+      "y": 15
+     },
+     {
+      "key": "smithy",
+      "label": "西區・鐵匠鋪",
+      "x": 20,
+      "y": 45
+     },
+     {
+      "key": "painter",
+      "label": "東區・畫坊",
+      "x": 80,
+      "y": 45
+     },
+     {
+      "key": "academy",
+      "label": "南區・書院",
+      "x": 50,
+      "y": 82
+     }
+    ],
+    "unlock_after_all": "after_areas"
+   },
+   "areas": {
+    "painter": [
+     {
+      "type": "scene",
+      "id": "1-2",
+      "bg": "painter",
+      "cast": [
+       "xiaowang",
+       "acai",
+       {
+        "id": "boss_chart",
+        "fx": "purple"
+       },
+       "shensuanzi"
+      ]
+     },
+     {
+      "type": "show",
+      "id": "s-1-2",
+      "label": "圖解",
+      "title": "把圖的意思寫成文字",
+      "fig": "chart_open",
+      "caption": "圖還是那張圖，只是把轉折點的意義、數值和單位、適用條件一起寫下來。人和 AI 都讀得懂了。",
+      "button": "明白了"
+     },
+     {
+      "type": "say",
+      "speaker": "acai",
+      "text": "我們畫坊的祕訣全都畫在圖裡：溫度曲線、配方比例、鍛造流程……可是自從那隻妖怪來了，神算子什麼都讀不出來！"
+     },
+     {
+      "type": "say",
+      "speaker": "shensuanzi",
+      "text": "（瞇眼看圖）我只看得到一堆線，曲線的轉折點代表什麼？單位是什麼？我只能用猜的。"
+     },
+     {
+      "type": "say",
+      "speaker": "boss_chart",
+      "text": "嘻嘻！知識鎖在圖裡，誰也拿不走！"
+     },
+     {
+      "type": "point",
+      "id": "1-2",
+      "prompt": "要怎麼破解？",
+      "options": [
+       {
+        "key": "A",
+        "label": "叫神算子盯著圖多看幾遍，總會看出來",
+        "correct": false,
+        "consequence": [
+         {
+          "type": "say",
+          "speaker": "shensuanzi",
+          "text": "（盯了三遍）看出來了！最高點 212，一定是 212 刻火。這麼高，爐子要過熱了！"
+         },
+         {
+          "type": "say",
+          "speaker": "shensuanzi",
+          "text": "我建議：火立刻降到 160 刻火。我很確定！"
+         },
+         {
+          "type": "fx",
+          "flash": "fire"
+         },
+         {
+          "type": "say",
+          "speaker": "narrator",
+          "text": "鐵匠照著降了火。可是那張圖用的是西域的「華刻」，212 華刻其實只有 100 刻火——爐子根本不熱。"
+         },
+         {
+          "type": "say",
+          "speaker": "narrator",
+          "text": "一個單位讀錯，一路錯到底：判斷錯、調錯火、整批玄鐵燒不透，裂成一地碎片。"
+         },
+         {
+          "type": "say",
+          "speaker": "acai",
+          "text": "圖上要是寫清楚單位，就不會這樣了……"
+         }
+        ]
+       },
+       {
+        "key": "B",
+        "label": "請阿彩把圖的意義、單位和條件寫成文字",
+        "correct": true
+       },
+       {
+        "key": "C",
+        "label": "把圖重新畫得更大更清楚，再交給神算子",
+        "correct": false,
+        "consequence": [
+         {
+          "type": "say",
+          "speaker": "narrator",
+          "text": "圖放大了兩倍，每條線都清清楚楚。"
+         },
+         {
+          "type": "say",
+          "speaker": "shensuanzi",
+          "text": "線是清楚了……可是轉折點代表什麼？單位是什麼？我還是只能猜。"
+         }
+        ]
+       },
+       {
+        "key": "D",
+        "label": "只抄下圖上最高點的數字，其他都省略",
+        "correct": false,
+        "consequence": [
+         {
+          "type": "say",
+          "speaker": "shensuanzi",
+          "text": "最高點是 900……是溫度還是時間？在什麼條件下？少了單位和條件，這個數字我不敢用。"
+         }
+        ]
+       }
+      ],
+      "fig": "chart_locked"
+     },
+     {
+      "type": "fx",
+      "cast": [
+       "xiaowang",
+       "acai",
+       "shensuanzi"
+      ]
+     },
+     {
+      "type": "say",
+      "speaker": "acai",
+      "text": "妖氣散了！趁這個機會，幫我看看畫坊另外三張圖：說明欄還缺什麼？"
+     },
+     {
+      "type": "minigame",
+      "id": "1-2-spot",
+      "kind": "inspect",
+      "scored": false,
+      "prompt": "三張圖的說明欄，哪裡讓人讀不出來？點出有問題的格子（共 4 處）",
+      "columns": [
+       "升溫曲線圖",
+       "配方比例圖",
+       "淬火時間圖"
+      ],
+      "rows": [
+       {
+        "label": "標題",
+        "cells": [
+         "玄鐵甲升溫曲線",
+         "玄鐵甲配方比例",
+         "（空白）"
+        ]
+       },
+       {
+        "label": "縱軸單位",
+        "cells": [
+         "刻火",
+         "（沒寫）",
+         "彈指"
+        ]
+       },
+       {
+        "label": "量測條件",
+        "cells": [
+         "晴天、爐門全開",
+         "晴天、新礦",
+         "（沒寫）"
+        ]
+       },
+       {
+        "label": "圖例",
+        "cells": [
+         "實線＝新式甲；虛線＝舊式甲",
+         "紅＝玄鐵；黑＝？",
+         "實線＝新式甲"
+        ]
+       },
+       {
+        "label": "誰畫的、何時",
+        "cells": [
+         "阿彩・天元三年",
+         "阿彩・天元三年",
+         "阿彩・天元三年"
+        ]
+       }
+      ],
+      "targets": [
+       {
+        "id": "title",
+        "cells": [
+         [
+          0,
+          2
+         ]
+        ],
+        "concept": "沒有標題",
+        "explain": "不知道這張圖在講什麼，神算子連該拿它回答哪個問題都不知道。"
+       },
+       {
+        "id": "unit",
+        "cells": [
+         [
+          1,
+          1
+         ]
+        ],
+        "concept": "缺單位",
+        "explain": "比例是重量比，還是體積比？沒有單位，數字就沒有意義。"
+       },
+       {
+        "id": "cond",
+        "cells": [
+         [
+          2,
+          2
+         ]
+        ],
+        "concept": "缺量測條件",
+        "explain": "雨天和晴天，淬火時間不一樣。沒寫條件，就會被拿去用在不適用的情況。"
+       },
+       {
+        "id": "legend",
+        "cells": [
+         [
+          3,
+          1
+         ]
+        ],
+        "concept": "圖例不清",
+        "explain": "黑線代表什麼沒寫，看的人只能猜。"
+       }
+      ],
+      "on_success": [
+       {
+        "type": "say",
+        "speaker": "acai",
+        "text": "原來我覺得「看了就懂」的地方，別人根本讀不出來。"
+       }
+      ]
+     },
+     {
+      "type": "say",
+      "speaker": "acai",
+      "text": "原來只要把圖裡的意思寫成文字，連同單位和條件一起留下來，大家就看得懂了！"
+     },
+     {
+      "type": "tip",
+      "hb": "pain1"
+     }
+    ],
+    "smithy": [
+     {
+      "type": "scene",
+      "id": "1-3",
+      "bg": "smithy",
+      "cast": [
+       "smith_a",
+       "xiaowang",
+       "shensuanzi",
+       "smith_b"
+      ]
+     },
+     {
+      "type": "say",
+      "speaker": "smith_a",
+      "text": "鍛玄鐵要燒到九百刻火！"
+     },
+     {
+      "type": "say",
+      "speaker": "smith_b",
+      "text": "胡說！祕卷上明明寫八百刻火！"
+     },
+     {
+      "type": "say",
+      "speaker": "shensuanzi",
+      "text": "兩卷我都看了，一卷寫九百刻火，一卷寫八百刻火。所以……答案是八百五十刻火？"
+     },
+     {
+      "type": "say",
+      "speaker": "xiaowang",
+      "text": "你怎麼可以取平均啦！"
+     },
+     {
+      "type": "fx",
+      "cast": [
+       "smith_a",
+       "xiaowang",
+       {
+        "id": "boss_twin",
+        "fx": "purple"
+       },
+       "smith_b"
+      ],
+      "fog": true
+     },
+     {
+      "type": "say",
+      "speaker": "boss_twin",
+      "text": "哈哈哈！兩個說法都是真的，也都是假的。你們永遠分不出來！"
+     },
+     {
+      "type": "point",
+      "id": "1-3",
+      "prompt": "要怎麼判斷？",
+      "options": [
+       {
+        "key": "A",
+        "label": "相信嗓門比較大、資歷比較老的那一位",
+        "correct": false,
+        "consequence": [
+         {
+          "type": "say",
+          "speaker": "narrator",
+          "text": "雙生妖笑得更大聲，紫霧變得更濃了。"
+         }
+        ]
+       },
+       {
+        "key": "B",
+        "label": "問清兩卷各是何時、誰寫、適用什麼情況",
+        "correct": true
+       },
+       {
+        "key": "C",
+        "label": "兩卷的數字取平均，八百五十刻火最保險",
+        "correct": false,
+        "consequence": [
+         {
+          "type": "say",
+          "speaker": "xiaowang",
+          "text": "取平均，就是兩卷都不對啊！"
+         },
+         {
+          "type": "say",
+          "speaker": "narrator",
+          "text": "雙生妖笑得更大聲，紫霧變得更濃了。"
+         }
+        ]
+       },
+       {
+        "key": "D",
+        "label": "哪一卷頁數多、寫得比較詳細，就信哪一卷",
+        "correct": false,
+        "consequence": [
+         {
+          "type": "say",
+          "speaker": "narrator",
+          "text": "比較厚的那一卷寫得密密麻麻，雙生妖卻在一旁偷笑。"
+         },
+         {
+          "type": "say",
+          "speaker": "shensuanzi",
+          "text": "寫得詳細，不代表適用。厚的那卷，說不定是早就不用的舊法。"
+         }
+        ]
+       }
+      ],
+      "fig": "two_scrolls"
+     },
+     {
+      "type": "fx",
+      "fog": false
+     },
+     {
+      "type": "say",
+      "speaker": "narrator",
+      "text": "原來一卷是舊版、一卷是新版，但新版缺了最後幾頁。"
+     },
+     {
+      "type": "say",
+      "speaker": "boss_twin",
+      "text": "（一邊後退）哼，就算只看一卷你們也分不清！翻翻新版第三頁吧！"
+     },
+     {
+      "type": "say",
+      "speaker": "xiaowang",
+      "text": "（翻開新版）內文寫「加不加寒鐵粉，都不影響硬度」……可是後面的試火表，加了之後硬度明明變了！"
+     },
+     {
+      "type": "say",
+      "speaker": "shensuanzi",
+      "text": "同一卷，前後對不上……這次我不自己挑一個說法。我把矛盾的地方標出來，交給鐵匠師傅判斷。"
+     },
+     {
+      "type": "say",
+      "speaker": "smith_b",
+      "text": "好，這一段我回頭查試火紀錄再定。標得好！"
+     },
+     {
+      "type": "say",
+      "speaker": "narrator",
+      "text": "雙生妖負傷，往東邊的「鑄劍山莊」逃去。"
+     },
+     {
+      "type": "show",
+      "id": "s-1-3",
+      "label": "圖解",
+      "title": "不是誰對誰錯，是版本不同",
+      "fig": "two_scrolls_meta",
+      "caption": "九百刻火是舊版、用在舊式爐；八百刻火是新版、用在新式爐，但新版最後幾頁不見了。取平均，兩邊都錯。",
+      "button": "明白了"
+     },
+     {
+      "type": "fx",
+      "cast": [
+       "smith_a",
+       "xiaowang",
+       "smith_b"
+      ]
+     },
+     {
+      "type": "say",
+      "speaker": "smith_a",
+      "text": "那妖怪逃去鑄劍山莊了！聽說山莊裡藏著「玄鐵甲」的完整祕卷……"
+     },
+     {
+      "type": "say",
+      "speaker": "xiaowang",
+      "text": "（握拳）玄鐵甲！那正是我要找的東西！"
+     },
+     {
+      "type": "tip",
+      "hb": "pain2"
+     }
+    ],
+    "academy": [
+     {
+      "type": "scene",
+      "id": "1-4",
+      "bg": "academy",
+      "cast": [
+       "xiaowang",
+       "fuzi",
+       {
+        "id": "boss_mist",
+        "fx": "purple"
+       }
+      ]
+     },
+     {
+      "type": "fx",
+      "fog": true
+     },
+     {
+      "type": "say",
+      "speaker": "fuzi",
+      "text": "書院藏書上萬，可是自從迷霧來了，每本書都失去了名字。想找的書明明就在這裡，卻怎麼也找不到。"
+     },
+     {
+      "type": "say",
+      "speaker": "boss_mist",
+      "text": "誰寫的？哪一年？講什麼？哈哈哈，全都不知道了吧！"
+     },
+     {
+      "type": "say",
+      "speaker": "fuzi",
+      "text": "妖怪先別管！地上散了一堆書籤，幫我把它們分回該貼的位置。"
+     },
+     {
+      "type": "minigame",
+      "id": "1-4-tags",
+      "kind": "sort",
+      "scored": false,
+      "prompt": "把 6 張散落的書籤，分回它們該寫的欄位",
+      "bins": [
+       "講什麼",
+       "誰寫、何時",
+       "用在哪"
+      ],
+      "items": [
+       {
+        "id": "t1",
+        "label": "《玄鐵甲試火錄》",
+        "answer": "講什麼"
+       },
+       {
+        "id": "t2",
+        "label": "主題：甲冑耐火",
+        "answer": "講什麼"
+       },
+       {
+        "id": "t3",
+        "label": "鑄劍山莊試火場",
+        "answer": "誰寫、何時"
+       },
+       {
+        "id": "t4",
+        "label": "天元三年・第二版",
+        "answer": "誰寫、何時"
+       },
+       {
+        "id": "t5",
+        "label": "只適用新式玄鐵甲",
+        "answer": "用在哪"
+       },
+       {
+        "id": "t6",
+        "label": "給鐵匠鍛甲時查火候",
+        "answer": "用在哪"
+       }
+      ],
+      "on_wrong": "書籤搖了搖頭。想想看：這張寫的是書的內容、書的來歷，還是書的用途？",
+      "on_success": [
+       {
+        "type": "say",
+        "speaker": "fuzi",
+        "text": "書有了這三種標籤，就算書名一樣，也分得出是哪一本、能不能用。"
+       }
+      ]
+     },
+     {
+      "type": "say",
+      "speaker": "system",
+      "text": "證據戰鬥：妖怪會丟出論述，請從手上的證據卡中選出正確的一張破解。"
+     },
+     {
+      "type": "battle",
+      "ref": "mist"
+     },
+     {
+      "type": "fx",
+      "fog": false,
+      "cast": [
+       "xiaowang",
+       "fuzi",
+       "shensuanzi"
+      ]
+     },
+     {
+      "type": "say",
+      "speaker": "fuzi",
+      "text": "原來只要替每本書寫上「這是什麼、誰寫的、何時寫的、用在哪裡」，再建一份目錄，就不會迷路了。"
+     },
+     {
+      "type": "show",
+      "id": "s-1-4",
+      "label": "圖解",
+      "title": "替每本書寫上身分證",
+      "fig": "shelf_tags",
+      "caption": "書名、作者、日期、用途這些「說明資料的資料」，就是 Metadata。再把它們整理成一份目錄，找書就不會迷路。",
+      "button": "明白了"
+     },
+     {
+      "type": "gain",
+      "item": "tag"
+     },
+     {
+      "type": "tip",
+      "hb": "pain3"
+     }
+    ],
+    "master": [
+     {
+      "type": "scene",
+      "id": "1-5",
+      "bg": "master",
+      "cast": [
+       "xiaowang",
+       "master",
+       {
+        "id": "boss_ghost",
+        "fx": "purple"
+       }
+      ]
+     },
+     {
+      "type": "say",
+      "speaker": "master",
+      "text": "咳咳……我打了一輩子的鐵，看火的顏色就知道溫度到了沒。可是這種事情，我從來沒寫下來過。"
+     },
+     {
+      "type": "say",
+      "speaker": "boss_ghost",
+      "text": "嘿嘿，等這老頭子退休，他腦子裡的東西就跟著消失啦！"
+     },
+     {
+      "type": "say",
+      "speaker": "xiaowang",
+      "text": "老師傅，您是怎麼判斷的？"
+     },
+     {
+      "type": "say",
+      "speaker": "master",
+      "text": "（沉思）火色轉成橙白、鐵上出現細紋的時候，就該出爐了。除非是下雨天，那要再多等一會兒。"
+     },
+     {
+      "type": "point",
+      "id": "1-5",
+      "prompt": "要怎麼做？",
+      "options": [
+       {
+        "key": "A",
+        "label": "讓徒弟在旁邊多看幾年，看久了自然就會",
+        "correct": false,
+        "consequence": [
+         {
+          "type": "fx",
+          "actor": "boss_ghost",
+          "add": "grow"
+         },
+         {
+          "type": "fx",
+          "actor": "master",
+          "add": "fade"
+         },
+         {
+          "type": "say",
+          "speaker": "master",
+          "text": "看？我看了三十年才看得懂。等他們看懂，我早就退休了。"
+         },
+         {
+          "type": "say",
+          "speaker": "narrator",
+          "text": "心法鬼變得更大，老師傅的身影卻越來越淡……"
+         },
+         {
+          "type": "fx",
+          "actor": "boss_ghost",
+          "remove": "grow"
+         },
+         {
+          "type": "fx",
+          "actor": "master",
+          "remove": "fade"
+         }
+        ]
+       },
+       {
+        "key": "B",
+        "label": "請老師傅說出判斷條件、依據和例外，記下來",
+        "correct": true
+       },
+       {
+        "key": "C",
+        "label": "只記下「火色轉橙白就出爐」這一句就夠了",
+        "correct": false,
+        "consequence": [
+         {
+          "type": "say",
+          "speaker": "master",
+          "text": "那下雨天呢？少了例外，徒弟照著做，一爐鐵全廢了。"
+         }
+        ]
+       },
+       {
+        "key": "D",
+        "label": "把老師傅打鐵的樣子畫成一幅大圖，掛在牆上",
+        "correct": false,
+        "consequence": [
+         {
+          "type": "fx",
+          "actor": "boss_ghost",
+          "add": "grow"
+         },
+         {
+          "type": "fx",
+          "actor": "master",
+          "add": "fade"
+         },
+         {
+          "type": "say",
+          "speaker": "narrator",
+          "text": "圖掛上了，卻看不出老師傅心裡在想什麼——又是一張讀不出來的圖。"
+         },
+         {
+          "type": "fx",
+          "actor": "boss_ghost",
+          "remove": "grow"
+         },
+         {
+          "type": "fx",
+          "actor": "master",
+          "remove": "fade"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "fx",
+      "cast": [
+       "xiaowang",
+       "master"
+      ]
+     },
+     {
+      "type": "say",
+      "speaker": "narrator",
+      "text": "獨門心法鬼化為一張祕卷。"
+     },
+     {
+      "type": "show",
+      "id": "s-1-5",
+      "label": "圖解",
+      "title": "老師傅的話，變成一張心得卡",
+      "fig": "master_card",
+      "caption": "一句口頭經驗，拆成條件、判斷、例外和依據，就能留給後人，也能交給 AI 使用。",
+      "button": "收下心得"
+     },
+     {
+      "type": "gain",
+      "item": "fire"
+     },
+     {
+      "type": "say",
+      "speaker": "master",
+      "text": "原來我腦子裡的東西，寫出來也能留給後人用啊。"
+     },
+     {
+      "type": "tip",
+      "hb": "pain4"
+     }
+    ]
+   },
+   "after_areas": [
+    {
+     "type": "scene",
+     "id": "1-6",
+     "bg": "square",
+     "cast": [
+      "xiaowang",
+      "chief",
+      "yunsou",
+      "shensuanzi"
+     ]
+    },
+    {
+     "type": "say",
+     "speaker": "chief",
+     "text": "少俠，太感謝了！可是……還有好多地方需要幫忙。"
+    },
+    {
+     "type": "say",
+     "speaker": "system",
+     "text": "出現五封求救信。"
+    },
+    {
+     "type": "say",
+     "speaker": "yunsou",
+     "text": "少俠，你一個人救不了全部。要先挑最值得、也最做得到的事。"
+    },
+    {
+     "type": "say",
+     "speaker": "shensuanzi",
+     "text": "全部交給我！我算得快，一封一封幫你們解決！"
+    },
+    {
+     "type": "say",
+     "speaker": "yunsou",
+     "text": "慢著。看信之前，先分清病根。有些病，不是你算得快就治得好的。"
+    },
+    {
+     "type": "minigame",
+     "kind": "match",
+     "id": "1-6-pokt",
+     "scored": true,
+     "submit": true,
+     "prompt": "村民的六句抱怨，各是哪一類病根？",
+     "note": "「章法、名分、心得」的病要先補規矩和經驗，只有「器械」的病才輪到神算子。全部選完再送出。",
+     "items": [
+      {
+       "id": "q1",
+       "label": "借一卷祕笈要蓋五個章、跑三個地方，常常一等就是半個月",
+       "answer": "P"
+      },
+      {
+       "id": "q2",
+       "label": "驗收玄鐵甲沒有固定的檢查順序，每次漏驗的項目都不一樣",
+       "answer": "P"
+      },
+      {
+       "id": "q3",
+       "label": "祕卷改版之後該由誰通知大家，沒人說得清，各堂口互相推",
+       "answer": "O"
+      },
+      {
+       "id": "q4",
+       "label": "藥鋪的藥方全在掌櫃腦中，掌櫃一請假，就沒人配得出藥",
+       "answer": "K"
+      },
+      {
+       "id": "q5",
+       "label": "書院幾萬卷書沒有目錄，想找一本只能一櫃一櫃地翻",
+       "answer": "T"
+      },
+      {
+       "id": "q6",
+       "label": "鏢局的貨單分在三本帳冊裡，每次對帳都要人工逐筆抄",
+       "answer": "T"
+      }
+     ],
+     "targets": [
+      {
+       "id": "P",
+       "name": "章法",
+       "desc": "流程：步驟、順序、規矩"
+      },
+      {
+       "id": "O",
+       "name": "名分",
+       "desc": "組織：誰負責、誰拍板"
+      },
+      {
+       "id": "K",
+       "name": "心得",
+       "desc": "知識：經驗沒寫下來"
+      },
+      {
+       "id": "T",
+       "name": "器械",
+       "desc": "技術：工具、資料串接"
+      }
+     ],
+     "on_wrong": [
+      {
+       "type": "say",
+       "speaker": "yunsou",
+       "text": "分病根，別看用了什麼字眼，要看是什麼在驅動這個問題：是步驟、是權責、是經驗，還是工具？"
+      }
+     ],
+     "on_success": [
+      {
+       "type": "say",
+       "speaker": "yunsou",
+       "text": "對了。章法、名分、心得的病，先補規矩和經驗；只有器械的病，才輪到神算子出手。"
+      },
+      {
+       "type": "say",
+       "speaker": "shensuanzi",
+       "text": "（縮手）原來六件裡只有兩件歸我管……"
+      },
+      {
+       "type": "tip",
+       "hb": "pokt"
+      }
+     ]
+    },
+    {
+     "type": "say",
+     "speaker": "chief",
+     "text": "這五封求救信，我照雲老前輩教的，寫成「因為……所以……誰、拿什麼、做什麼、卡在哪、影響什麼」。"
+    },
+    {
+     "type": "say",
+     "speaker": "yunsou",
+     "text": "寫得清楚，病在哪一讀就知道。來，排陣吧。"
+    },
+    {
+     "type": "say",
+     "speaker": "system",
+     "text": "選題陣法：每封信從兩個方向評分。\n影響力：能幫多少人？價值多大？\n可行性：資料夠嗎？有人懂嗎？現在做得到嗎？（8 個面向，任何一項只得 1 分就要先擱置）"
+    },
+    {
+     "type": "matrix",
+     "ref": "ch1_matrix"
+    },
+    {
+     "type": "say",
+     "speaker": "yunsou",
+     "text": "好眼光！影響大又做得到，這就是該先出手的地方。"
+    },
+    {
+     "type": "say",
+     "speaker": "shensuanzi",
+     "text": "可是……天機閣的機關城好威風，真的不做嗎？"
+    },
+    {
+     "type": "say",
+     "speaker": "yunsou",
+     "text": "機關城的可行性，八項平均有兩分多，看起來不差；可是「祕卷存量」只有一分。門檻不是平均分，是逐項達標，一項不到就不能上陣。"
+    },
+    {
+     "type": "show",
+     "id": "s-1-6-realm",
+     "label": "圖解",
+     "title": "四階境界：先站穩，再往上",
+     "fig": "realms4",
+     "caption": "天機閣要的是第四階「周天境」：查、做、驗、改自成一圈。全世界還沒有一家工坊證明做到。四方村的卷子，連第一階「問經境」都還沒理好。境界要一階一階練上去。",
+     "button": "明白了"
+    },
+    {
+     "type": "say",
+     "speaker": "yunsou",
+     "text": "先把卷子理好，練成問經境，再談對卷、鑄式。根基不穩，蓋了也會倒。"
+    },
+    {
+     "type": "tip",
+     "hb": "tip3"
+    },
+    {
+     "type": "gain",
+     "item": "card_matrix"
+    },
+    {
+     "type": "scene",
+     "id": "1-7",
+     "bg": "dusk",
+     "cast": [
+      "chief",
+      "xiaowang",
+      "yunsou",
+      "shensuanzi"
+     ]
+    },
+    {
+     "type": "say",
+     "speaker": "chief",
+     "text": "少俠，請收下這個。"
+    },
+    {
+     "type": "gain",
+     "item": "thanks"
+    },
+    {
+     "type": "gain",
+     "item": "book1"
+    },
+    {
+     "type": "say",
+     "speaker": "yunsou",
+     "text": "你已經看清江湖的四種病根，也學會挑對問題。可是要真正治病，你得學會門派武功。"
+    },
+    {
+     "type": "show",
+     "id": "s-1-7-six",
+     "label": "圖解",
+     "title": "六派地圖：斷在哪一關，就從哪一關開始錯",
+     "fig": "six_gates",
+     "caption": "四妖各自卡在不同的關：書沒有目錄、找不到，是「收」；圖讀不出來，是「煉」；版本和出處不清，是「存」；師傅的判準沒寫下來，是「懂」。最後還有「用」與貫穿全程的「管」。",
+     "button": "記住了"
+    },
+    {
+     "type": "say",
+     "speaker": "yunsou",
+     "text": "以前是人偶爾拿錯卷子；以後神算子會又快、又多地拿錯。卷子沒理好，他只會把錯放大。"
+    },
+    {
+     "type": "say",
+     "speaker": "yunsou",
+     "text": "鑄劍山莊附近，住著「收派」的拾遺婆婆。去拜她為師吧。"
+    },
+    {
+     "type": "say",
+     "speaker": "shensuanzi",
+     "text": "（小聲）少俠……剛剛那些錯誤，對不起啦。我算得快，錯起來也快。下次我說話前，會先看清楚證據的。"
+    },
+    {
+     "type": "say",
+     "speaker": "xiaowang",
+     "text": "嗯！我們一起變強吧！"
+    },
+    {
+     "type": "fx",
+     "fog": true
+    },
+    {
+     "type": "say",
+     "speaker": "boss_twin",
+     "text": "來吧……鑄劍山莊的祕卷，已經被我攪得亂七八糟啦！"
+    },
+    {
+     "type": "fx",
+     "fog": false
+    },
+    {
+     "type": "chapter_end",
+     "chapter": "ch1",
+     "next": null,
+     "show_result": true,
+     "survey": true
+    }
+   ]
+  }
+ },
+ "battles": {
+  "mist": {
+   "boss": "boss_mist",
+   "scene_id": "1-4",
+   "time_limit": null,
+   "shuffle_cards": true,
+   "boss_fade_per_turn": 0.3,
+   "turns": [
+    {
+     "line": "這本書沒有名字，所以它沒有價值，燒了吧！",
+     "cards": [
+      {
+       "id": "c_title",
+       "name": "書名標籤",
+       "desc": "替書補上書名和主題",
+       "correct": true,
+       "result": "書頁上浮現書名，書恢復了身分！"
+      },
+      {
+       "id": "c_burn",
+       "name": "燒書令",
+       "desc": "把沒名字的書全部燒掉",
+       "correct": false,
+       "result": "書頁燃起火光……書院的可信度下降了。"
+      }
+     ]
+    },
+    {
+     "line": "就算有書名，也不知道是誰寫的、哪一年寫的、還能不能用！",
+     "cards": [
+      {
+       "id": "c_author",
+       "name": "作者與日期籤",
+       "desc": "標註作者、版本和日期",
+       "correct": true,
+       "result": "作者和日期一一浮現，這本書可以判斷能不能用了！"
+      },
+      {
+       "id": "c_guess",
+       "name": "神算子猜一下",
+       "desc": "讓神算子推測年份",
+       "correct": false,
+       "result": "神算子：「這本嘛……三百年前寫的！不對，五百年！」（毫無根據）"
+      }
+     ]
+    },
+    {
+     "line": "書這麼多，你們永遠找不到想要的那一本！",
+     "cards": [
+      {
+       "id": "c_catalog",
+       "name": "書院目錄",
+       "desc": "依主題和用途建立目錄",
+       "correct": true,
+       "result": "目錄成形，迷霧散去！"
+      },
+      {
+       "id": "c_more",
+       "name": "再多搬一些書",
+       "desc": "把更多書堆進書院",
+       "correct": false,
+       "result": "書堆得更高，霧更濃了……"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "matrix": {
+  "ch1_matrix": {
+   "scene_id": "1-6",
+   "axes": {
+    "x": "可行性",
+    "y": "影響力"
+   },
+   "quadrants": {
+    "HH": "影響力高・可行性高",
+    "HL": "影響力高・可行性低",
+    "LH": "影響力低・可行性高",
+    "LL": "影響力低・可行性低"
+   },
+   "feasibility_dims": [
+    "章法",
+    "準繩",
+    "祕卷存量",
+    "卷面工整",
+    "門路",
+    "借閱令",
+    "神算火候",
+    "分工契約"
+   ],
+   "one_point_gate": true,
+   "place_mistake_scored": false,
+   "letters": [
+    {
+     "key": "甲",
+     "text": "因為玄鐵甲祕卷有五個版本、說法不一，所以全江湖的鐵匠照卷打甲時拿不準火候，常打出裂甲",
+     "quadrant": "HH",
+     "feasibility": [
+      4,
+      5,
+      4,
+      4,
+      5,
+      4,
+      4,
+      5
+     ],
+     "place_hint": "鑄劍山莊影響全江湖的鐵匠，而且祕卷就在山莊、有人懂。影響和可行性都高吧？"
+    },
+    {
+     "key": "乙",
+     "text": "因為王大嬸拿不定主意，所以她每天傍晚站在灶前，猶豫今晚要煮什麼",
+     "quadrant": "LH",
+     "feasibility": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "place_hint": "王大嬸的晚餐馬上就做得到，但影響有多大呢？"
+    },
+    {
+     "key": "丙",
+     "text": "因為天機閣想讓機關自己查卷、打鐵、驗甲、改法，所以要造一座能自己思考的機關城",
+     "quadrant": "HL",
+     "feasibility": [
+      3,
+      2,
+      1,
+      3,
+      2,
+      3,
+      2,
+      3
+     ],
+     "place_hint": "機關城志向遠大。打開可行性小卡看看：八項平均有兩分多，可是有一項只有 1 分。"
+    },
+    {
+     "key": "丁",
+     "text": "因為書院的書舊了，所以夫子想把一萬本書全部重新抄寫一遍",
+     "quadrant": "LL",
+     "feasibility": [
+      2,
+      3,
+      2,
+      3,
+      2,
+      3,
+      3,
+      2
+     ],
+     "place_hint": "全部重抄，工程浩大，收益卻有限。"
+    },
+    {
+     "key": "戊",
+     "text": "因為藥方只在掌櫃腦中，所以夥計配藥時常常要等掌櫃回來，病人在門口排隊",
+     "quadrant": "HL",
+     "feasibility": [
+      4,
+      4,
+      1,
+      4,
+      4,
+      3,
+      4,
+      4
+     ],
+     "place_hint": "藥方價值很高，可是還在掌櫃腦中。打開可行性小卡，看看哪一項只有 1 分。"
+    }
+   ],
+   "priority": {
+    "prompt": "五封求救信中，最該先處理哪一封？",
+    "answer": "甲",
+    "scored": true,
+    "feedback": {
+     "乙": [
+      {
+       "type": "say",
+       "speaker": "yunsou",
+       "text": "……這種事情，你問神算子就夠了。"
+      },
+      {
+       "type": "say",
+       "speaker": "shensuanzi",
+       "text": "我推薦牛肉麵！"
+      }
+     ],
+     "丙": [
+      {
+       "type": "say",
+       "speaker": "yunsou",
+       "text": "八項平均有兩分多，看起來不差。可是「祕卷存量」只有一分——一項不到，整座城就會塌。門檻不是平均分，是逐項達標。"
+      }
+     ],
+     "丁": [
+      {
+       "type": "say",
+       "speaker": "yunsou",
+       "text": "工程浩大，收益卻有限，不是最先該做的事。"
+      }
+     ],
+     "戊": [
+      {
+       "type": "say",
+       "speaker": "yunsou",
+       "text": "這是好題目，可是病根在「心得」：藥方還在掌櫃腦中。先請掌櫃說出來、寫下來，這不是神算子現在治得了的。記在手札裡，以後再來。"
+      }
+     ]
+    }
+   },
+   "feasibility_dims_detail": [
+    {
+     "formal": "流程標準化",
+     "alias": "章法",
+     "hint": "做事步驟固定嗎？"
+    },
+    {
+     "formal": "判準與標準答案",
+     "alias": "準繩",
+     "hint": "有沒有公認的對錯標準？"
+    },
+    {
+     "formal": "資料存在與數量",
+     "alias": "祕卷存量",
+     "hint": "需要的祕卷存在嗎？夠多嗎？"
+    },
+    {
+     "formal": "資料工整與一致",
+     "alias": "卷面工整",
+     "hint": "祕卷寫得整齊、說法一致嗎？"
+    },
+    {
+     "formal": "系統讀寫介面",
+     "alias": "門路",
+     "hint": "有沒有門路可以取用和寫回？"
+    },
+    {
+     "formal": "資料權限與政策",
+     "alias": "借閱令",
+     "hint": "有權限動用這些祕卷嗎？"
+    },
+    {
+     "formal": "模型能力就緒",
+     "alias": "神算火候",
+     "hint": "神算子的本事夠用了嗎？"
+    },
+    {
+     "formal": "人機責任邊界",
+     "alias": "分工契約",
+     "hint": "人和 AI 各負責什麼，講清楚了嗎？"
+    }
+   ]
+  }
+ },
+ "pretest": {
+  "set_id": "pretest",
+  "label": "入門考核",
+  "show_feedback": false,
+  "allow_back": false,
+  "fixed_order": true,
+  "items": [
+   {
+    "id": "pre_01",
+    "construct": "AI能力與選題",
+    "concept": "幻覺：沒有出處的答案",
+    "stem": "神算子回答得又快又流暢，可是問他出處，他說不出來。最合適的做法是？",
+    "options": {
+     "A": "答案很具體，可以直接採用",
+     "B": "要求他附上出處，對照原卷確認後再採用",
+     "C": "換一位更會算的算命仙重問",
+     "D": "把所有卷子再給他一次，讓他重算"
+    },
+    "answer": "B",
+    "rationale": "說得流暢，不等於說得正確。資料缺漏時，AI 可能把推測包裝成結論，也就是「幻覺」。判斷可不可信，第一步是看出處。"
+   },
+   {
+    "id": "pre_02",
+    "construct": "AI能力與選題",
+    "concept": "影響力 × 可行性",
+    "stem": "四方村有四封求救信，哪一封最該先處理？",
+    "options": {
+     "A": "影響很大，但需要的資料還散在各地，沒人整理",
+     "B": "影響很小，但馬上就做得到",
+     "C": "影響很大，資料齊全，也有人懂這件事",
+     "D": "影響很小，工程卻很浩大"
+    },
+    "answer": "C",
+    "rationale": "用「影響力 × 可行性」排序，先做價值高又做得到的事。"
+   },
+   {
+    "id": "pre_03",
+    "construct": "收",
+    "concept": "定場景",
+    "stem": "要找「玄鐵甲在高溫下能不能用」，第一步應該是？",
+    "options": {
+     "A": "先界定問題：對象、溫度、時間、用途等條件",
+     "B": "把所有跟玄鐵有關的資料都收進來",
+     "C": "先請 AI 把所有卷子整理一遍",
+     "D": "先找最厚的那一卷"
+    },
+    "answer": "A",
+    "rationale": "問題問得越清楚，要收的資料就越少、越準。資料不是越多越好，而是越對越好。"
+   },
+   {
+    "id": "pre_04",
+    "construct": "收",
+    "concept": "定權威",
+    "stem": "一卷寫「玄鐵甲耐 350 刻火」，另一卷寫「耐 280 刻火」。應該怎麼做？",
+    "options": {
+     "A": "取兩者的平均值",
+     "B": "採用數字比較高的那一卷",
+     "C": "採用最常被人引用的那一卷",
+     "D": "查兩卷的作者、版本、日期，以及有沒有經過正式驗證，以權威來源為準"
+    },
+    "answer": "D",
+    "rationale": "說法衝突時，要依來源的權威性和版本判斷，不能取平均，也不能看數字漂不漂亮。"
+   },
+   {
+    "id": "pre_05",
+    "construct": "煉",
+    "concept": "保留脈絡",
+    "stem": "原文寫著「連續兩個時辰內，耐 280 刻火」。整理的時候應該怎麼處理？",
+    "options": {
+     "A": "只留「耐 280 刻火」，比較精簡",
+     "B": "把數值、單位和條件一起保留",
+     "C": "改寫成「耐高溫」",
+     "D": "只留下條件"
+    },
+    "answer": "B",
+    "rationale": "拆開的句子會說謊。條件、單位和出處要跟數值一起保留。"
+   },
+   {
+    "id": "pre_06",
+    "construct": "煉",
+    "concept": "缺口補強",
+    "stem": "祕卷缺了最後三頁。應該怎麼做？",
+    "options": {
+     "A": "請神算子依前文推測，把內容補寫出來",
+     "B": "當作沒有缺頁，直接用現有內容下結論",
+     "C": "把整卷刪掉",
+     "D": "標記缺口，向原作者或其他可信來源補齊"
+    },
+    "answer": "D",
+    "rationale": "缺口要誠實標示，並從可信來源補齊，絕對不能用 AI「編」出來。"
+   },
+   {
+    "id": "pre_07",
+    "construct": "存與懂",
+    "concept": "留依據",
+    "stem": "藏經閣要存放整理好的重點。最重要的是什麼？",
+    "options": {
+     "A": "字越少越好",
+     "B": "依完成時間排列",
+     "C": "每一條結論都能追回原始的卷名、版本和頁數",
+     "D": "只存結論，不存原文"
+    },
+    "answer": "C",
+    "rationale": "每一條結論都要查得回出處，之後才能驗證和修正。"
+   },
+   {
+    "id": "pre_08",
+    "construct": "存與懂",
+    "concept": "共用定義",
+    "stem": "鍛造房的卷寫「火候三級」，試火場的卷寫「280 刻火」。比較兩卷之前應該先？",
+    "options": {
+     "A": "確認兩種用語各代表什麼，統一定義後再比較",
+     "B": "以試火場為準，忽略鍛造房的說法",
+     "C": "直接當成同一件事",
+     "D": "交給 AI 自己判斷"
+    },
+    "answer": "A",
+    "rationale": "不同單位對同一個詞可能有不同定義，要先對齊用語，比較才有意義。"
+   },
+   {
+    "id": "pre_09",
+    "construct": "用",
+    "concept": "檢索方法（GraphRAG）",
+    "stem": "谷民問：「換了新的齒輪材質，會影響哪幾座水車？」最適合哪種找法？",
+    "options": {
+     "A": "一次把所有卷子讀完",
+     "B": "找出最相關的一段文字（RAG）",
+     "C": "直接問神算子",
+     "D": "沿著「齒輪 → 材質 → 水車」的關係追查（GraphRAG）"
+    },
+    "answer": "D",
+    "rationale": "要把好幾條事實串起來才能回答的問題，適合沿著關係追查。"
+   },
+   {
+    "id": "pre_10",
+    "construct": "用",
+    "concept": "Recall 和 Precision",
+    "stem": "檢索童子找回 20 份資料，其中只有 2 份有用，但關鍵資料全都找到了。這種情況是？",
+    "options": {
+     "A": "Recall 低、Precision 高",
+     "B": "Recall 高、Precision 低",
+     "C": "兩者都高",
+     "D": "兩者都低"
+    },
+    "answer": "B",
+    "rationale": "該找的都找到了，所以 Recall（找得齊）高；找到的多半沒用，所以 Precision（找得準）低。"
+   },
+   {
+    "id": "pre_11",
+    "construct": "管",
+    "concept": "查源頭 → 改版 → 驗證 → 正式套用",
+    "stem": "正式發布的劍譜被發現有錯。正確的處理順序是？",
+    "options": {
+     "A": "立刻燒掉，重新寫一本",
+     "B": "改好新版就直接發布",
+     "C": "查源頭 → 改版 → 驗證 → 正式套用，並停用舊版",
+     "D": "先發公告，之後再慢慢查"
+    },
+    "answer": "C",
+    "rationale": "先查出問題從哪裡來，修正要留紀錄，驗證過才正式發布，並明確停用舊版。"
+   },
+   {
+    "id": "pre_12",
+    "construct": "管",
+    "concept": "Data Product 要有負責人",
+    "stem": "要讓一部真經長期可信，最關鍵的是？",
+    "options": {
+     "A": "指定負責人，並訂好改版規則和定期檢視",
+     "B": "讓大家一起管",
+     "C": "放在藏經閣最顯眼的位置",
+     "D": "每年全部重寫一次"
+    },
+    "answer": "A",
+    "rationale": "「大家一起管」就等於沒人管。可信的 Data Product 要有明確的負責人和治理規則。"
+   }
+  ]
+ }
+}

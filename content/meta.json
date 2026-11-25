@@ -1,0 +1,234 @@
+{
+ "meta": {
+  "build": "M3",
+  "ch2_handbook": [
+   "std",
+   "shou",
+   "lian",
+   "cun",
+   "dong",
+   "fb",
+   "pulse"
+  ],
+  "ch3_handbook": [
+   "chunk",
+   "route",
+   "agent",
+   "yong"
+  ],
+  "ch4_handbook": [
+   "g_source",
+   "g_five",
+   "g_product",
+   "g_life"
+  ],
+  "est_minutes": 145,
+  "language": "zh-Hant",
+  "scope": [
+   "prologue",
+   "ch1",
+   "pretest",
+   "ch2",
+   "ch3",
+   "ch4",
+   "posttest",
+   "ending"
+  ],
+  "title": "數據江湖：可信真經傳",
+  "updated": "2026-11-25",
+  "version": "1.0.0-rc1",
+  "owner": "NPE（智慧管理處・課程負責人）",
+  "content_source": "Day1–Day4 資料治理課程講義；美術 prompt 見 docs/SOURCES.md",
+  "changelog": "docs/CHANGELOG.md"
+ },
+ "rules": {
+  "ch1_rating": [
+   {
+    "max_mistakes": 2,
+    "rating": "甲"
+   },
+   {
+    "max_mistakes": 6,
+    "rating": "乙"
+   },
+   {
+    "max_mistakes": 999,
+    "rating": "丙"
+   }
+  ],
+  "ch2_rating": [
+   {
+    "max_mistakes": 3,
+    "rating": "甲"
+   },
+   {
+    "max_mistakes": 7,
+    "rating": "乙"
+   },
+   {
+    "max_mistakes": 999,
+    "rating": "丙"
+   }
+  ],
+  "ch3_rating": [
+   {
+    "max_mistakes": 3,
+    "rating": "甲"
+   },
+   {
+    "max_mistakes": 7,
+    "rating": "乙"
+   },
+   {
+    "max_mistakes": 999,
+    "rating": "丙"
+   }
+  ],
+  "ch4_rating": [
+   {
+    "max_mistakes": 3,
+    "rating": "甲"
+   },
+   {
+    "max_mistakes": 7,
+    "rating": "乙"
+   },
+   {
+    "max_mistakes": 999,
+    "rating": "丙"
+   }
+  ],
+  "credibility_min": 0,
+  "credibility_start": 100,
+  "direct_start": {
+   "credibility": 100,
+   "items": [
+    "hb",
+    "tag",
+    "fire",
+    "thanks",
+    "book1",
+    "card_matrix"
+   ],
+   "partial_run": true,
+   "party": [
+    "xiaowang",
+    "shensuanzi"
+   ],
+   "pretest": "not_taken"
+  },
+  "direct_start_ch3": {
+   "credibility": 100,
+   "items": [
+    "hb",
+    "tag",
+    "fire",
+    "thanks",
+    "book1",
+    "card_matrix",
+    "gappage",
+    "dingben",
+    "zhenjing1"
+   ],
+   "partial_run": true,
+   "party": [
+    "xiaowang",
+    "shensuanzi"
+   ],
+   "pretest": "not_taken",
+   "skills": "all_ch2"
+  },
+  "direct_start_ch4": {
+   "agents": [
+    "tongzi",
+    "jianke",
+    "daogu"
+   ],
+   "credibility": 100,
+   "items": [
+    "hb",
+    "tag",
+    "fire",
+    "thanks",
+    "book1",
+    "card_matrix",
+    "gappage",
+    "dingben",
+    "zhenjing1",
+    "seal",
+    "book_yong"
+   ],
+   "partial_run": true,
+   "party": [
+    "xiaowang",
+    "shensuanzi"
+   ],
+   "realm": 2
+  },
+  "ending": {
+   "mistake_tiers": {
+    "high": [
+     0,
+     8
+    ],
+    "low": [
+     19,
+     999
+    ],
+    "mid": [
+     9,
+     18
+    ]
+   },
+   "partial_tiers": {
+    "high": [
+     0,
+     3
+    ],
+    "low": [
+     8,
+     999
+    ],
+    "mid": [
+     4,
+     7
+    ]
+   },
+   "post_tiers": {
+    "high": [
+     10,
+     12
+    ],
+    "low": [
+     0,
+     6
+    ],
+    "mid": [
+     7,
+     9
+    ]
+   }
+  },
+  "hallucination_mode": "fixed",
+  "mistake_penalty": 5,
+  "no_double_penalty_same_point": true,
+  "resume": "chapter_start",
+  "scored_points": [
+   "2-1-scene",
+   "2-1-filter",
+   "2-1-authority",
+   "2-2-context",
+   "2-2-gap",
+   "2-4-path",
+   "2-4-conclusion",
+   "battle:twin2:1",
+   "battle:twin2:2",
+   "battle:twin2:3",
+   "battle:twin2:4",
+   "battle:twin2:5"
+  ],
+  "tutorial_trap_not_scored": [
+   "0-3"
+  ]
+ }
+}

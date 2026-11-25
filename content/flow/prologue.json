@@ -1,0 +1,279 @@
+{
+ "chapter_label": "序章・初入江湖",
+ "nodes": [
+  {
+   "bg": "clouds",
+   "cast": [],
+   "id": "0-1",
+   "skippable": true,
+   "type": "scene"
+  },
+  {
+   "speaker": "narrator",
+   "text": "數據江湖，武學原本靠前輩口耳相傳。",
+   "type": "say"
+  },
+  {
+   "speaker": "narrator",
+   "text": "某天，天下第一藏經塔崩塌，萬卷祕笈散落四方。有的殘缺，有的重複，有的互相矛盾。",
+   "type": "say"
+  },
+  {
+   "fog": true,
+   "type": "fx"
+  },
+  {
+   "speaker": "narrator",
+   "text": "從此江湖上出現一股妖氣，叫做「幻覺心魔」。它最擅長的，是把謠言說得像真經。",
+   "type": "say"
+  },
+  {
+   "fog": false,
+   "type": "fx"
+  },
+  {
+   "bg": "inn",
+   "cast": [
+    "xiaowang",
+    "innkeeper",
+    "shensuanzi"
+   ],
+   "id": "0-2",
+   "type": "scene"
+  },
+  {
+   "speaker": "xiaowang",
+   "text": "三年前，師父照一卷祕卷打了一副玄鐵甲。那卷寫著「可耐千刻火」，說得頭頭是道。",
+   "type": "say"
+  },
+  {
+   "speaker": "xiaowang",
+   "text": "結果甲在火場裡裂開，穿甲的鏢師受了重傷。從那天起，師父封了爐，再也沒打過鐵。",
+   "type": "say"
+  },
+  {
+   "speaker": "xiaowang",
+   "text": "我下山，是要找一部真正能信的玄鐵甲鍛法，讓師父重新開爐……可是江湖這麼大，祕卷這麼亂，從哪裡開始找？",
+   "type": "say"
+  },
+  {
+   "speaker": "innkeeper",
+   "text": "少俠是頭一次下山吧？想找什麼，可以問角落那位「神算子」。他號稱上知天文、下知地理，什麼都答得出來。",
+   "type": "say"
+  },
+  {
+   "speaker": "shensuanzi",
+   "text": "哈哈哈！少俠有緣。把你身上所有的卷子都給我，我一算就知道答案。",
+   "type": "say"
+  },
+  {
+   "id": "0-3",
+   "type": "scene"
+  },
+  {
+   "speaker": "system",
+   "text": "小王身上有 7 卷祕笈，都是各地撿來的，來源不明。",
+   "type": "say"
+  },
+  {
+   "id": "0-3",
+   "options": [
+    {
+     "key": "A",
+     "label": "把 7 卷全部交給神算子",
+     "then": []
+    },
+    {
+     "key": "B",
+     "label": "先問神算子：「你是怎麼算的？」",
+     "then": [
+      {
+       "speaker": "shensuanzi",
+       "text": "怎麼算？憑感覺嘛！來來來，卷子交出來就對了。",
+       "type": "say"
+      }
+     ]
+    }
+   ],
+   "prompt": "要怎麼做？",
+   "scored": false,
+   "type": "choice"
+  },
+  {
+   "id": "0-3A",
+   "type": "scene"
+  },
+  {
+   "actor": "shensuanzi",
+   "add": "purple",
+   "type": "fx"
+  },
+  {
+   "speaker": "shensuanzi",
+   "text": "（羅盤飛轉）算出來了！玄鐵甲用「三昧真火」鍛七天七夜，可以扛住任何烈火。我很確定，確定到沒有朋友！",
+   "type": "say"
+  },
+  {
+   "speaker": "xiaowang",
+   "text": "哇，好具體！那……出處是哪一卷？",
+   "type": "say"
+  },
+  {
+   "speaker": "shensuanzi",
+   "text": "出處？呃……大概是第三卷吧？還是第五卷？反正我說得這麼流暢，一定沒錯！",
+   "type": "say"
+  },
+  {
+   "fog": true,
+   "type": "fx"
+  },
+  {
+   "speaker": "narrator",
+   "text": "小王翻開第三卷和第五卷，上面根本沒有「三昧真火」四個字。卷軸冒出淡紫色的光。",
+   "type": "say"
+  },
+  {
+   "speaker": "xiaowang",
+   "text": "……卷子裡沒有這句話！",
+   "type": "say"
+  },
+  {
+   "speaker": "shensuanzi",
+   "text": "（墨鏡滑下）哎呀，我只是把幾卷的內容「接起來」而已，聽起來很合理不是嗎？",
+   "type": "say"
+  },
+  {
+   "speaker": "xiaowang",
+   "text": "（握緊拳頭）……師父當年信的那一卷，是不是也是這樣「接起來」的？",
+   "type": "say"
+  },
+  {
+   "fog": false,
+   "type": "fx"
+  },
+  {
+   "actor": "shensuanzi",
+   "remove": "purple",
+   "type": "fx"
+  },
+  {
+   "hb": "tip1",
+   "type": "tip"
+  },
+  {
+   "bg": "inn",
+   "cast": [
+    "xiaowang",
+    "yunsou",
+    "shensuanzi"
+   ],
+   "id": "0-4",
+   "type": "scene"
+  },
+  {
+   "speaker": "yunsou",
+   "text": "神算子又在騙小孩了？",
+   "type": "say"
+  },
+  {
+   "speaker": "shensuanzi",
+   "text": "唉唷，雲老前輩！我哪有騙，只是……還沒驗證而已。",
+   "type": "say"
+  },
+  {
+   "speaker": "xiaowang",
+   "text": "所以……卷子亂的時候，算得再快，也只是更快猜錯？",
+   "type": "say"
+  },
+  {
+   "speaker": "yunsou",
+   "text": "（撚鬚一笑）你自己說出來了。卷子理清楚，答案才會可信。",
+   "type": "say"
+  },
+  {
+   "speaker": "xiaowang",
+   "text": "那要怎麼整理？",
+   "type": "say"
+  },
+  {
+   "speaker": "yunsou",
+   "text": "江湖上有六大門派，分別精通「收、煉、存、懂、用、管」六門功夫。你得一一拜師。不過在那之前，老夫得先看看你的根基。",
+   "type": "say"
+  },
+  {
+   "id": "0-5",
+   "type": "scene"
+  },
+  {
+   "speaker": "yunsou",
+   "text": "這 12 道題，答不出來也沒關係，老夫只是想知道你現在的功力。照直覺作答就好。",
+   "type": "say"
+  },
+  {
+   "interlude_speaker": "yunsou",
+   "interludes": {
+    "4": "嗯，繼續。",
+    "8": "過半了，別急。"
+   },
+   "set": "pretest",
+   "type": "quiz"
+  },
+  {
+   "speaker": "system",
+   "text": "根基評定完成。",
+   "type": "say"
+  },
+  {
+   "speaker": "yunsou",
+   "text": "（收起竹籤）嗯……有天分，但還沒開竅。",
+   "type": "say"
+  },
+  {
+   "item": "hb",
+   "type": "gain"
+  },
+  {
+   "id": "0-6",
+   "type": "scene"
+  },
+  {
+   "speaker": "shensuanzi",
+   "text": "雲老前輩，讓我跟著這孩子吧！我算得快，只要有人幫我把關，我還是很有用的！",
+   "type": "say"
+  },
+  {
+   "speaker": "yunsou",
+   "text": "（點頭）也好。少俠記住：神算子是好幫手，但你得當他的師父，不能當他的信徒。",
+   "type": "say"
+  },
+  {
+   "type": "party_add",
+   "who": "shensuanzi"
+  },
+  {
+   "speaker": "system",
+   "text": "神算子加入隊伍。\n特性【神速推演】：能快速整理和生成答案。\n弱點【無據妄言】：證據不足時，可能說出幻覺答案。",
+   "type": "say"
+  },
+  {
+   "hb": "tip2",
+   "type": "tip"
+  },
+  {
+   "speaker": "yunsou",
+   "text": "往東走是「四方村」。最近那裡妖氣很重，先去看看吧。",
+   "type": "say"
+  },
+  {
+   "speaker": "system",
+   "text": "畫面上方的「可信度」，代表江湖對真經的信任。答錯一次，心魔就壯大一分。",
+   "type": "say"
+  },
+  {
+   "chapter": "prologue",
+   "next": "ch1",
+   "show_result": false,
+   "type": "chapter_end"
+  }
+ ]
+}
