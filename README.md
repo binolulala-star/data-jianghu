@@ -8,7 +8,8 @@
 | 負責人 | IMO（智慧管理處） |
 | 長度 | 約 145 分鐘（序章到終章；各章可單獨開始） |
 | 對應課程 | 資料治理 Day1–Day4 |
-| 線上版 | https://claude.ai/artifact/Gv3q6HoQ8vn8BEh3gGXfsY |
+| 線上版 | https://binolulala-star.github.io/data-jianghu/ |
+| 原始碼 | https://github.com/binolulala-star/data-jianghu（main：原始碼；gh-pages：網頁版） |
 
 這款遊戲教的是資料治理，所以它自己的內容，也照遊戲裡的六門功夫來管。
 
@@ -77,7 +78,7 @@ dist/               打包輸出（不進版本控制）
 2. 執行 `python3 tools/build.py`，確認「0 個錯誤」。警告要逐條判斷，留著的要寫進異動紀錄。
 3. 在瀏覽器打開 `dist/index.html`，至少走過改到的章節。
 4. 在 [docs/CHANGELOG.md](docs/CHANGELOG.md) 記下改了什麼、為什麼改。
-5. `git commit`，再把 `dist/` 發布到線上版。
+5. `git commit` 並推上 `main`；再把 `dist/` 的內容（index.html、art/、.nojekyll）推上 `gh-pages` 分支，GitHub Pages 會自動更新。
 
 ## 管：誰負責、怎麼攔住錯誤
 
