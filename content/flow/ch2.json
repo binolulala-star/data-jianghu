@@ -188,9 +188,14 @@
      "type": "say"
     },
     {
+     "type": "say",
+     "speaker": "shensuanzi",
+     "text": "那……要怎樣，下次才不會又亂？"
+    },
+    {
+     "type": "say",
      "speaker": "tiexin",
-     "text": "要講清楚誰負責、新東西進來怎麼處理、標籤怎麼寫、有沒有人或機關自動提醒，下次才不會又亂。",
-     "type": "say"
+     "text": "誰負責、新東西進來怎麼處理、標籤怎麼寫、有沒有人或機關自動提醒。全講清楚。"
     }
    ],
    "prompt": "這三包乾糧，哪裡不對勁？",
@@ -368,9 +373,9 @@
         "type": "say"
        },
        {
-        "speaker": "popo",
-        "text": "卷子不是越多越好，是越對越好。",
-        "type": "say"
+        "type": "say",
+        "speaker": "xiaowang",
+        "text": "（從卷軸堆裡爬出來）……卷子不是越多越好。"
        }
       ],
       "correct": false,
@@ -390,9 +395,9 @@
         "type": "say"
        },
        {
-        "speaker": "popo",
-        "text": "問題都還沒說清楚，再會算的人也只能猜。",
-        "type": "say"
+        "type": "say",
+        "speaker": "xiaowang",
+        "text": "……問題都還沒說清楚，再會算也只能猜。"
        }
       ],
       "correct": false,
@@ -402,9 +407,9 @@
      {
       "consequence": [
        {
+        "type": "say",
         "speaker": "popo",
-        "text": "最新最厚的那卷，講的可能是別的甲、別的谷。先說清楚要問什麼，才知道哪卷是你要的。",
-        "type": "say"
+        "text": "最新最厚的那卷，講的可能是別的甲、別的谷。"
        }
       ],
       "correct": false,
@@ -422,9 +427,14 @@
     "type": "say"
    },
    {
+    "type": "say",
+    "speaker": "shensuanzi",
+    "text": "要找來源？書架就在那邊，我從第一排開始讀！"
+   },
+   {
+    "type": "say",
     "speaker": "popo",
-    "text": "第二式・找來源。沿著事情是怎麼做出來的去找，不要沿著書架去找。試火場、鍛造房、茶樓，各有各的卷。",
-    "type": "say"
+    "text": "書架是照書名排的，不是照事情怎麼發生排的。第二式・找來源：試火場、鍛造房、茶樓，各有各的卷。"
    },
    {
     "answer_field": "source",
@@ -451,9 +461,14 @@
     "kind": "sort",
     "on_success": [
      {
+      "type": "say",
+      "speaker": "xiaowang",
+      "text": "等等，還有一種來源不在書架上——四方村老師傅的看火心得，我一直帶在身上！"
+     },
+     {
+      "type": "say",
       "speaker": "popo",
-      "text": "還有一種來源不在書架上：人的經驗。四方村老師傅的看火心得，你不是帶在身上嗎？那也算。",
-      "type": "say"
+      "text": "（瞇眼笑）算你有心。人的經驗，也是來源。"
      }
     ],
     "on_wrong": "籃子搖了搖頭。看看卷首，是誰寫的？",
@@ -462,9 +477,14 @@
     "type": "minigame"
    },
    {
+    "type": "say",
+    "speaker": "xiaowang",
+    "text": "十二卷……全都要讀嗎？"
+   },
+   {
+    "type": "say",
     "speaker": "popo",
-    "text": "第三式・篩資料。12 卷裡，只留下和「玄鐵甲之問」真正有關的。",
-    "type": "say"
+    "text": "第三式・篩資料：只留下和「玄鐵甲之問」真正有關的。"
    },
    {
     "answer": [
@@ -575,14 +595,19 @@
     "type": "say"
    },
    {
+    "type": "say",
     "speaker": "popo",
-    "text": "一項資料，只認一個權威來源。不然神算子今天說 350、明天說 280，誰也不知道該信哪個。",
-    "type": "say"
+    "text": "（點頭）一項資料，只認一個權威來源。"
    },
    {
+    "type": "say",
+    "speaker": "shensuanzi",
+    "text": "四卷都認好了……可是過兩天，我一定又忘了哪卷是哪卷。"
+   },
+   {
+    "type": "say",
     "speaker": "popo",
-    "text": "第五式・補 Metadata。拿出你在書院得到的書名標籤，替四卷貼上標籤。分三類貼：講什麼的（業務）、哪一版的（技術）、誰負責的（管理）。",
-    "type": "say"
+    "text": "所以要貼標籤。第五式・補 Metadata：講什麼（業務）、哪一版（技術）、誰負責（管理）。拿出你在書院得到的書名標籤。"
    },
    {
     "groups": {
@@ -720,9 +745,14 @@
     "uses_item": "tag"
    },
    {
+    "type": "say",
+    "speaker": "xiaowang",
+    "text": "標籤都貼好了，可以收進來了吧？"
+   },
+   {
+    "type": "say",
     "speaker": "popo",
-    "text": "第六式・作品質。卷子進門前，先過五道關：完整、一致、唯一、相依、有效。四卷裡藏了五個問題，找出來。",
-    "type": "say"
+    "text": "還沒。第六式・作品質：進門前先過五道關——完整、一致、唯一、相依、有效。四卷裡藏了五個問題。"
    },
    {
     "id": "2-1-quality",
@@ -831,9 +861,9 @@
     "type": "say"
    },
    {
+    "type": "say",
     "speaker": "danlu",
-    "text": "好，用途清楚了，就知道哪些不能丟：數值、單位、條件、出處。這是第一式・用途導向。",
-    "type": "say"
+    "text": "好。用途清楚，就知道哪些不能丟：數值、單位、條件、出處。第一式・用途導向。"
    },
    {
     "speaker": "shensuanzi",
@@ -846,9 +876,14 @@
     "type": "say"
    },
    {
+    "type": "say",
+    "speaker": "shensuanzi",
+    "text": "四卷一起丟進同一座爐，一次煉完！"
+   },
+   {
+    "type": "say",
     "speaker": "danlu",
-    "text": "第二式・適性解析。我這裡有四座爐，文字、表格、圖、經驗，各有各的煉法。",
-    "type": "say"
+    "text": "文字、表格、圖、經驗，一座爐？第二式・適性解析：各有各的煉法。"
    },
    {
     "id": "2-2-parse",
@@ -887,9 +922,9 @@
     "kind": "match",
     "on_success": [
      {
-      "speaker": "danlu",
-      "text": "一份文件，不能只用一種方法煉。四方村那份心得，在這裡派上用場了吧。",
-      "type": "say"
+      "type": "say",
+      "speaker": "xiaowang",
+      "text": "原來四方村老師傅的心得，要放進經驗爐裡煉。"
      }
     ],
     "prompt": "把每一卷放進最適合的丹爐",
@@ -974,11 +1009,6 @@
         "speaker": "danlu",
         "text": "一字不漏是保住了，可是神算子得從整頁裡自己挖條件，挖錯一次就出事。",
         "type": "say"
-       },
-       {
-        "speaker": "danlu",
-        "text": "數值、單位、條件、出處，要整理好放在一起。",
-        "type": "say"
        }
       ],
       "correct": false,
@@ -991,9 +1021,14 @@
     "type": "point"
    },
    {
+    "type": "say",
+    "speaker": "shensuanzi",
+    "text": "煉好了！保證一字不差。"
+   },
+   {
+    "type": "say",
     "speaker": "danlu",
-    "text": "第四式・品質驗證。煉好的丹，我抽查三處。檢查要分三件事：有沒有找到、有沒有放對、有沒有讀對。",
-    "type": "say"
+    "text": "一字不差？我抽查三處。第四式・品質驗證：看有沒有找到、有沒有放對、有沒有讀對。"
    },
    {
     "id": "2-2-verify",
@@ -1039,9 +1074,9 @@
     "type": "minigame"
    },
    {
+    "type": "say",
     "speaker": "danlu",
-    "text": "第五式・缺口補強。試火錄最後三頁不見了。怎麼辦？",
-    "type": "say"
+    "text": "試火錄最後三頁不見了。怎麼辦？"
    },
    {
     "fig": "pages",
@@ -1158,14 +1193,14 @@
     "type": "scene"
    },
    {
-    "speaker": "danlu",
-    "text": "第六式・回饋改進。今天修了好幾處，下次遇到一樣的問題，還要從頭摸索嗎？",
-    "type": "say"
+    "type": "say",
+    "speaker": "shensuanzi",
+    "text": "今天修了好幾處！下次遇到一樣的問題，我再從頭修一次就好。"
    },
    {
+    "type": "say",
     "speaker": "danlu",
-    "text": "修一次，留成案例；同樣的錯反覆出現，整理成規則；整套做法穩了，寫成招式譜，誰拿到都能照著打。",
-    "type": "say"
+    "text": "（又舉起火鉗）第六式・回饋改進：修一次，留成案例；反覆出現，整理成規則；做法穩了，寫成招式譜。"
    },
    {
     "bins": [
@@ -1194,9 +1229,9 @@
     "kind": "sort",
     "on_success": [
      {
+      "type": "say",
       "speaker": "danlu",
-      "text": "一開始，人主導、神算子幫忙；規則驗證過，讓神算子先做、人來核准；最後通過檢查的就自動放行，人只管例外和抽查。",
-      "type": "say"
+      "text": "一開始人主導、神算子幫忙；規則穩了，神算子先做、人來核准；最後人只管例外和抽查。"
      },
      {
       "speaker": "shensuanzi",
@@ -1335,14 +1370,14 @@
     "type": "choice"
    },
    {
-    "speaker": "cangjing",
-    "text": "存派四式，各回答一個問題：你憑什麼這樣說？我能拿來比嗎？不記得名字找得到嗎？改了這個會影響別的嗎？",
-    "type": "say"
+    "type": "say",
+    "speaker": "shensuanzi",
+    "text": "那我把讀懂的都記在腦子裡，有人問就直接答！"
    },
    {
+    "type": "say",
     "speaker": "cangjing",
-    "text": "第一式・留依據。每顆丹都要蓋上出處印：卷名、版本、頁數。",
-    "type": "say"
+    "text": "有人問「憑什麼」，你怎麼答？第一式・留依據：每顆丹都蓋上出處印，卷名、版本、頁數。"
    },
    {
     "fields": [
@@ -1370,18 +1405,28 @@
     "type": "minigame"
    },
    {
+    "type": "say",
+    "speaker": "xiaowang",
+    "text": "剛才說的，把數字抽出來排成欄位——要怎麼拆？"
+   },
+   {
+    "type": "say",
     "speaker": "cangjing",
-    "text": "第二式・存事實。把一句話拆成四格：主角、性質、數值、條件。",
-    "type": "say"
+    "text": "第二式・存事實：一句話拆成四格，主角、性質、數值、條件。"
    },
    {
     "id": "2-3-split",
     "kind": "split",
     "on_success": [
      {
+      "type": "say",
+      "speaker": "shensuanzi",
+      "text": "所以「兩個時辰內的 280」和「一刻鐘的 280」……不能放在一起比？"
+     },
+     {
+      "type": "say",
       "speaker": "cangjing",
-      "text": "記住：同一個數字，條件不同就不能比。「兩個時辰內的 280」和「一刻鐘的 280」，是兩回事。",
-      "type": "say"
+      "text": "（點頭）條件不同，就是兩件事。"
      }
     ],
     "prompt": "把句子拆進四格",
@@ -1405,9 +1450,14 @@
     "type": "minigame"
    },
    {
+    "type": "say",
+    "speaker": "shensuanzi",
+    "text": "要是有人只記得「燒焦的那頁」，不記得「焦化」兩個字呢？"
+   },
+   {
+    "type": "say",
     "speaker": "cangjing",
-    "text": "第三式・建索引。來找東西的人分兩種：記得用詞的，和只記得大概的。兩種人都要找得到。",
-    "type": "say"
+    "text": "第三式・建索引：記得用詞的照字找，只記得大概的照意思找。兩條路都要鋪好。"
    },
    {
     "id": "2-3-index",
@@ -1460,9 +1510,9 @@
     "kind": "shelf",
     "on_success": [
      {
-      "speaker": "cangjing",
-      "text": "記得用詞的，照字找；只記得描述的，照意思找。兩條路都要鋪好。",
-      "type": "say"
+      "type": "say",
+      "speaker": "shensuanzi",
+      "text": "這下，只記得「燒焦那頁」的人，也找得到了！"
      }
     ],
     "pass_rule": "每張卡至少放對一格",
@@ -1492,9 +1542,9 @@
     "type": "minigame"
    },
    {
+    "type": "say",
     "speaker": "cangjing",
-    "text": "第四式・連關係。在事實之間拉紅線，誰和誰有關係，一目了然。",
-    "type": "say"
+    "text": "第四式・連關係：在事實之間拉紅線。"
    },
    {
     "answer": [
@@ -1525,14 +1575,14 @@
     ],
     "on_success": [
      {
-      "speaker": "cangjing",
-      "text": "看到了嗎？連起關係，就會發現還缺什麼。",
-      "type": "say"
+      "type": "say",
+      "speaker": "xiaowang",
+      "text": "線一連起來……缺頁那一塊，空在那裡好明顯！"
      },
      {
+      "type": "say",
       "speaker": "cangjing",
-      "text": "關係單純的，用一張關係表就夠了。要一層一層反覆追查，才值得建一整張關聯圖。",
-      "type": "say"
+      "text": "關係單純的，一張表就夠；要一層一層追查的，才值得建整張關聯圖。"
      }
     ],
     "prompt": "在事實卡之間拉出 3 條紅線",
@@ -1654,14 +1704,24 @@
     "type": "minigame"
    },
    {
-    "speaker": "tongyi",
-    "text": "對了，你們在藏經閣可能翻到一卷很像的：「玄鐵甲過火場，安然無恙」。那是舊式甲、一刻鐘的試火。很像，不代表能用。",
-    "type": "say"
+    "type": "say",
+    "speaker": "shensuanzi",
+    "text": "我在藏經閣翻到一卷寫「玄鐵甲過火場，安然無恙」！直接拿來用？"
    },
    {
+    "type": "say",
     "speaker": "tongyi",
-    "text": "第二式・檢索路徑。不同的問題，要走不同的路：查表路、尋字路、問意路、循線路。",
-    "type": "say"
+    "text": "那是舊式甲、一刻鐘的試火。很像，不代表能用。"
+   },
+   {
+    "type": "say",
+    "speaker": "xiaowang",
+    "text": "四個問題，都用同一種方法找嗎？"
+   },
+   {
+    "type": "say",
+    "speaker": "tongyi",
+    "text": "第二式・檢索路徑：查表、尋字、問意、循線。問題長什麼樣，就走哪條路。"
    },
    {
     "id": "2-4-path",
@@ -1733,9 +1793,14 @@
     }
    },
    {
+    "type": "say",
+    "speaker": "shensuanzi",
+    "text": "鍛造房說「火候三級」，試火場說「280 刻火」——三級聽起來比較高吧？"
+   },
+   {
+    "type": "say",
     "speaker": "tongyi",
-    "text": "第三式・共用定義。鍛造房說「火候三級」，試火場說「280 刻火」，這兩個能直接比嗎？先查對照表。",
-    "type": "say"
+    "text": "先別比。第三式・共用定義：查對照表。"
    },
    {
     "answer": "260～290 刻火",
@@ -1896,9 +1961,14 @@
     "type": "point"
    },
    {
+    "type": "say",
+    "speaker": "xiaowang",
+    "text": "先鎖條件，再查表、尋字、循線，最後還要回原卷核對……原來「懂」不是一步。"
+   },
+   {
+    "type": "say",
     "speaker": "tongyi",
-    "text": "一個問題，往往要走好幾條路：先鎖條件、查表、尋字、循線，最後還要回原卷核對。這才叫懂。",
-    "type": "say"
+    "text": "（微笑）這才叫懂。"
    },
    {
     "school": "dong",
@@ -2274,24 +2344,24 @@
    "type": "say"
   },
   {
+   "type": "say",
    "speaker": "popo",
-   "text": "收，是從問題出發，不是從書架出發。",
-   "type": "say"
+   "text": "（看向小王）四篇都在你手上了。說說看，學到了什麼？"
   },
   {
-   "speaker": "danlu",
-   "text": "煉，是一份文件用對方法，缺的就老實補。",
-   "type": "say"
+   "type": "say",
+   "speaker": "xiaowang",
+   "text": "收，是從問題出發，不是從書架出發；煉，是一份文件用對方法，缺的就老實補。"
   },
   {
+   "type": "say",
+   "speaker": "shensuanzi",
+   "text": "存，是讓下一次不必從頭再讀一遍；懂，是先聽懂問題，再選路，最後回原卷核對！"
+  },
+  {
+   "type": "say",
    "speaker": "cangjing",
-   "text": "存，是讓下一次不必從頭再讀一遍。",
-   "type": "say"
-  },
-  {
-   "speaker": "tongyi",
-   "text": "懂，是先聽懂問題，再選路，最後回原卷核對。",
-   "type": "say"
+   "text": "（和三位掌門相視一笑）都記住了。"
   },
   {
    "speaker": "tongyi",

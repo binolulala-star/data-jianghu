@@ -1255,14 +1255,29 @@
        "type": "say"
       },
       {
+       "type": "say",
+       "speaker": "xiaowang",
+       "text": "數字都沒算錯，船卻燒了？"
+      },
+      {
        "speaker": "shuoshu",
        "text": "第二樁：鑄劍坊改了劍柄的做法，卻沿用舊名號。新舊兩把劍分不清，出了事，查了好多年才查到是哪一把。",
        "type": "say"
       },
       {
+       "type": "say",
+       "speaker": "shensuanzi",
+       "text": "（小聲）新舊兩把劍同一個名號……換作是我，也分不出來。"
+      },
+      {
        "speaker": "shuoshu",
        "text": "第三樁：抄經房的抄錄機關，自作主張把幾個藥名改成了日子。錯字流進典籍，最後連藥名都只好改掉。",
        "type": "say"
+      },
+      {
+       "type": "say",
+       "speaker": "xiaowang",
+       "text": "藥名被改成日子，還一路抄進典籍……怎麼沒人發現？"
       },
       {
        "speaker": "shuoshu",

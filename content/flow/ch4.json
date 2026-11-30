@@ -358,9 +358,9 @@
    "type": "point"
   },
   {
-   "speaker": "yunsou",
-   "text": "對。神算子刪錯字，抄經房沒發現，各派照抄照練，一路錯下去。因為沒有人負責，也沒有規矩攔住它。",
-   "type": "say"
+   "type": "say",
+   "speaker": "xiaowang",
+   "text": "神算子刪錯字，抄經房沒發現，各派照抄照練……一路錯下去。因為沒有人負責，也沒有東西攔得住。"
   },
   {
    "speaker": "yue",
@@ -584,9 +584,19 @@
    "type": "fx"
   },
   {
+   "type": "say",
+   "speaker": "shensuanzi",
+   "text": "修好了！這下總算沒事了吧？"
+  },
+  {
+   "type": "say",
    "speaker": "yunsou",
-   "text": "修好這一次還不夠。根本原因是沒人負責、沒有規矩。規矩要寫下來，而且要能自動攔住。",
-   "type": "say"
+   "text": "下一次改版呢？還是靠運氣？"
+  },
+  {
+   "type": "say",
+   "speaker": "xiaowang",
+   "text": "……要有人負責，還要有規矩，能自動攔住。"
   },
   {
    "speaker": "daogu",
@@ -641,9 +651,9 @@
    "type": "say"
   },
   {
+   "type": "say",
    "speaker": "yue",
-   "text": "就拿你們一路整理的玄鐵甲吧。收、煉、存、懂、用都做過了，資料都在。",
-   "type": "say"
+   "text": "就拿你們一路整理的玄鐵甲吧。資料都在了。"
   },
   {
    "speaker": "xiaowang",
@@ -666,9 +676,14 @@
    "type": "say"
   },
   {
+   "type": "say",
+   "speaker": "xiaowang",
+   "text": "所以……整理好的卷子是藥材；真經要像成藥，寫清楚治什麼、怎麼用、誰做的？"
+  },
+  {
+   "type": "say",
    "speaker": "yue",
-   "text": "資料也一樣：整理好的卷子是藥材；真經，要像成藥。這就叫 Data Product。",
-   "type": "say"
+   "text": "對。這就叫 Data Product。"
   },
   {
    "button": "開始試煉",
@@ -888,11 +903,6 @@
         "speaker": "yue",
         "text": "我管得了全武林的規矩，卻不懂鍛甲的細節。我該做的是撐腰，不是簽每一部經書。",
         "type": "say"
-       },
-       {
-        "speaker": "xiaowang",
-        "text": "這部玄鐵甲真經，我想第一個帶回青石鎮，給師父看。",
-        "type": "say"
        }
       ],
       "correct": false,
@@ -917,6 +927,11 @@
     "label": "真經分工",
     "title": "玄鐵甲可信真經・分工",
     "type": "show"
+   },
+   {
+    "type": "say",
+    "speaker": "xiaowang",
+    "text": "這部玄鐵甲真經，我想第一個帶回青石鎮，給師父看。"
    }
   ],
   "stands": [
@@ -1331,24 +1346,24 @@
    "type": "say"
   },
   {
+   "type": "say",
    "speaker": "yue",
-   "text": "從今天起，武林不再由盟主一個人管所有經書。",
-   "type": "say"
+   "text": "（把五塊令牌交給收、煉、存、懂、用五派掌門）從今天起，各派管好自己的經書：誰負責、怎麼改版、誰能借。"
   },
   {
-   "speaker": "yue",
-   "text": "（把五塊令牌交給收、煉、存、懂、用五派掌門）各派管好自己領域的經書：誰負責、怎麼改版、誰能借。",
-   "type": "say"
+   "type": "say",
+   "speaker": "shensuanzi",
+   "text": "那第六塊呢？"
   },
   {
+   "type": "say",
    "speaker": "yue",
-   "text": "（把第六塊立在論劍峰）這一塊留在這裡，刻上共用的規矩：名詞、上架標準、分級。跨派的爭議，拿來這裡談。",
-   "type": "say"
+   "text": "（把它立在論劍峰）刻上共用的規矩：名詞、上架標準、分級。跨派的爭議，拿來這裡談。"
   },
   {
-   "speaker": "yunsou",
-   "text": "中央不集權，各派有人當責。這樣，經書才管得動。",
-   "type": "say"
+   "type": "say",
+   "speaker": "xiaowang",
+   "text": "各派自己管，但說同一種話……這樣，經書才管得動。"
   },
   {
    "speaker": "cangjing",

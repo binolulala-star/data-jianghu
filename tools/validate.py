@@ -73,6 +73,23 @@ def run(d, tpl, art_dir):
         node.flow = fl
         _walk(f, node)
 
+    # 長輩連續講話不超過兩句（中間只隔著演出效果 fx 也算連續）
+    elders = set(d['rules'].get('elders', []))
+    def runs(x, fl):
+        if isinstance(x, list):
+            streak = []
+            for n in x + [None]:
+                if isinstance(n, dict) and n.get('type') == 'fx': continue
+                if isinstance(n, dict) and n.get('type') == 'say' and n.get('speaker') in elders:
+                    streak.append(n); continue
+                if len(streak) > 2:
+                    W.append(f"[{fl}] 長輩連續講了 {len(streak)} 句（{'、'.join(chars[z['speaker']]['name'] for z in streak[:3])}…）：{streak[0]['text'][:18]}…")
+                streak = []
+            for n in x: runs(n, fl)
+        elif isinstance(x, dict):
+            for v in x.values(): runs(v, fl)
+    for fl, f in d['flow'].items(): runs(f, fl)
+
     for fl, f in d['flow'].items():
         h = f.get('hub') if isinstance(f, dict) else None
         if not h: continue
