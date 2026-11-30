@@ -35,8 +35,8 @@
    "ending"
   ],
   "title": "數據江湖：可信真經傳",
-  "updated": "2026-11-25",
-  "version": "1.0.0-rc1",
+  "updated": "2026-11-30",
+  "version": "1.1.0-rc1",
   "owner": "IMO（智慧管理處）",
   "content_source": "Day1–Day4 資料治理課程講義；美術 prompt 見 docs/SOURCES.md",
   "changelog": "docs/CHANGELOG.md"

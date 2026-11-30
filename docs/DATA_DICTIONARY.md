@@ -20,7 +20,7 @@
 | tests.json | pretest / posttest | 前測與後測，各 12 題，以 construct（能力面向）兩兩對應的平行題本 |
 | story.json | endings | 甲、乙、丙三種結局 |
 | | bonds | 江湖人情：三個關鍵選擇的記號與結局文字 |
-| flow/*.json | — | 各章劇情流程，依序為 prologue、ch1、ch2、ch3、ch4、finale |
+| flow/*.json | — | 各章劇情流程，依序為 prologue、ch1、ch2、ch3、ch4、finale。直線章節用 `nodes`；地圖章節用 `entry`（開場）、`areas`（各地點劇情）、`hub`（地圖設定）、`after_areas`（主線地點都完成後） |
 
 ## 二、命名規則
 
@@ -36,6 +36,17 @@
 | 記號（江湖人情） | 英文小寫底線 | `credit_master`、`warn_all`、`trust_ssz` |
 
 圖片規格：立繪高 960 px、透明背景；背景 16:9；圖示 192 × 192；一律 webp。
+
+### 地圖設定（hub）
+
+| 欄位 | 說明 |
+|---|---|
+| title、hint | 地圖標題、說明文字 |
+| map_bg | 地圖底圖用哪一張背景（沒填就用四方村地圖） |
+| return_scene | 回到地圖時的背景與登場角色 |
+| areas | 地點：key、label、x／y（百分比位置）、desc、after（前置地點）、optional（是否為支線） |
+| continue_label | 主線完成後「繼續主線」按鈕的文字 |
+| unlock_after_all | 主線地點都完成後接的段落（通常是 after_areas） |
 
 ## 三、劇情節點類型（flow 裡的 type）
 
@@ -80,6 +91,7 @@
 | quiz_answer / prepost_result | 前後測作答與比較 | set、qid、construct、option、correct、seconds、pre_total、post_total、by_construct |
 | recall_answer | 前情問答 | qid、option、correct |
 | flag | 留下江湖人情記號 | flag |
+| hub_pick | 在地圖上選地點 | area（地點，__go 表示繼續主線）、optional |
 | workcard | 結業任務 | action（later／done／done_private）、card（場景卡內容）、pokt、rating |
 | chapter_complete / ending / session_summary | 章節、結局、總結 | chapter、mistakes、rating、credibility、ending、post_total、chapters_done、sec |
 | realm_up / item_combine / skill_learn / agent_join | 成長事件 | from、to、item、school、agent |
@@ -99,6 +111,7 @@
 - 判斷用的記號（if、bonds），必須有地方設定（flag）。
 - 立繪、背景、結局插圖、道具圖示的檔案都必須存在。
 - 每個試玩紀錄欄位都必須列入 CSV 匯出。
+- 地圖：每個地點都有劇情、前置地點存在且不是支線、底圖存在、完成後的段落存在、至少一個主線地點。
 
 **警告：列出來，由負責人判斷**
 

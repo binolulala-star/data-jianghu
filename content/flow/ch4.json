@@ -1,6 +1,6 @@
 {
  "chapter_label": "終章・武林大會",
- "nodes": [
+ "entry": [
   {
    "bg": "lunjian",
    "cast": [
@@ -678,239 +678,428 @@
    "label": "圖解",
    "title": "散藥材和成藥",
    "type": "show"
-  },
-  {
-   "speaker": "shensuanzi",
-   "text": "說明卡我來！（得意）七欄，一下子就寫完了。",
-   "type": "say"
-  },
-  {
-   "speaker": "daogu",
-   "text": "寫得快不算數。有兩欄你自己都沒把握，標出來。",
-   "type": "say"
-  },
-  {
-   "id": "4-3-card",
-   "kind": "draft",
-   "on_success": [
-    {
-     "speaker": "daogu",
-     "text": "神算子起草，你回查，負責人簽名。這樣寫說明卡，又快又可信。",
-     "type": "say"
-    },
-    {
-     "speaker": "shensuanzi",
-     "text": "下次沒把握的地方，我一定先標出來。",
-     "type": "say"
-    }
-   ],
-   "on_wrong": [
-    {
-     "speaker": "daogu",
-     "text": "回查原卷，不要照神算子的草稿抄。試火錄試的是哪一種甲？對照表上火候三級寫的是多少？",
-     "type": "say"
-    }
-   ],
-   "prompt": "試煉一・說清楚：神算子起草的「真經說明卡」。有把握的直接確認；沒把握的兩欄，回查來源後改正",
-   "rows": [
-    {
-     "field": "名稱與用途",
-     "value": "玄鐵甲可信真經：回答玄鐵甲在高溫下能撐多久、該怎麼用"
-    },
-    {
-     "field": "可回答的問題",
-     "value": "「穿新式玄鐵甲走赤焰谷，要不要加強內襯？」答案附試火錄頁碼"
-    },
-    {
-     "answer": 0,
-     "check": "試火錄只試過哪一種甲？",
-     "conf": 58,
-     "field": "適用範圍",
-     "options": [
-      "新式玄鐵甲；不適用舊式玄鐵甲和玄鐵劍",
-      "所有玄鐵製品",
-      "新式和舊式玄鐵甲都適用",
-      "赤焰谷裡所有的護具"
-     ],
-     "source": "《玄鐵甲試火錄・定本》：試火對象為新式玄鐵甲；舊式玄鐵甲與玄鐵劍未試火。",
-     "value": "所有玄鐵製品"
-    },
-    {
-     "answer": 0,
-     "check": "通譯先生的對照表怎麼寫？",
-     "conf": 61,
-     "field": "用語定義",
-     "options": [
-      "火候三級 = 260～290 刻火",
-      "火候三級 = 300 刻火",
-      "火候三級 = 280 刻火",
-      "各鍛造房自行解讀，不必寫"
-     ],
-     "source": "通譯先生的對照表：鍛造房「火候三級」＝260～290 刻火。",
-     "value": "火候三級 = 300 刻火"
-    },
-    {
-     "field": "品檢結果",
-     "value": "試火錄與缺頁抄本已核對；地誌卷待覆核，覆核前不給 AI 引用"
-    },
-    {
-     "field": "新鮮度",
-     "value": "試火錄改版後 1 天內更新，標示版本與生效日"
-    },
-    {
-     "field": "分級與允許用途",
-     "value": "限山莊與護衛隊查詢；外傳或抄給他派，要另外申請"
-    }
-   ],
-   "scored": true,
-   "type": "minigame"
-  },
-  {
-   "speaker": "yue",
-   "text": "真經上架了。來借的人，需要各不相同。誰能借、借什麼，交給你判斷。",
-   "type": "say"
-  },
-  {
-   "id": "4-3-access",
-   "items": [
-    {
-     "answer": "a_catalog",
-     "id": "u_smith",
-     "label": "鐵匠：想自己翻翻看，查甲的耐熱資料"
-    },
-    {
-     "answer": "a_agent",
-     "id": "u_guard",
-     "label": "商隊護衛：想問「這條路線要不要加強內襯？」"
-    },
-    {
-     "answer": "a_api",
-     "id": "u_disciple",
-     "label": "外派弟子：想把資料接到自己工坊的機關裡"
-    },
-    {
-     "answer": "a_scope",
-     "id": "u_vet",
-     "label": "老兵：拿著二十年前的舊式玄鐵甲，想問能不能進赤焰谷"
-    }
-   ],
-   "kind": "match",
-   "note": "每種方式用一次。",
-   "on_success": [
-    {
-     "speaker": "yue",
-     "text": "每個人都拿到他用得上的，也沒有人拿到不該拿的。",
-     "type": "say"
-    }
-   ],
-   "on_wrong": [
-    {
-     "speaker": "yue",
-     "text": "先確認適用，再談取用。舊式玄鐵甲沒試過火，硬給他答案，就是下一部殘影劍譜。",
-     "type": "say"
-    }
-   ],
-   "prompt": "試煉二・用得到：四位來借真經的人，各配一種取用方式",
-   "scored": true,
-   "submit": true,
-   "targets": [
-    {
-     "desc": "放進目錄，可依主題查到、自己翻閱",
-     "id": "a_catalog",
-     "name": "藏經閣目錄"
-    },
-    {
-     "desc": "開放給 AI 查，答案附出處",
-     "id": "a_agent",
-     "name": "神算子與 Agent 隊友"
-    },
-    {
-     "desc": "把資料接到對方工坊的機關裡",
-     "id": "a_api",
-     "name": "飛鴿傳書（API）"
-    },
-    {
-     "desc": "說明限制，並回報負責人評估",
-     "id": "a_scope",
-     "name": "不在適用範圍"
-    }
-   ],
-   "type": "minigame",
-   "why": {
-    "u_disciple": "要接進自己的機關，用 API 照格式取。",
-    "u_guard": "要判斷、要結論，交給神算子和 Agent 隊友，附出處。",
-    "u_smith": "想自己翻，給目錄就好。",
-    "u_vet": "舊式甲沒試過火，不在說明卡的適用範圍，不能硬給答案。"
+  }
+ ],
+ "areas": {
+  "card": [
+   {
+    "speaker": "shensuanzi",
+    "text": "說明卡我來！（得意）七欄，一下子就寫完了。",
+    "type": "say"
+   },
+   {
+    "speaker": "daogu",
+    "text": "寫得快不算數。有兩欄你自己都沒把握，標出來。",
+    "type": "say"
+   },
+   {
+    "id": "4-3-card",
+    "kind": "draft",
+    "on_success": [
+     {
+      "speaker": "daogu",
+      "text": "神算子起草，你回查，負責人簽名。這樣寫說明卡，又快又可信。",
+      "type": "say"
+     },
+     {
+      "speaker": "shensuanzi",
+      "text": "下次沒把握的地方，我一定先標出來。",
+      "type": "say"
+     }
+    ],
+    "on_wrong": [
+     {
+      "speaker": "daogu",
+      "text": "回查原卷，不要照神算子的草稿抄。試火錄試的是哪一種甲？對照表上火候三級寫的是多少？",
+      "type": "say"
+     }
+    ],
+    "prompt": "試煉一・說清楚：神算子起草的「真經說明卡」。有把握的直接確認；沒把握的兩欄，回查來源後改正",
+    "rows": [
+     {
+      "field": "名稱與用途",
+      "value": "玄鐵甲可信真經：回答玄鐵甲在高溫下能撐多久、該怎麼用"
+     },
+     {
+      "field": "可回答的問題",
+      "value": "「穿新式玄鐵甲走赤焰谷，要不要加強內襯？」答案附試火錄頁碼"
+     },
+     {
+      "answer": 0,
+      "check": "試火錄只試過哪一種甲？",
+      "conf": 58,
+      "field": "適用範圍",
+      "options": [
+       "新式玄鐵甲；不適用舊式玄鐵甲和玄鐵劍",
+       "所有玄鐵製品",
+       "新式和舊式玄鐵甲都適用",
+       "赤焰谷裡所有的護具"
+      ],
+      "source": "《玄鐵甲試火錄・定本》：試火對象為新式玄鐵甲；舊式玄鐵甲與玄鐵劍未試火。",
+      "value": "所有玄鐵製品"
+     },
+     {
+      "answer": 0,
+      "check": "通譯先生的對照表怎麼寫？",
+      "conf": 61,
+      "field": "用語定義",
+      "options": [
+       "火候三級 = 260～290 刻火",
+       "火候三級 = 300 刻火",
+       "火候三級 = 280 刻火",
+       "各鍛造房自行解讀，不必寫"
+      ],
+      "source": "通譯先生的對照表：鍛造房「火候三級」＝260～290 刻火。",
+      "value": "火候三級 = 300 刻火"
+     },
+     {
+      "field": "品檢結果",
+      "value": "試火錄與缺頁抄本已核對；地誌卷待覆核，覆核前不給 AI 引用"
+     },
+     {
+      "field": "新鮮度",
+      "value": "試火錄改版後 1 天內更新，標示版本與生效日"
+     },
+     {
+      "field": "分級與允許用途",
+      "value": "限山莊與護衛隊查詢；外傳或抄給他派，要另外申請"
+     }
+    ],
+    "scored": true,
+    "type": "minigame"
    }
-  },
-  {
-   "speaker": "yue",
-   "text": "最後一關。這部真經，要交給誰管？",
-   "type": "say"
-  },
-  {
-   "id": "4-3-owner",
-   "options": [
-    {
-     "consequence": [
-      {
-       "speaker": "yue",
-       "text": "大家一起管，就等於沒人管。殘影劍譜就是這樣來的。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "A",
-     "label": "大家一起管，誰發現問題誰就改"
-    },
-    {
-     "consequence": [
-      {
-       "speaker": "daogu",
-       "text": "AI 可以起草、可以檢查，但最後點頭的，必須是負責人。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "B",
-     "label": "交給神算子，他讀得最快也最多"
-    },
-    {
-     "consequence": [
-      {
-       "speaker": "yue",
-       "text": "我管得了全武林的規矩，卻不懂鍛甲的細節。我該做的是撐腰，不是簽每一部經書。",
-       "type": "say"
-      },
-      {
-       "speaker": "xiaowang",
-       "text": "這部玄鐵甲真經，我想第一個帶回青石鎮，給師父看。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "C",
-     "label": "交給武林盟主，他的地位最高"
-    },
-    {
-     "correct": true,
-     "key": "D",
-     "label": "鑄劍山莊試火場，最懂玄鐵甲的試火"
+  ],
+  "access": [
+   {
+    "speaker": "yue",
+    "text": "說明卡寫好了，真經可以上架。來借的人，需要各不相同。誰能借、借什麼，交給你判斷。",
+    "type": "say"
+   },
+   {
+    "id": "4-3-access",
+    "items": [
+     {
+      "answer": "a_catalog",
+      "id": "u_smith",
+      "label": "鐵匠：想自己翻翻看，查甲的耐熱資料"
+     },
+     {
+      "answer": "a_agent",
+      "id": "u_guard",
+      "label": "商隊護衛：想問「這條路線要不要加強內襯？」"
+     },
+     {
+      "answer": "a_api",
+      "id": "u_disciple",
+      "label": "外派弟子：想把資料接到自己工坊的機關裡"
+     },
+     {
+      "answer": "a_scope",
+      "id": "u_vet",
+      "label": "老兵：拿著二十年前的舊式玄鐵甲，想問能不能進赤焰谷"
+     }
+    ],
+    "kind": "match",
+    "note": "每種方式用一次。",
+    "on_success": [
+     {
+      "speaker": "yue",
+      "text": "每個人都拿到他用得上的，也沒有人拿到不該拿的。",
+      "type": "say"
+     }
+    ],
+    "on_wrong": [
+     {
+      "speaker": "yue",
+      "text": "先確認適用，再談取用。舊式玄鐵甲沒試過火，硬給他答案，就是下一部殘影劍譜。",
+      "type": "say"
+     }
+    ],
+    "prompt": "試煉二・用得到：四位來借真經的人，各配一種取用方式",
+    "scored": true,
+    "submit": true,
+    "targets": [
+     {
+      "desc": "放進目錄，可依主題查到、自己翻閱",
+      "id": "a_catalog",
+      "name": "藏經閣目錄"
+     },
+     {
+      "desc": "開放給 AI 查，答案附出處",
+      "id": "a_agent",
+      "name": "神算子與 Agent 隊友"
+     },
+     {
+      "desc": "把資料接到對方工坊的機關裡",
+      "id": "a_api",
+      "name": "飛鴿傳書（API）"
+     },
+     {
+      "desc": "說明限制，並回報負責人評估",
+      "id": "a_scope",
+      "name": "不在適用範圍"
+     }
+    ],
+    "type": "minigame",
+    "why": {
+     "u_disciple": "要接進自己的機關，用 API 照格式取。",
+     "u_guard": "要判斷、要結論，交給神算子和 Agent 隊友，附出處。",
+     "u_smith": "想自己翻，給目錄就好。",
+     "u_vet": "舊式甲沒試過火，不在說明卡的適用範圍，不能硬給答案。"
     }
+   }
+  ],
+  "owner": [
+   {
+    "speaker": "yue",
+    "text": "這部真經，要交給誰管？",
+    "type": "say"
+   },
+   {
+    "id": "4-3-owner",
+    "options": [
+     {
+      "consequence": [
+       {
+        "speaker": "yue",
+        "text": "大家一起管，就等於沒人管。殘影劍譜就是這樣來的。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "A",
+      "label": "大家一起管，誰發現問題誰就改"
+     },
+     {
+      "consequence": [
+       {
+        "speaker": "daogu",
+        "text": "AI 可以起草、可以檢查，但最後點頭的，必須是負責人。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "B",
+      "label": "交給神算子，他讀得最快也最多"
+     },
+     {
+      "consequence": [
+       {
+        "speaker": "yue",
+        "text": "我管得了全武林的規矩，卻不懂鍛甲的細節。我該做的是撐腰，不是簽每一部經書。",
+        "type": "say"
+       },
+       {
+        "speaker": "xiaowang",
+        "text": "這部玄鐵甲真經，我想第一個帶回青石鎮，給師父看。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "C",
+      "label": "交給武林盟主，他的地位最高"
+     },
+     {
+      "correct": true,
+      "key": "D",
+      "label": "鑄劍山莊試火場，最懂玄鐵甲的試火"
+     }
+    ],
+    "prompt": "試煉三・管得好：誰該當這部真經的負責人（Data Owner）？",
+    "retry_hint": "負責人要判斷得了內容對不對。誰最懂這部真經在講什麼？",
+    "type": "point"
+   },
+   {
+    "button": "確認分工",
+    "caption": "每個位子都有人，出了事，才知道找誰。",
+    "fig": "roles",
+    "id": "g-roles",
+    "label": "真經分工",
+    "title": "玄鐵甲可信真經・分工",
+    "type": "show"
+   }
+  ],
+  "stands": [
+   {
+    "type": "scene",
+    "id": "4-x1",
+    "bg": "lunjian",
+    "cast": [
+     "xiaowang",
+     "aqing",
+     "shensuanzi"
+    ]
+   },
+   {
+    "type": "say",
+    "speaker": "aqing",
+    "text": "各派掌門都在看台上。他們聽說你們要做「可信真經」，有件事想請教。"
+   },
+   {
+    "type": "if",
+    "flag": "warn_all",
+    "then": [
+     {
+      "type": "say",
+      "speaker": "tiexin",
+      "text": "（從看台上揮手）少俠！上回你通報各派收回舊抄本，大家都記著。"
+     }
+    ]
+   },
+   {
+    "type": "choice",
+    "id": "4-x1-first",
+    "prompt": "掌門們問：「我們門派也想做一部真經，第一步該做什麼？」",
+    "options": [
+     {
+      "key": "A",
+      "label": "先說清楚這部經要回答什麼問題、給誰用",
+      "then": [
+       {
+        "type": "say",
+        "speaker": "aqing",
+        "text": "掌門們點頭：先定場景，再收資料。"
+       },
+       {
+        "type": "say",
+        "speaker": "xiaowang",
+        "text": "收派第一式。一路走來，每一次都是從這裡開始的。"
+       }
+      ]
+     },
+     {
+      "key": "B",
+      "label": "先把門派裡所有的卷子都收進來",
+      "then": [
+       {
+        "type": "say",
+        "speaker": "aqing",
+        "text": "掌門們面面相覷：全部收進來，那要收到哪一年？"
+       },
+       {
+        "type": "say",
+        "speaker": "xiaowang",
+        "text": "……對，要先說清楚問題，才知道該收什麼。"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "say",
+    "speaker": "aqing",
+    "text": "掌門們託我把這個交給你：決戰的時候用得上。"
+   },
+   {
+    "type": "gain",
+    "item": "qi_pill"
+   }
+  ],
+  "dove": [
+   {
+    "type": "scene",
+    "id": "4-x2",
+    "bg": "lunjian",
+    "cast": [
+     "xiaowang",
+     "shensuanzi"
+    ]
+   },
+   {
+    "type": "say",
+    "speaker": "narrator",
+    "text": "一隻信鴿落在山門的石獅上，腳上綁著一封信。是青石鎮的信封。"
+   },
+   {
+    "type": "say",
+    "speaker": "xiaowang",
+    "text": "（拆開信）……是師父。"
+   },
+   {
+    "type": "say",
+    "speaker": "shifu",
+    "text": "聽說你要上論劍峰。這三年，我想通了一件事：我不是信錯了人，是從來沒問過那卷的出處。"
+   },
+   {
+    "type": "say",
+    "speaker": "shifu",
+    "text": "去吧。這一次，先問出處，再出手。"
+   },
+   {
+    "type": "say",
+    "speaker": "shensuanzi",
+    "text": "（輕聲）……你師父說得對。"
+   },
+   {
+    "type": "flag",
+    "set": "shifu_letter"
+   }
+  ]
+ },
+ "hub": {
+  "type": "map",
+  "title": "論劍峰：可信真經的三道試煉",
+  "map_bg": "lunjian",
+  "hint": "先完成「說清楚」寫好說明卡；「用得到」和「管得好」可以任選順序。金色的是支線，決戰前去看看。",
+  "continue_label": "三道試煉完成，回到論劍台",
+  "return_scene": {
+   "bg": "side_hall",
+   "cast": [
+    "xiaowang",
+    "shensuanzi",
+    "daogu",
+    "yue"
    ],
-   "prompt": "試煉三・管得好：誰該當這部真經的負責人（Data Owner）？",
-   "retry_hint": "負責人要判斷得了內容對不對。誰最懂這部真經在講什麼？",
-   "type": "point"
+   "id": "4-3"
   },
-  {
-   "button": "確認分工",
-   "caption": "每個位子都有人，出了事，才知道找誰。",
-   "fig": "roles",
-   "id": "g-roles",
-   "label": "真經分工",
-   "title": "玄鐵甲可信真經・分工",
-   "type": "show"
-  },
+  "areas": [
+   {
+    "key": "card",
+    "label": "試煉一・說清楚",
+    "x": 25,
+    "y": 35,
+    "desc": "神算子起草的真經說明卡"
+   },
+   {
+    "key": "access",
+    "label": "試煉二・用得到",
+    "x": 55,
+    "y": 25,
+    "after": [
+     "card"
+    ],
+    "desc": "誰能借、借什麼"
+   },
+   {
+    "key": "owner",
+    "label": "試煉三・管得好",
+    "x": 78,
+    "y": 42,
+    "after": [
+     "card"
+    ],
+    "desc": "這部真經交給誰管"
+   },
+   {
+    "key": "stands",
+    "label": "支線・論劍峰看台",
+    "x": 32,
+    "y": 74,
+    "optional": true,
+    "desc": "各派掌門有事請教"
+   },
+   {
+    "key": "dove",
+    "label": "支線・山門石獅",
+    "x": 66,
+    "y": 76,
+    "optional": true,
+    "desc": "一隻信鴿落了下來"
+   }
+  ],
+  "unlock_after_all": "after_areas"
+ },
+ "after_areas": [
   {
    "item": "zhenjing_final",
    "type": "gain"
@@ -969,6 +1158,17 @@
    "speaker": "xiaowang",
    "text": "……",
    "type": "say"
+  },
+  {
+   "type": "if",
+   "flag": "shifu_letter",
+   "then": [
+    {
+     "type": "say",
+     "speaker": "xiaowang",
+     "text": "（握緊懷裡的信）師父說過：他不是信錯了人，是沒問出處。……心魔，這一次，我先問出處。"
+    }
+   ]
   },
   {
    "actor": "shensuanzi",

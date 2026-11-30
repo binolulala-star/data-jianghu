@@ -1,6 +1,6 @@
 {
  "chapter_label": "第三章・百工谷",
- "nodes": [
+ "entry": [
   {
    "bg": "gu_gate",
    "cast": [
@@ -159,810 +159,998 @@
    "station": "yong",
    "title": "用：資料備好了，還要會用",
    "type": "guide"
-  },
-  {
-   "bg": "shufang",
-   "cast": [
-    "xiaowang",
-    "cai",
-    "shensuanzi"
-   ],
-   "id": "3-1",
-   "type": "scene"
-  },
-  {
-   "speaker": "cai",
-   "text": "要讓神算子回答得準，第一步不是叫他讀全部，是先把卷子切成一頁一頁，好找、好引用。",
-   "type": "say"
-  },
-  {
-   "speaker": "cai",
-   "text": "來，這句話要怎麼切？",
-   "type": "say"
-  },
-  {
-   "fig": "chunk",
-   "id": "3-1-chunk",
-   "options": [
-    {
-     "consequence": [
-      {
-       "speaker": "shensuanzi",
-       "text": "（拿到一塊「第三個時辰起，內襯」）……第三個時辰起，什麼東西？誰的內襯？",
-       "type": "say"
-      },
-      {
-       "speaker": "cai",
-       "text": "切斷了意思，神算子只拿到半句話，就只能用猜的。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "A",
-     "label": "每 10 個字切一刀，整整齊齊"
-    },
-    {
-     "correct": true,
-     "key": "B",
-     "label": "依完整意思切成一塊，並加上標題「玄鐵甲・300 刻火下內襯焦化時點」"
-    },
-    {
-     "consequence": [
-      {
-       "speaker": "shensuanzi",
-       "text": "（拿到「內襯開始焦化」這一塊）誰的內襯？放在幾刻火裡？什麼時候開始？",
-       "type": "say"
-      },
-      {
-       "speaker": "cai",
-       "text": "標點不等於意思的邊界。條件、時間、結果拆散了，每一塊都說不完整。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "C",
-     "label": "依標點切成三塊：「玄鐵甲連續置於 300 刻火中」「第三個時辰起」「內襯開始焦化」"
-    },
-    {
-     "consequence": [
-      {
-       "speaker": "shensuanzi",
-       "text": "（翻了三百頁）……我記得有一句講焦化，大概是兩、三個時辰？還是四個？",
-       "type": "say"
-      },
-      {
-       "speaker": "cai",
-       "text": "整卷塞給他，關鍵那句埋在中間，他記不清，就開始猜。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "D",
-     "label": "整卷不切，直接交給神算子從頭讀"
-    }
-   ],
-   "prompt": "「玄鐵甲連續置於 300 刻火中，第三個時辰起，內襯開始焦化。」要怎麼切？",
-   "retry_hint": "切太碎，意思會斷；切太大，又找不準。這句話的完整意思到哪裡結束？",
-   "type": "point"
-  },
-  {
-   "speaker": "cai",
-   "text": "對。一塊講一件完整的事，再加上標題，找的人一看就知道這頁在說什麼。",
-   "type": "say"
-  },
-  {
-   "button": "明白了",
-   "caption": "在哪裡切、切多大、相鄰兩塊要不要重疊一點、單獨讀還缺什麼背景。表格更要把欄名、數值和單位放在同一塊：只有「280」，誰也看不懂。",
-   "fig": "chunk4",
-   "id": "s-3-1a",
-   "label": "圖解",
-   "title": "切塊要想清楚四件事",
-   "type": "show"
-  },
-  {
-   "speaker": "cai",
-   "text": "切好的書頁，要放進尋頁櫃。每一格都有關鍵詞，還掛著近義詞，記得哪個說法都找得到。",
-   "type": "say"
-  },
-  {
-   "answer_field": "shelf",
-   "bins_obj": [
-    {
-     "desc": "近義詞：耐熱、抗火、燒焦、碳化",
-     "id": "耐火",
-     "name": "耐火"
-    },
-    {
-     "desc": "近義詞：地熱、高溫區",
-     "id": "環境",
-     "name": "環境"
-    },
-    {
-     "desc": "近義詞：路程、耗時",
-     "id": "行程",
-     "name": "行程"
-    },
-    {
-     "desc": "近義詞：火候、溫度等級",
-     "id": "用語",
-     "name": "用語"
-    },
-    {
-     "desc": "近義詞：潤滑、上油",
-     "id": "保養",
-     "name": "保養"
-    }
-   ],
-   "id": "3-1-index",
-   "items": [
-    "P1",
-    "P2",
-    "P3",
-    "P4",
-    "P5",
-    "P6"
-   ],
-   "kind": "sort",
-   "on_success": [
-    {
-     "speaker": "cai",
-     "text": "上架好了。有人問「多熱會燒焦」，也找得到「內襯焦化時點」這一頁。",
-     "type": "say"
-    }
-   ],
-   "on_wrong": "櫃子把書頁吐了回來。看看這頁講的是什麼，再對照抽屜上的近義詞。",
-   "prompt": "把 6 張書頁放進尋頁櫃",
-   "scored": false,
-   "source": "pages",
-   "type": "minigame"
-  },
-  {
-   "speaker": "cai",
-   "text": "最後一步，替每頁蓋上出處印：卷名、版本、頁數。原卷都攤在架上了，句子對得上的那一頁，就是出處。",
-   "type": "say"
-  },
-  {
-   "fields": [
-    "scroll",
-    "version",
-    "page"
-   ],
-   "id": "3-1-cite",
-   "items": [
-    "P1",
-    "P2",
-    "P3"
-   ],
-   "kind": "stamp",
-   "on_wrong": "印面標紅了。對照上方原卷架：書頁的句子出自哪一卷、哪一版、第幾頁？",
-   "prompt": "替 3 張書頁蓋上出處印",
-   "scored": false,
-   "scrolls": [
-    {
-     "note": "雙生妖化成的定本，缺頁已補齊",
-     "pages": [
-      [
-       "第 12 頁",
-       "……連續兩個時辰內，耐受上限 280 刻火。……"
+  }
+ ],
+ "areas": {
+  "shufang": [
+   {
+    "bg": "shufang",
+    "cast": [
+     "xiaowang",
+     "cai",
+     "shensuanzi"
+    ],
+    "id": "3-1",
+    "type": "scene"
+   },
+   {
+    "speaker": "cai",
+    "text": "要讓神算子回答得準，第一步不是叫他讀全部，是先把卷子切成一頁一頁，好找、好引用。",
+    "type": "say"
+   },
+   {
+    "speaker": "cai",
+    "text": "來，這句話要怎麼切？",
+    "type": "say"
+   },
+   {
+    "fig": "chunk",
+    "id": "3-1-chunk",
+    "options": [
+     {
+      "consequence": [
+       {
+        "speaker": "shensuanzi",
+        "text": "（拿到一塊「第三個時辰起，內襯」）……第三個時辰起，什麼東西？誰的內襯？",
+        "type": "say"
+       },
+       {
+        "speaker": "cai",
+        "text": "切斷了意思，神算子只拿到半句話，就只能用猜的。",
+        "type": "say"
+       }
       ],
-      [
-       "第 15 頁",
-       "……連續置於 300 刻火中，第三個時辰起，內襯開始焦化。……"
-      ]
-     ],
-     "scroll": "玄鐵甲試火錄",
-     "version": "定本"
-    },
-    {
-     "note": "天元元年舊式玄鐵甲，已不適用",
-     "old": true,
-     "pages": [
-      [
-       "第 7 頁",
-       "……耐受上限 300 刻火。……"
-      ]
-     ],
-     "scroll": "玄鐵甲試火錄",
-     "version": "舊版"
-    },
-    {
-     "note": "地誌坊現行版",
-     "pages": [
-      [
-       "第 3 頁",
-       "……谷中最熱時可達 300 刻火。……"
-      ]
-     ],
-     "scroll": "赤焰谷地誌卷",
-     "version": "現行"
+      "correct": false,
+      "key": "A",
+      "label": "每 10 個字切一刀，整整齊齊"
+     },
+     {
+      "correct": true,
+      "key": "B",
+      "label": "依完整意思切成一塊，並加上標題「玄鐵甲・300 刻火下內襯焦化時點」"
+     },
+     {
+      "consequence": [
+       {
+        "speaker": "shensuanzi",
+        "text": "（拿到「內襯開始焦化」這一塊）誰的內襯？放在幾刻火裡？什麼時候開始？",
+        "type": "say"
+       },
+       {
+        "speaker": "cai",
+        "text": "標點不等於意思的邊界。條件、時間、結果拆散了，每一塊都說不完整。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "C",
+      "label": "依標點切成三塊：「玄鐵甲連續置於 300 刻火中」「第三個時辰起」「內襯開始焦化」"
+     },
+     {
+      "consequence": [
+       {
+        "speaker": "shensuanzi",
+        "text": "（翻了三百頁）……我記得有一句講焦化，大概是兩、三個時辰？還是四個？",
+        "type": "say"
+       },
+       {
+        "speaker": "cai",
+        "text": "整卷塞給他，關鍵那句埋在中間，他記不清，就開始猜。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "D",
+      "label": "整卷不切，直接交給神算子從頭讀"
+     }
+    ],
+    "prompt": "「玄鐵甲連續置於 300 刻火中，第三個時辰起，內襯開始焦化。」要怎麼切？",
+    "retry_hint": "切太碎，意思會斷；切太大，又找不準。這句話的完整意思到哪裡結束？",
+    "type": "point"
+   },
+   {
+    "speaker": "cai",
+    "text": "對。一塊講一件完整的事，再加上標題，找的人一看就知道這頁在說什麼。",
+    "type": "say"
+   },
+   {
+    "button": "明白了",
+    "caption": "在哪裡切、切多大、相鄰兩塊要不要重疊一點、單獨讀還缺什麼背景。表格更要把欄名、數值和單位放在同一塊：只有「280」，誰也看不懂。",
+    "fig": "chunk4",
+    "id": "s-3-1a",
+    "label": "圖解",
+    "title": "切塊要想清楚四件事",
+    "type": "show"
+   },
+   {
+    "speaker": "cai",
+    "text": "切好的書頁，要放進尋頁櫃。每一格都有關鍵詞，還掛著近義詞，記得哪個說法都找得到。",
+    "type": "say"
+   },
+   {
+    "answer_field": "shelf",
+    "bins_obj": [
+     {
+      "desc": "近義詞：耐熱、抗火、燒焦、碳化",
+      "id": "耐火",
+      "name": "耐火"
+     },
+     {
+      "desc": "近義詞：地熱、高溫區",
+      "id": "環境",
+      "name": "環境"
+     },
+     {
+      "desc": "近義詞：路程、耗時",
+      "id": "行程",
+      "name": "行程"
+     },
+     {
+      "desc": "近義詞：火候、溫度等級",
+      "id": "用語",
+      "name": "用語"
+     },
+     {
+      "desc": "近義詞：潤滑、上油",
+      "id": "保養",
+      "name": "保養"
+     }
+    ],
+    "id": "3-1-index",
+    "items": [
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6"
+    ],
+    "kind": "sort",
+    "on_success": [
+     {
+      "speaker": "cai",
+      "text": "上架好了。有人問「多熱會燒焦」，也找得到「內襯焦化時點」這一頁。",
+      "type": "say"
+     }
+    ],
+    "on_wrong": "櫃子把書頁吐了回來。看看這頁講的是什麼，再對照抽屜上的近義詞。",
+    "prompt": "把 6 張書頁放進尋頁櫃",
+    "scored": false,
+    "source": "pages",
+    "type": "minigame"
+   },
+   {
+    "speaker": "cai",
+    "text": "最後一步，替每頁蓋上出處印：卷名、版本、頁數。原卷都攤在架上了，句子對得上的那一頁，就是出處。",
+    "type": "say"
+   },
+   {
+    "fields": [
+     "scroll",
+     "version",
+     "page"
+    ],
+    "id": "3-1-cite",
+    "items": [
+     "P1",
+     "P2",
+     "P3"
+    ],
+    "kind": "stamp",
+    "on_wrong": "印面標紅了。對照上方原卷架：書頁的句子出自哪一卷、哪一版、第幾頁？",
+    "prompt": "替 3 張書頁蓋上出處印",
+    "scored": false,
+    "scrolls": [
+     {
+      "note": "雙生妖化成的定本，缺頁已補齊",
+      "pages": [
+       [
+        "第 12 頁",
+        "……連續兩個時辰內，耐受上限 280 刻火。……"
+       ],
+       [
+        "第 15 頁",
+        "……連續置於 300 刻火中，第三個時辰起，內襯開始焦化。……"
+       ]
+      ],
+      "scroll": "玄鐵甲試火錄",
+      "version": "定本"
+     },
+     {
+      "note": "天元元年舊式玄鐵甲，已不適用",
+      "old": true,
+      "pages": [
+       [
+        "第 7 頁",
+        "……耐受上限 300 刻火。……"
+       ]
+      ],
+      "scroll": "玄鐵甲試火錄",
+      "version": "舊版"
+     },
+     {
+      "note": "地誌坊現行版",
+      "pages": [
+       [
+        "第 3 頁",
+        "……谷中最熱時可達 300 刻火。……"
+       ]
+      ],
+      "scroll": "赤焰谷地誌卷",
+      "version": "現行"
+     }
+    ],
+    "source": "pages",
+    "type": "minigame"
+   },
+   {
+    "item": "seal",
+    "type": "gain"
+   },
+   {
+    "speaker": "cai",
+    "text": "有了出處印，神算子的回答你就驗得了。沒附出處的，直接退回去。",
+    "type": "say"
+   },
+   {
+    "button": "收下出處印",
+    "caption": "建書頁時就把出處留好，取回書頁時一起帶著，回答時標在句子旁，再驗原文真的支持，最後要能翻回原卷那一頁。",
+    "fig": "cite5",
+    "id": "s-3-1b",
+    "label": "圖解",
+    "title": "出處印的五步：留、取、引、驗、回",
+    "type": "show"
+   },
+   {
+    "speaker": "shensuanzi",
+    "text": "（推了推墨鏡）退回去……好吧，我會乖乖附上。",
+    "type": "say"
+   },
+   {
+    "hb": "chunk",
+    "type": "tip"
+   }
+  ],
+  "sancha": [
+   {
+    "bg": "sancha",
+    "cast": [
+     "xiaowang",
+     "mohen",
+     "shensuanzi"
+    ],
+    "id": "3-2",
+    "type": "scene"
+   },
+   {
+    "speaker": "mohen",
+    "text": "谷外有三條尋經道，每條適合不同的問題。書頁切好了，還要選對路去找。",
+    "type": "say"
+   },
+   {
+    "id": "3-2-steles",
+    "kind": "steles",
+    "prompt": "點開三塊石碑，看看三條尋經道怎麼走",
+    "scored": false,
+    "steles": [
+     {
+      "fit": "答案就在某一段裡。",
+      "how": "找出最相關的幾頁，交給神算子回答。",
+      "id": "r_page",
+      "name": "翻頁道",
+      "tag": "RAG"
+     },
+     {
+      "fig": "kg",
+      "fit": "要把好幾條事實串起來才答得出來。",
+      "how": "沿著藏經閣連好的關係線，一路找下去。",
+      "id": "r_link",
+      "name": "連線道",
+      "tag": "GraphRAG"
+     },
+     {
+      "fit": "問題複雜，需要多次查找和判斷。",
+      "how": "派 Agent 自己規劃要查什麼、查幾次，邊查邊修正。",
+      "id": "r_ranger",
+      "name": "遊俠道",
+      "tag": "Agentic RAG"
+     }
+    ],
+    "type": "minigame"
+   },
+   {
+    "speaker": "mohen",
+    "text": "谷民們正好有三個問題。替每個問題選一條道。",
+    "type": "say"
+   },
+   {
+    "cast": [
+     "lulu",
+     "xiaowang",
+     "suo",
+     "tao"
+    ],
+    "type": "fx"
+   },
+   {
+    "speaker": "lulu",
+    "text": "水車軸到底該用什麼油？（瞪了一眼）不要再說蜂蜜了。",
+    "type": "say"
+   },
+   {
+    "id": "3-2-q1",
+    "options": [
+     {
+      "correct": true,
+      "key": "A",
+      "label": "翻頁道（RAG）"
+     },
+     {
+      "consequence": [
+       {
+        "speaker": "narrator",
+        "text": "沿著關係線，從水車軸連到木材、連到樹林、連到山上的松樹……繞了一大圈，還是沒講到油。",
+        "type": "say"
+       },
+       {
+        "speaker": "mohen",
+        "text": "答案就寫在保養手冊的某一頁，不必拉線。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "B",
+      "label": "連線道（GraphRAG）"
+     },
+     {
+      "consequence": [
+       {
+        "speaker": "narrator",
+        "text": "Agent 跑遍全谷一整天，帶回一句：「用油。」",
+        "type": "say"
+       },
+       {
+        "speaker": "mohen",
+        "text": "殺雞用牛刀。翻到那一頁就答得出來。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "C",
+      "label": "遊俠道（Agentic RAG）"
+     }
+    ],
+    "prompt": "老轆：水車軸該用什麼油？",
+    "retry_hint": "這題只問一件事，答案就寫在某一頁上。需要繞很多路嗎？",
+    "type": "point"
+   },
+   {
+    "speaker": "lulu",
+    "text": "桐油！保養手冊第一頁就寫了。早知道就自己翻。",
+    "type": "say"
+   },
+   {
+    "speaker": "suo",
+    "text": "我們織坊換了新的齒輪材質，會影響哪幾座水車？",
+    "type": "say"
+   },
+   {
+    "id": "3-2-q2",
+    "options": [
+     {
+      "consequence": [
+       {
+        "speaker": "narrator",
+        "text": "翻到最相關的一頁，只找到一座水車。",
+        "type": "say"
+       },
+       {
+        "speaker": "mohen",
+        "text": "齒輪、水車、工坊之間有一串關係。只翻一頁，看不到其他座。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "A",
+      "label": "翻頁道（RAG）"
+     },
+     {
+      "correct": true,
+      "key": "B",
+      "label": "連線道（GraphRAG）"
+     },
+     {
+      "consequence": [
+       {
+        "speaker": "narrator",
+        "text": "Agent 規劃了十個步驟，一座一座去問……天黑了還沒問完。",
+        "type": "say"
+       },
+       {
+        "speaker": "mohen",
+        "text": "藏經閣早就把關係線連好了，沿著線走就行。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "C",
+      "label": "遊俠道（Agentic RAG）"
+     }
+    ],
+    "prompt": "阿梭：換了新的齒輪材質，會影響哪幾座水車？",
+    "retry_hint": "題目問的是「會牽連到哪些」。答案藏在東西和東西之間的關係裡。",
+    "type": "point"
+   },
+   {
+    "speaker": "suo",
+    "text": "沿著線一路找：新材質用在三號齒輪，三號齒輪裝在東坡、溪口，還有大水車。三座！",
+    "type": "say"
+   },
+   {
+    "speaker": "lulu",
+    "text": "大水車？上個月剛換的就是三號齒輪……",
+    "type": "say"
+   },
+   {
+    "speaker": "mohen",
+    "text": "不過記住：圖上連得起來，只是線索。每一條線，還是要回原卷核對才算數。",
+    "type": "say"
+   },
+   {
+    "speaker": "tao",
+    "text": "雨季快到了，哪些工坊要先檢修、要準備什麼料？",
+    "type": "say"
+   },
+   {
+    "id": "3-2-q3",
+    "options": [
+     {
+      "consequence": [
+       {
+        "speaker": "narrator",
+        "text": "翻到最相關的一頁：「雨季注意事項：多帶傘。」",
+        "type": "say"
+       },
+       {
+        "speaker": "tao",
+        "text": "……傘？",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "A",
+      "label": "翻頁道（RAG）"
+     },
+     {
+      "consequence": [
+       {
+        "speaker": "narrator",
+        "text": "沿著關係線找到了各工坊的位置，但沒人去查今年的天氣、庫存和排班。",
+        "type": "say"
+       },
+       {
+        "speaker": "mohen",
+        "text": "這題要先查、再判斷、再查下一步。光沿著線走不夠。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "B",
+      "label": "連線道（GraphRAG）"
+     },
+     {
+      "correct": true,
+      "key": "C",
+      "label": "遊俠道（Agentic RAG）"
+     }
+    ],
+    "prompt": "阿陶：雨季前哪些工坊要先檢修、要準備什麼料？",
+    "retry_hint": "這題要查好幾處，還要邊查邊排先後。一趟查得完嗎？",
+    "type": "point"
+   },
+   {
+    "speaker": "tao",
+    "text": "Agent 先查雨量、再查哪些工坊在低窪處、最後對照庫存。一份檢修清單就出來了！",
+    "type": "say"
+   },
+   {
+    "button": "明白了",
+    "caption": "先懂任務，選方法和工具，取回資料，驗證據夠不夠；不夠就調整再查，夠了或再查也沒幫助，就停下來回答，或交回給人。",
+    "fig": "ranger6",
+    "id": "s-3-2",
+    "label": "圖解",
+    "title": "遊俠的六個動作：懂、選、取、驗、調、停",
+    "type": "show"
+   },
+   {
+    "speaker": "mohen",
+    "text": "沒有一條道能走遍天下。問題長什麼樣，就選哪條道。",
+    "type": "say"
+   },
+   {
+    "school": "route",
+    "type": "learn"
+   },
+   {
+    "hb": "route",
+    "type": "tip"
+   }
+  ],
+  "armory": [
+   {
+    "bg": "armory",
+    "cast": [
+     "xiaowang",
+     "mohen",
+     "shensuanzi"
+    ],
+    "id": "3-3",
+    "type": "scene"
+   },
+   {
+    "speaker": "mohen",
+    "text": "要派人出去辦事，先認識谷裡最能幹的三位 Agent。",
+    "type": "say"
+   },
+   {
+    "id": "3-3-tongzi",
+    "lines": [
+     {
+      "speaker": "tongzi",
+      "text": "我是檢索童子！要找什麼，我一下子就帶回一大堆。",
+      "type": "say"
+     },
+     {
+      "speaker": "mohen",
+      "text": "他找得又快又多。不過常把舊版也一起抱回來，要有人幫他分。",
+      "type": "say"
+     }
+    ],
+    "type": "recruit",
+    "who": "tongzi"
+   },
+   {
+    "id": "3-3-jianke",
+    "lines": [
+     {
+      "speaker": "jianke",
+      "text": "兩份文件放在我面前，哪裡不一樣，一劍就挑出來。",
+      "type": "say"
+     },
+     {
+      "speaker": "mohen",
+      "text": "可是他不會自己去找資料。東西要先送到他手上。",
+      "type": "say"
+     }
+    ],
+    "type": "recruit",
+    "who": "jianke"
+   },
+   {
+    "id": "3-3-daogu",
+    "lines": [
+     {
+      "speaker": "daogu",
+      "text": "每一句話，我都要看到出處才放行。",
+      "type": "say"
+     },
+     {
+      "speaker": "mohen",
+      "text": "她慢，趕時間的任務別交給她。但要交出去的答案，最好讓她看過。",
+      "type": "say"
+     }
+    ],
+    "type": "recruit",
+    "who": "daogu"
+   },
+   {
+    "speaker": "system",
+    "text": "三名隊友加入隊伍。Boss 戰時，可以從中選兩名出戰支援。",
+    "type": "say"
+   },
+   {
+    "speaker": "mohen",
+    "text": "隊友要做事，還得配上兵器。兵器庫裡有四樣，各有用途。",
+    "type": "say"
+   },
+   {
+    "id": "3-3-equip",
+    "items": [
+     {
+      "answer": "t_api",
+      "id": "e1",
+      "label": "檢索童子要去藏經閣調資料，藏經閣有固定的借書窗口"
+     },
+     {
+      "answer": "t_skills",
+      "id": "e2",
+      "label": "「比對兩份祕卷」的方法，想讓所有隊友都學會"
+     },
+     {
+      "answer": "t_mcp",
+      "id": "e3",
+      "label": "谷裡有十種兵器，希望每名隊友都能直接接上使用"
+     },
+     {
+      "answer": "t_cli",
+      "id": "e4",
+      "label": "把 500 份水車日誌一次讀完，批次統計每座水車的停轉次數"
+     }
+    ],
+    "kind": "match",
+    "note": "四件兵器各有用處，每件剛好用一次。",
+    "on_success": [
+     {
+      "speaker": "mohen",
+      "text": "配得好。兵器不在多，在用對地方。",
+      "type": "say"
+     }
+    ],
+    "on_wrong": [
+     {
+      "speaker": "mohen",
+      "text": "標紅的那題再想想：是要跟別的工坊照格式交換？讓所有兵器都接得上？把一套做法傳下去？還是用口令一次處理大量卷子？",
+      "type": "say"
+     }
+    ],
+    "prompt": "四個情境，各配上一件兵器，全部選完再送出",
+    "scored": true,
+    "submit": true,
+    "targets": [
+     {
+      "desc": "API：照固定格式，跟其他工坊交換資料",
+      "id": "t_api",
+      "name": "飛鴿傳書"
+     },
+     {
+      "desc": "MCP：一個標準接口，各種兵器都能接上不同的 Agent",
+      "id": "t_mcp",
+      "name": "萬用轉接環"
+     },
+     {
+      "desc": "Skills：把做事方法寫成招式，任何隊友拿到都能照著打",
+      "id": "t_skills",
+      "name": "招式譜"
+     },
+     {
+      "desc": "CLI：用文字口令操作機關，適合批次處理大量卷子",
+      "id": "t_cli",
+      "name": "口令牌"
+     }
+    ],
+    "type": "minigame",
+    "why": {
+     "e1": "有固定窗口、照格式交換資料，用飛鴿傳書（API）。",
+     "e2": "把做法寫成人人照做的步驟，是招式譜（Skills）。",
+     "e3": "讓各種兵器都接得上不同隊友，是萬用轉接環（MCP）。",
+     "e4": "一次批次處理大量檔案，用口令牌（CLI）。"
     }
-   ],
-   "source": "pages",
-   "type": "minigame"
-  },
-  {
-   "item": "seal",
-   "type": "gain"
-  },
-  {
-   "speaker": "cai",
-   "text": "有了出處印，神算子的回答你就驗得了。沒附出處的，直接退回去。",
-   "type": "say"
-  },
-  {
-   "button": "收下出處印",
-   "caption": "建書頁時就把出處留好，取回書頁時一起帶著，回答時標在句子旁，再驗原文真的支持，最後要能翻回原卷那一頁。",
-   "fig": "cite5",
-   "id": "s-3-1b",
-   "label": "圖解",
-   "title": "出處印的五步：留、取、引、驗、回",
-   "type": "show"
-  },
-  {
-   "speaker": "shensuanzi",
-   "text": "（推了推墨鏡）退回去……好吧，我會乖乖附上。",
-   "type": "say"
-  },
-  {
-   "hb": "chunk",
-   "type": "tip"
-  },
-  {
-   "bg": "sancha",
+   },
+   {
+    "speaker": "mohen",
+    "text": "最後是 Agent 的規矩。派出去之前，先講清楚三件事。",
+    "type": "say"
+   },
+   {
+    "speaker": "mohen",
+    "text": "一、能碰什麼資料。二、能做到哪一步。三、做完要交出什麼證據。",
+    "type": "say"
+   },
+   {
+    "speaker": "shensuanzi",
+    "text": "谷主，讓我也帶一隊試試！照這三條規矩走，我保證每一句都附出處。",
+    "type": "say"
+   },
+   {
+    "id": "3-3-trust",
+    "options": [
+     {
+      "key": "A",
+      "label": "讓他去：講好能碰什麼、做到哪、交回什麼證據，回來我逐句驗",
+      "then": [
+       {
+        "set": "trust_ssz",
+        "type": "flag"
+       },
+       {
+        "speaker": "shensuanzi",
+        "text": "（愣住，然後用力點頭）……第一次有人肯讓我自己去。我不會讓你失望。",
+        "type": "say"
+       },
+       {
+        "speaker": "narrator",
+        "text": "半天後，神算子帶回一份報告：十二句話，十二個出處；有兩句，他自己標了「沒把握」。",
+        "type": "say"
+       }
+      ]
+     },
+     {
+      "key": "B",
+      "label": "不讓他去，這次我自己查比較放心",
+      "then": [
+       {
+        "speaker": "shensuanzi",
+        "text": "……好吧。我還是在旁邊算就好。",
+        "type": "say"
+       },
+       {
+        "speaker": "narrator",
+        "text": "那天的遊俠道，小王一個人走到天黑。",
+        "type": "say"
+       }
+      ]
+     }
+    ],
+    "prompt": "要讓神算子自己帶隊，走一趟遊俠道嗎？",
+    "scored": false,
+    "type": "choice"
+   },
+   {
+    "speaker": "mohen",
+    "text": "還有一條：什麼時候停下來。證據夠了就回答；要做工程判斷、要動手修的，交回給人；再查也查不出新東西，就停，老實說還缺什麼。",
+    "type": "say"
+   },
+   {
+    "id": "3-3-stop",
+    "items": [
+     {
+      "answer": "s_answer",
+      "id": "k1",
+      "label": "維修單、規格表、日誌都找到了，三份說法一致"
+     },
+     {
+      "answer": "s_human",
+      "id": "k2",
+      "label": "查出齒輪有問題，要不要現在拆下來換？"
+     },
+     {
+      "answer": "s_stop",
+      "id": "k3",
+      "label": "想知道木材有沒有老化，翻遍全谷都找不到相關紀錄"
+     }
+    ],
+    "kind": "match",
+    "note": "三種做法各用一次。",
+    "on_success": [
+     {
+      "speaker": "mohen",
+      "text": "對。知道什麼時候停，比知道怎麼查更難。",
+      "type": "say"
+     }
+    ],
+    "on_wrong": [
+     {
+      "speaker": "mohen",
+      "text": "標紅的那題再想想：證據夠不夠？要不要動手？還查得到新東西嗎？",
+      "type": "say"
+     }
+    ],
+    "prompt": "童子出任務時遇到三種情況，他該怎麼做？",
+    "scored": false,
+    "submit": true,
+    "targets": [
+     {
+      "desc": "證據夠了，附上出處交出答案",
+      "id": "s_answer",
+      "name": "回答"
+     },
+     {
+      "desc": "要做工程判斷、要動手修，交給負責的人決定",
+      "id": "s_human",
+      "name": "交回給人"
+     },
+     {
+      "desc": "再查也查不出新東西，老實說還缺什麼",
+      "id": "s_stop",
+      "name": "停下說明"
+     }
+    ],
+    "type": "minigame",
+    "why": {
+     "k1": "證據齊全又一致，可以回答。",
+     "k2": "會改動實物的決定，要交回給人。",
+     "k3": "找不到證據時，要停下來說明缺什麼，不能硬答。"
+    }
+   },
+   {
+    "speaker": "tongzi",
+    "text": "所以……我不能自己跑去藏經閣把書都搬走？",
+    "type": "say"
+   },
+   {
+    "speaker": "mohen",
+    "text": "不能。沒有規矩的 Agent，比沒有 Agent 更危險。",
+    "type": "say"
+   },
+   {
+    "school": "agent",
+    "type": "learn"
+   },
+   {
+    "hb": "agent",
+    "type": "tip"
+   }
+  ],
+  "market": [
+   {
+    "type": "scene",
+    "id": "3-x1",
+    "bg": "gu_gate",
+    "cast": [
+     "xiaowang",
+     "lulu",
+     "shensuanzi"
+    ]
+   },
+   {
+    "type": "say",
+    "speaker": "lulu",
+    "text": "少俠，市集上有人拿著兩張「神算子的答案」在比，吵成一團。你幫我們看看？"
+   },
+   {
+    "type": "choice",
+    "id": "3-x1-answers",
+    "prompt": "兩張答案都在說水車軸該用什麼油。該信哪一張？",
+    "options": [
+     {
+      "key": "A",
+      "label": "「用桐油。」下面註明：出自《水車維修誌》第三版第 12 頁",
+      "then": [
+       {
+        "type": "say",
+        "speaker": "lulu",
+        "text": "翻開維修誌第 12 頁……真的寫著桐油！"
+       },
+       {
+        "type": "say",
+        "speaker": "shensuanzi",
+        "text": "有出處，就能回頭查。查得到，才敢用。"
+       }
+      ]
+     },
+     {
+      "key": "B",
+      "label": "「用蜂蜜最順，各大工坊都在用。」寫了整整一頁，非常流暢",
+      "then": [
+       {
+        "type": "say",
+        "speaker": "lulu",
+        "text": "又是蜂蜜！寫得越順，越像那個冒牌貨的口氣。"
+       },
+       {
+        "type": "say",
+        "speaker": "shensuanzi",
+        "text": "說得流暢，不等於說得對。沒有出處的，先別信。"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "say",
+    "speaker": "lulu",
+    "text": "多謝！這是谷裡的回氣丹，去機關塔前帶在身上。"
+   },
+   {
+    "type": "gain",
+    "item": "qi_pill"
+   }
+  ],
+  "attic": [
+   {
+    "type": "scene",
+    "id": "3-x2",
+    "bg": "shufang",
+    "cast": [
+     "xiaowang",
+     "cai",
+     "shensuanzi"
+    ]
+   },
+   {
+    "type": "say",
+    "speaker": "cai",
+    "text": "閣樓上堆著書坊三十年的借閱簿。誰、哪天、借了哪一版，都記在上面。"
+   },
+   {
+    "type": "say",
+    "speaker": "xiaowang",
+    "text": "可以讓我找找嗎？我想知道，那卷缺頁的玄鐵甲抄本，還有誰借過。"
+   },
+   {
+    "type": "say",
+    "speaker": "narrator",
+    "text": "小王一頁一頁往回翻。翻到天元元年的那一頁，手停住了。"
+   },
+   {
+    "type": "say",
+    "speaker": "xiaowang",
+    "text": "「青石鎮鐵匠，借抄《玄鐵甲祕卷》，缺頁本。」……是師父的名字。"
+   },
+   {
+    "type": "say",
+    "speaker": "cai",
+    "text": "同一頁下面還有七個人，也借抄了同一卷。"
+   },
+   {
+    "type": "say",
+    "speaker": "shensuanzi",
+    "text": "要是沒有這本借閱簿，誰也不知道錯的卷子流到了哪裡。"
+   },
+   {
+    "type": "say",
+    "speaker": "xiaowang",
+    "text": "師父不是唯一一個。這件事，得讓更多人知道。"
+   },
+   {
+    "type": "tip",
+    "hb": "lore_ledger"
+   }
+  ]
+ },
+ "hub": {
+  "type": "map",
+  "title": "百工谷：學會「用」",
+  "map_bg": "sunset",
+  "hint": "先到書匠坊把卷子切成書頁；之後三條尋經道和兵器庫可以任選順序。金色的是支線。",
+  "continue_label": "前往大水車，交出第一份任務",
+  "return_scene": {
+   "bg": "sunset",
    "cast": [
     "xiaowang",
     "mohen",
     "shensuanzi"
    ],
-   "id": "3-2",
-   "type": "scene"
+   "id": "3-0"
   },
-  {
-   "speaker": "mohen",
-   "text": "書頁備好了，接下來要找。谷外有三條尋經道，每條適合不同的問題。",
-   "type": "say"
-  },
-  {
-   "id": "3-2-steles",
-   "kind": "steles",
-   "prompt": "點開三塊石碑，看看三條尋經道怎麼走",
-   "scored": false,
-   "steles": [
-    {
-     "fit": "答案就在某一段裡。",
-     "how": "找出最相關的幾頁，交給神算子回答。",
-     "id": "r_page",
-     "name": "翻頁道",
-     "tag": "RAG"
-    },
-    {
-     "fig": "kg",
-     "fit": "要把好幾條事實串起來才答得出來。",
-     "how": "沿著藏經閣連好的關係線，一路找下去。",
-     "id": "r_link",
-     "name": "連線道",
-     "tag": "GraphRAG"
-    },
-    {
-     "fit": "問題複雜，需要多次查找和判斷。",
-     "how": "派 Agent 自己規劃要查什麼、查幾次，邊查邊修正。",
-     "id": "r_ranger",
-     "name": "遊俠道",
-     "tag": "Agentic RAG"
-    }
-   ],
-   "type": "minigame"
-  },
-  {
-   "speaker": "mohen",
-   "text": "谷民們正好有三個問題。替每個問題選一條道。",
-   "type": "say"
-  },
-  {
-   "cast": [
-    "lulu",
-    "xiaowang",
-    "suo",
-    "tao"
-   ],
-   "type": "fx"
-  },
-  {
-   "speaker": "lulu",
-   "text": "水車軸到底該用什麼油？（瞪了一眼）不要再說蜂蜜了。",
-   "type": "say"
-  },
-  {
-   "id": "3-2-q1",
-   "options": [
-    {
-     "correct": true,
-     "key": "A",
-     "label": "翻頁道（RAG）"
-    },
-    {
-     "consequence": [
-      {
-       "speaker": "narrator",
-       "text": "沿著關係線，從水車軸連到木材、連到樹林、連到山上的松樹……繞了一大圈，還是沒講到油。",
-       "type": "say"
-      },
-      {
-       "speaker": "mohen",
-       "text": "答案就寫在保養手冊的某一頁，不必拉線。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "B",
-     "label": "連線道（GraphRAG）"
-    },
-    {
-     "consequence": [
-      {
-       "speaker": "narrator",
-       "text": "Agent 跑遍全谷一整天，帶回一句：「用油。」",
-       "type": "say"
-      },
-      {
-       "speaker": "mohen",
-       "text": "殺雞用牛刀。翻到那一頁就答得出來。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "C",
-     "label": "遊俠道（Agentic RAG）"
-    }
-   ],
-   "prompt": "老轆：水車軸該用什麼油？",
-   "retry_hint": "這題只問一件事，答案就寫在某一頁上。需要繞很多路嗎？",
-   "type": "point"
-  },
-  {
-   "speaker": "lulu",
-   "text": "桐油！保養手冊第一頁就寫了。早知道就自己翻。",
-   "type": "say"
-  },
-  {
-   "speaker": "suo",
-   "text": "我們織坊換了新的齒輪材質，會影響哪幾座水車？",
-   "type": "say"
-  },
-  {
-   "id": "3-2-q2",
-   "options": [
-    {
-     "consequence": [
-      {
-       "speaker": "narrator",
-       "text": "翻到最相關的一頁，只找到一座水車。",
-       "type": "say"
-      },
-      {
-       "speaker": "mohen",
-       "text": "齒輪、水車、工坊之間有一串關係。只翻一頁，看不到其他座。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "A",
-     "label": "翻頁道（RAG）"
-    },
-    {
-     "correct": true,
-     "key": "B",
-     "label": "連線道（GraphRAG）"
-    },
-    {
-     "consequence": [
-      {
-       "speaker": "narrator",
-       "text": "Agent 規劃了十個步驟，一座一座去問……天黑了還沒問完。",
-       "type": "say"
-      },
-      {
-       "speaker": "mohen",
-       "text": "藏經閣早就把關係線連好了，沿著線走就行。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "C",
-     "label": "遊俠道（Agentic RAG）"
-    }
-   ],
-   "prompt": "阿梭：換了新的齒輪材質，會影響哪幾座水車？",
-   "retry_hint": "題目問的是「會牽連到哪些」。答案藏在東西和東西之間的關係裡。",
-   "type": "point"
-  },
-  {
-   "speaker": "suo",
-   "text": "沿著線一路找：新材質用在三號齒輪，三號齒輪裝在東坡、溪口，還有大水車。三座！",
-   "type": "say"
-  },
-  {
-   "speaker": "lulu",
-   "text": "大水車？上個月剛換的就是三號齒輪……",
-   "type": "say"
-  },
-  {
-   "speaker": "mohen",
-   "text": "不過記住：圖上連得起來，只是線索。每一條線，還是要回原卷核對才算數。",
-   "type": "say"
-  },
-  {
-   "speaker": "tao",
-   "text": "雨季快到了，哪些工坊要先檢修、要準備什麼料？",
-   "type": "say"
-  },
-  {
-   "id": "3-2-q3",
-   "options": [
-    {
-     "consequence": [
-      {
-       "speaker": "narrator",
-       "text": "翻到最相關的一頁：「雨季注意事項：多帶傘。」",
-       "type": "say"
-      },
-      {
-       "speaker": "tao",
-       "text": "……傘？",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "A",
-     "label": "翻頁道（RAG）"
-    },
-    {
-     "consequence": [
-      {
-       "speaker": "narrator",
-       "text": "沿著關係線找到了各工坊的位置，但沒人去查今年的天氣、庫存和排班。",
-       "type": "say"
-      },
-      {
-       "speaker": "mohen",
-       "text": "這題要先查、再判斷、再查下一步。光沿著線走不夠。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "B",
-     "label": "連線道（GraphRAG）"
-    },
-    {
-     "correct": true,
-     "key": "C",
-     "label": "遊俠道（Agentic RAG）"
-    }
-   ],
-   "prompt": "阿陶：雨季前哪些工坊要先檢修、要準備什麼料？",
-   "retry_hint": "這題要查好幾處，還要邊查邊排先後。一趟查得完嗎？",
-   "type": "point"
-  },
-  {
-   "speaker": "tao",
-   "text": "Agent 先查雨量、再查哪些工坊在低窪處、最後對照庫存。一份檢修清單就出來了！",
-   "type": "say"
-  },
-  {
-   "button": "明白了",
-   "caption": "先懂任務，選方法和工具，取回資料，驗證據夠不夠；不夠就調整再查，夠了或再查也沒幫助，就停下來回答，或交回給人。",
-   "fig": "ranger6",
-   "id": "s-3-2",
-   "label": "圖解",
-   "title": "遊俠的六個動作：懂、選、取、驗、調、停",
-   "type": "show"
-  },
-  {
-   "speaker": "mohen",
-   "text": "沒有一條道能走遍天下。問題長什麼樣，就選哪條道。",
-   "type": "say"
-  },
-  {
-   "school": "route",
-   "type": "learn"
-  },
-  {
-   "hb": "route",
-   "type": "tip"
-  },
-  {
-   "bg": "armory",
-   "cast": [
-    "xiaowang",
-    "mohen",
-    "shensuanzi"
-   ],
-   "id": "3-3",
-   "type": "scene"
-  },
-  {
-   "speaker": "mohen",
-   "text": "遊俠道要派人去走。這三位，是谷裡最能幹的 Agent。",
-   "type": "say"
-  },
-  {
-   "id": "3-3-tongzi",
-   "lines": [
-    {
-     "speaker": "tongzi",
-     "text": "我是檢索童子！要找什麼，我一下子就帶回一大堆。",
-     "type": "say"
-    },
-    {
-     "speaker": "mohen",
-     "text": "他找得又快又多。不過常把舊版也一起抱回來，要有人幫他分。",
-     "type": "say"
-    }
-   ],
-   "type": "recruit",
-   "who": "tongzi"
-  },
-  {
-   "id": "3-3-jianke",
-   "lines": [
-    {
-     "speaker": "jianke",
-     "text": "兩份文件放在我面前，哪裡不一樣，一劍就挑出來。",
-     "type": "say"
-    },
-    {
-     "speaker": "mohen",
-     "text": "可是他不會自己去找資料。東西要先送到他手上。",
-     "type": "say"
-    }
-   ],
-   "type": "recruit",
-   "who": "jianke"
-  },
-  {
-   "id": "3-3-daogu",
-   "lines": [
-    {
-     "speaker": "daogu",
-     "text": "每一句話，我都要看到出處才放行。",
-     "type": "say"
-    },
-    {
-     "speaker": "mohen",
-     "text": "她慢，趕時間的任務別交給她。但要交出去的答案，最好讓她看過。",
-     "type": "say"
-    }
-   ],
-   "type": "recruit",
-   "who": "daogu"
-  },
-  {
-   "speaker": "system",
-   "text": "三名隊友加入隊伍。Boss 戰時，可以從中選兩名出戰支援。",
-   "type": "say"
-  },
-  {
-   "speaker": "mohen",
-   "text": "隊友要做事，還得配上兵器。兵器庫裡有四樣，各有用途。",
-   "type": "say"
-  },
-  {
-   "id": "3-3-equip",
-   "items": [
-    {
-     "answer": "t_api",
-     "id": "e1",
-     "label": "檢索童子要去藏經閣調資料，藏經閣有固定的借書窗口"
-    },
-    {
-     "answer": "t_skills",
-     "id": "e2",
-     "label": "「比對兩份祕卷」的方法，想讓所有隊友都學會"
-    },
-    {
-     "answer": "t_mcp",
-     "id": "e3",
-     "label": "谷裡有十種兵器，希望每名隊友都能直接接上使用"
-    },
-    {
-     "answer": "t_cli",
-     "id": "e4",
-     "label": "把 500 份水車日誌一次讀完，批次統計每座水車的停轉次數"
-    }
-   ],
-   "kind": "match",
-   "note": "四件兵器各有用處，每件剛好用一次。",
-   "on_success": [
-    {
-     "speaker": "mohen",
-     "text": "配得好。兵器不在多，在用對地方。",
-     "type": "say"
-    }
-   ],
-   "on_wrong": [
-    {
-     "speaker": "mohen",
-     "text": "標紅的那題再想想：是要跟別的工坊照格式交換？讓所有兵器都接得上？把一套做法傳下去？還是用口令一次處理大量卷子？",
-     "type": "say"
-    }
-   ],
-   "prompt": "四個情境，各配上一件兵器，全部選完再送出",
-   "scored": true,
-   "submit": true,
-   "targets": [
-    {
-     "desc": "API：照固定格式，跟其他工坊交換資料",
-     "id": "t_api",
-     "name": "飛鴿傳書"
-    },
-    {
-     "desc": "MCP：一個標準接口，各種兵器都能接上不同的 Agent",
-     "id": "t_mcp",
-     "name": "萬用轉接環"
-    },
-    {
-     "desc": "Skills：把做事方法寫成招式，任何隊友拿到都能照著打",
-     "id": "t_skills",
-     "name": "招式譜"
-    },
-    {
-     "desc": "CLI：用文字口令操作機關，適合批次處理大量卷子",
-     "id": "t_cli",
-     "name": "口令牌"
-    }
-   ],
-   "type": "minigame",
-   "why": {
-    "e1": "有固定窗口、照格式交換資料，用飛鴿傳書（API）。",
-    "e2": "把做法寫成人人照做的步驟，是招式譜（Skills）。",
-    "e3": "讓各種兵器都接得上不同隊友，是萬用轉接環（MCP）。",
-    "e4": "一次批次處理大量檔案，用口令牌（CLI）。"
+  "areas": [
+   {
+    "key": "shufang",
+    "label": "書匠坊・切成書頁",
+    "x": 22,
+    "y": 35,
+    "desc": "讓神算子好找、好引用"
+   },
+   {
+    "key": "sancha",
+    "label": "三條尋經道",
+    "x": 55,
+    "y": 25,
+    "after": [
+     "shufang"
+    ],
+    "desc": "不同的問題，走不同的路"
+   },
+   {
+    "key": "armory",
+    "label": "兵器庫・三位 Agent",
+    "x": 78,
+    "y": 45,
+    "after": [
+     "shufang"
+    ],
+    "desc": "派人辦事前的規矩"
+   },
+   {
+    "key": "market",
+    "label": "支線・谷口市集",
+    "x": 30,
+    "y": 75,
+    "optional": true,
+    "desc": "兩張答案吵成一團"
+   },
+   {
+    "key": "attic",
+    "label": "支線・書匠坊閣樓",
+    "x": 60,
+    "y": 72,
+    "optional": true,
+    "desc": "三十年的借閱簿"
    }
-  },
-  {
-   "speaker": "mohen",
-   "text": "最後是 Agent 的規矩。派出去之前，先講清楚三件事。",
-   "type": "say"
-  },
-  {
-   "speaker": "mohen",
-   "text": "一、能碰什麼資料。二、能做到哪一步。三、做完要交出什麼證據。",
-   "type": "say"
-  },
-  {
-   "speaker": "shensuanzi",
-   "text": "谷主，讓我也帶一隊試試！照這三條規矩走，我保證每一句都附出處。",
-   "type": "say"
-  },
-  {
-   "id": "3-3-trust",
-   "options": [
-    {
-     "key": "A",
-     "label": "讓他去：講好能碰什麼、做到哪、交回什麼證據，回來我逐句驗",
-     "then": [
-      {
-       "set": "trust_ssz",
-       "type": "flag"
-      },
-      {
-       "speaker": "shensuanzi",
-       "text": "（愣住，然後用力點頭）……第一次有人肯讓我自己去。我不會讓你失望。",
-       "type": "say"
-      },
-      {
-       "speaker": "narrator",
-       "text": "半天後，神算子帶回一份報告：十二句話，十二個出處；有兩句，他自己標了「沒把握」。",
-       "type": "say"
-      }
-     ]
-    },
-    {
-     "key": "B",
-     "label": "不讓他去，這次我自己查比較放心",
-     "then": [
-      {
-       "speaker": "shensuanzi",
-       "text": "……好吧。我還是在旁邊算就好。",
-       "type": "say"
-      },
-      {
-       "speaker": "narrator",
-       "text": "那天的遊俠道，小王一個人走到天黑。",
-       "type": "say"
-      }
-     ]
-    }
-   ],
-   "prompt": "要讓神算子自己帶隊，走一趟遊俠道嗎？",
-   "scored": false,
-   "type": "choice"
-  },
-  {
-   "speaker": "mohen",
-   "text": "還有一條：什麼時候停下來。證據夠了就回答；要做工程判斷、要動手修的，交回給人；再查也查不出新東西，就停，老實說還缺什麼。",
-   "type": "say"
-  },
-  {
-   "id": "3-3-stop",
-   "items": [
-    {
-     "answer": "s_answer",
-     "id": "k1",
-     "label": "維修單、規格表、日誌都找到了，三份說法一致"
-    },
-    {
-     "answer": "s_human",
-     "id": "k2",
-     "label": "查出齒輪有問題，要不要現在拆下來換？"
-    },
-    {
-     "answer": "s_stop",
-     "id": "k3",
-     "label": "想知道木材有沒有老化，翻遍全谷都找不到相關紀錄"
-    }
-   ],
-   "kind": "match",
-   "note": "三種做法各用一次。",
-   "on_success": [
-    {
-     "speaker": "mohen",
-     "text": "對。知道什麼時候停，比知道怎麼查更難。",
-     "type": "say"
-    }
-   ],
-   "on_wrong": [
-    {
-     "speaker": "mohen",
-     "text": "標紅的那題再想想：證據夠不夠？要不要動手？還查得到新東西嗎？",
-     "type": "say"
-    }
-   ],
-   "prompt": "童子出任務時遇到三種情況，他該怎麼做？",
-   "scored": false,
-   "submit": true,
-   "targets": [
-    {
-     "desc": "證據夠了，附上出處交出答案",
-     "id": "s_answer",
-     "name": "回答"
-    },
-    {
-     "desc": "要做工程判斷、要動手修，交給負責的人決定",
-     "id": "s_human",
-     "name": "交回給人"
-    },
-    {
-     "desc": "再查也查不出新東西，老實說還缺什麼",
-     "id": "s_stop",
-     "name": "停下說明"
-    }
-   ],
-   "type": "minigame",
-   "why": {
-    "k1": "證據齊全又一致，可以回答。",
-    "k2": "會改動實物的決定，要交回給人。",
-    "k3": "找不到證據時，要停下來說明缺什麼，不能硬答。"
-   }
-  },
-  {
-   "speaker": "tongzi",
-   "text": "所以……我不能自己跑去藏經閣把書都搬走？",
-   "type": "say"
-  },
-  {
-   "speaker": "mohen",
-   "text": "不能。沒有規矩的 Agent，比沒有 Agent 更危險。",
-   "type": "say"
-  },
-  {
-   "school": "agent",
-   "type": "learn"
-  },
-  {
-   "hb": "agent",
-   "type": "tip"
-  },
+  ],
+  "unlock_after_all": "after_areas"
+ },
+ "after_areas": [
   {
    "bg": "wheel",
    "cast": [

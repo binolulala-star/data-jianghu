@@ -1,6 +1,6 @@
 {
  "chapter_label": "第二章・鑄劍山莊",
- "nodes": [
+ "entry": [
   {
    "bg": "gate",
    "cast": [
@@ -321,1602 +321,1818 @@
    "speaker": "tiexin",
    "text": "吃飽了，就去萬卷窟吧。收派的拾遺婆婆在那裡等你。",
    "type": "say"
-  },
-  {
-   "bg": "wanjuan",
-   "cast": [
-    "xiaowang",
-    "popo",
-    "shensuanzi"
-   ],
-   "id": "2-1",
-   "type": "scene"
-  },
-  {
-   "fig": "iceberg",
-   "id": "g-shou",
-   "points": [
-    "先定場景：想清楚要回答什麼，再去找卷子。",
-    "沿著工作找來源，篩掉無關的，一項資料只認一個權威。",
-    "補上 Metadata，進門前先過品質五關。"
-   ],
-   "ref": "Day 2 簡報 p20–21 冰山、p36 收 Collect",
-   "station": "shou",
-   "title": "收：資料有進來，不代表拿到的是對的",
-   "type": "guide"
-  },
-  {
-   "speaker": "popo",
-   "text": "鐵心的問題我聽說了。先別翻卷子，老身問你：如果這個問題已經有人答好了，你會怎麼問他？",
-   "type": "say"
-  },
-  {
-   "id": "2-1-scene",
-   "options": [
-    {
-     "consequence": [
-      {
-       "flash": "scroll_avalanche",
-       "type": "fx"
-      },
-      {
-       "speaker": "narrator",
-       "text": "卷軸像雪崩一樣倒下來，小王被埋到只剩一隻手在外面揮。",
-       "type": "say"
-      },
-      {
-       "speaker": "popo",
-       "text": "卷子不是越多越好，是越對越好。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "A",
-     "label": "把山莊裡跟玄鐵有關的卷子，全部搬出來讀"
-    },
-    {
-     "correct": true,
-     "key": "B",
-     "label": "先寫清楚：什麼甲、哪裡、多熱、撐多久、做什麼"
-    },
-    {
-     "consequence": [
-      {
-       "speaker": "shensuanzi",
-       "text": "（羅盤飛轉）玄鐵甲嘛，耐熱很強的！大概……很強吧？",
-       "type": "say"
-      },
-      {
-       "speaker": "popo",
-       "text": "問題都還沒說清楚，再會算的人也只能猜。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "C",
-     "label": "先去問問神算子吧，他讀過的卷子最多，一定知道"
-    },
-    {
-     "consequence": [
-      {
-       "speaker": "popo",
-       "text": "最新最厚的那卷，講的可能是別的甲、別的谷。先說清楚要問什麼，才知道哪卷是你要的。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "D",
-     "label": "先找出山莊裡最新、最厚的那一卷，從頭讀起"
-    }
-   ],
-   "prompt": "收派第一式・定場景：要先做什麼？",
-   "retry_hint": "鐵心的問題還很模糊。動手收資料之前，要先把什麼說清楚？",
-   "type": "point"
-  },
-  {
-   "speaker": "popo",
-   "text": "對。新式玄鐵甲、赤焰谷、最高 300 刻火、護送商隊。至於要撐多久……這格先空著，之後要問清楚。",
-   "type": "say"
-  },
-  {
-   "speaker": "popo",
-   "text": "第二式・找來源。沿著事情是怎麼做出來的去找，不要沿著書架去找。試火場、鍛造房、茶樓，各有各的卷。",
-   "type": "say"
-  },
-  {
-   "answer_field": "source",
-   "bins": [
-    "試火場報告",
-    "鍛造房紀錄",
-    "茶樓說書"
-   ],
-   "id": "2-1-source",
-   "items": [
-    "s01",
-    "s02",
-    "s03",
-    "s04",
-    "s05",
-    "s06",
-    "s07",
-    "s08",
-    "s09",
-    "s10",
-    "s11",
-    "s12"
-   ],
-   "kind": "sort",
-   "on_success": [
-    {
-     "speaker": "popo",
-     "text": "還有一種來源不在書架上：人的經驗。四方村老師傅的看火心得，你不是帶在身上嗎？那也算。",
-     "type": "say"
-    }
-   ],
-   "on_wrong": "籃子搖了搖頭。看看卷首，是誰寫的？",
-   "prompt": "把 12 卷祕卷放進它們的來源籃",
-   "scored": false,
-   "type": "minigame"
-  },
-  {
-   "speaker": "popo",
-   "text": "第三式・篩資料。12 卷裡，只留下和「玄鐵甲之問」真正有關的。",
-   "type": "say"
-  },
-  {
-   "answer": [
-    "s01",
-    "s02",
-    "s03",
-    "s04",
-    "s05"
-   ],
-   "hint_field": "hint",
-   "id": "2-1-filter",
-   "items": [
-    "s01",
-    "s02",
-    "s03",
-    "s04",
-    "s05",
-    "s06",
-    "s07",
-    "s08",
-    "s09",
-    "s10",
-    "s11",
-    "s12"
-   ],
-   "kind": "select",
-   "on_success": [
-    {
-     "speaker": "shensuanzi",
-     "text": "咦，原來大部分的卷子，跟問題根本沒關係？",
-     "type": "say"
-    }
-   ],
-   "prompt": "勾選和「玄鐵甲之問」真正相關的祕卷，再按送出",
-   "scored": true,
-   "type": "minigame"
-  },
-  {
-   "speaker": "popo",
-   "text": "第四式・定權威。剩下的卷子裡，有兩卷吵起來了。",
-   "type": "say"
-  },
-  {
-   "fog": true,
-   "type": "fx"
-  },
-  {
-   "speaker": "narrator",
-   "text": "宣傳單上寫著「耐 350 刻火」，試火錄寫著「耐 280 刻火」。兩卷之間冒出淡紫色的光，遠處傳來雙生妖的笑聲。",
-   "type": "say"
-  },
-  {
-   "id": "2-1-authority",
-   "options": [
-    {
-     "consequence": [
-      {
-       "speaker": "narrator",
-       "text": "宣傳單的紫光大盛。雙生妖的笑聲更近了。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "A",
-     "label": "宣傳單：數字比較大，大家也都這樣傳"
-    },
-    {
-     "correct": true,
-     "key": "B",
-     "label": "試火錄：試火場正式試過，有版本、有日期"
-    },
-    {
-     "consequence": [
-      {
-       "speaker": "narrator",
-       "text": "神算子今天說 350，明天說 280，鐵心聽得一頭霧水。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "C",
-     "label": "兩卷都先留著，到時候讓神算子看情況挑一個"
-    },
-    {
-     "consequence": [
-      {
-       "speaker": "popo",
-       "text": "傳得廣，不代表試過。說書人講的是故事，不是試火紀錄。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "D",
-     "label": "茶樓說書：講的人最多，聽過的人也最多"
-    }
-   ],
-   "prompt": "要以哪一卷為準？",
-   "retry_hint": "回頭看三卷的來歷：誰寫的、怎麼來的、有沒有版本和日期？",
-   "type": "point"
-  },
-  {
-   "fog": false,
-   "type": "fx"
-  },
-  {
-   "speaker": "shensuanzi",
-   "text": "（推了推墨鏡）換作以前，我會挑數字大的那個說。這次我先問：誰寫的？怎麼測的？",
-   "type": "say"
-  },
-  {
-   "speaker": "popo",
-   "text": "一項資料，只認一個權威來源。不然神算子今天說 350、明天說 280，誰也不知道該信哪個。",
-   "type": "say"
-  },
-  {
-   "speaker": "popo",
-   "text": "第五式・補 Metadata。拿出你在書院得到的書名標籤，替四卷貼上標籤。分三類貼：講什麼的（業務）、哪一版的（技術）、誰負責的（管理）。",
-   "type": "say"
-  },
-  {
-   "groups": {
-    "技術": [
-     "日期",
-     "版本"
+  }
+ ],
+ "areas": {
+  "shou": [
+   {
+    "bg": "wanjuan",
+    "cast": [
+     "xiaowang",
+     "popo",
+     "shensuanzi"
     ],
-    "業務": [
-     "適用條件",
-     "用途"
-    ],
-    "管理": [
-     "Owner",
-     "狀態"
-    ]
+    "id": "2-1",
+    "type": "scene"
    },
-   "id": "2-1-meta",
-   "kind": "form",
-   "on_success": [
-    {
-     "speaker": "popo",
-     "text": "有了 Owner，出了問題就知道找誰；有了狀態，就不會拿草稿當定本。",
-     "type": "say"
-    }
-   ],
-   "on_wrong": "這一格標紅了。回頭看看卷首寫的是什麼。",
-   "options": {
-    "Owner": [
-     "試火場",
-     "鍛造房",
-     "茶樓",
-     "神算子"
+   {
+    "fig": "iceberg",
+    "id": "g-shou",
+    "points": [
+     "先定場景：想清楚要回答什麼，再去找卷子。",
+     "沿著工作找來源，篩掉無關的，一項資料只認一個權威。",
+     "補上 Metadata，進門前先過品質五關。"
     ],
-    "日期": [
-     "天元元年",
-     "天元二年",
-     "天元三年"
-    ],
-    "版本": [
-     "新版",
-     "舊版",
-     "現行",
-     "草稿"
-    ],
-    "狀態": [
-     "核准",
-     "草稿",
-     "作廢"
-    ],
-    "用途": [
-     "耐火判定",
-     "耐火數值",
-     "耐火趨勢",
-     "環境溫度",
-     "外觀介紹"
-    ],
-    "適用條件": [
-     "新式玄鐵甲",
-     "舊式玄鐵甲",
-     "連續加熱",
-     "赤焰谷",
-     "寒冰谷"
-    ]
+    "ref": "Day 2 簡報 p20–21 冰山、p36 收 Collect",
+    "station": "shou",
+    "title": "收：資料有進來，不代表拿到的是對的",
+    "type": "guide"
    },
-   "prompt": "替四卷補上 Metadata（灰字已填好，只填空格）",
-   "records": [
-    {
-     "blanks": [
-      "用途",
-      "版本",
-      "Owner"
-     ],
-     "scroll": "s01",
-     "values": {
-      "Owner": "試火場",
-      "日期": "天元三年",
-      "版本": "新版",
-      "狀態": "核准",
-      "用途": "耐火判定",
-      "適用條件": "新式玄鐵甲"
+   {
+    "speaker": "popo",
+    "text": "鐵心的問題我聽說了。先別翻卷子，老身問你：如果這個問題已經有人答好了，你會怎麼問他？",
+    "type": "say"
+   },
+   {
+    "id": "2-1-scene",
+    "options": [
+     {
+      "consequence": [
+       {
+        "flash": "scroll_avalanche",
+        "type": "fx"
+       },
+       {
+        "speaker": "narrator",
+        "text": "卷軸像雪崩一樣倒下來，小王被埋到只剩一隻手在外面揮。",
+        "type": "say"
+       },
+       {
+        "speaker": "popo",
+        "text": "卷子不是越多越好，是越對越好。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "A",
+      "label": "把山莊裡跟玄鐵有關的卷子，全部搬出來讀"
+     },
+     {
+      "correct": true,
+      "key": "B",
+      "label": "先寫清楚：什麼甲、哪裡、多熱、撐多久、做什麼"
+     },
+     {
+      "consequence": [
+       {
+        "speaker": "shensuanzi",
+        "text": "（羅盤飛轉）玄鐵甲嘛，耐熱很強的！大概……很強吧？",
+        "type": "say"
+       },
+       {
+        "speaker": "popo",
+        "text": "問題都還沒說清楚，再會算的人也只能猜。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "C",
+      "label": "先去問問神算子吧，他讀過的卷子最多，一定知道"
+     },
+     {
+      "consequence": [
+       {
+        "speaker": "popo",
+        "text": "最新最厚的那卷，講的可能是別的甲、別的谷。先說清楚要問什麼，才知道哪卷是你要的。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "D",
+      "label": "先找出山莊裡最新、最厚的那一卷，從頭讀起"
      }
-    },
-    {
-     "blanks": [
-      "適用條件",
+    ],
+    "prompt": "收派第一式・定場景：要先做什麼？",
+    "retry_hint": "鐵心的問題還很模糊。動手收資料之前，要先把什麼說清楚？",
+    "type": "point"
+   },
+   {
+    "speaker": "popo",
+    "text": "對。新式玄鐵甲、赤焰谷、最高 300 刻火、護送商隊。至於要撐多久……這格先空著，之後要問清楚。",
+    "type": "say"
+   },
+   {
+    "speaker": "popo",
+    "text": "第二式・找來源。沿著事情是怎麼做出來的去找，不要沿著書架去找。試火場、鍛造房、茶樓，各有各的卷。",
+    "type": "say"
+   },
+   {
+    "answer_field": "source",
+    "bins": [
+     "試火場報告",
+     "鍛造房紀錄",
+     "茶樓說書"
+    ],
+    "id": "2-1-source",
+    "items": [
+     "s01",
+     "s02",
+     "s03",
+     "s04",
+     "s05",
+     "s06",
+     "s07",
+     "s08",
+     "s09",
+     "s10",
+     "s11",
+     "s12"
+    ],
+    "kind": "sort",
+    "on_success": [
+     {
+      "speaker": "popo",
+      "text": "還有一種來源不在書架上：人的經驗。四方村老師傅的看火心得，你不是帶在身上嗎？那也算。",
+      "type": "say"
+     }
+    ],
+    "on_wrong": "籃子搖了搖頭。看看卷首，是誰寫的？",
+    "prompt": "把 12 卷祕卷放進它們的來源籃",
+    "scored": false,
+    "type": "minigame"
+   },
+   {
+    "speaker": "popo",
+    "text": "第三式・篩資料。12 卷裡，只留下和「玄鐵甲之問」真正有關的。",
+    "type": "say"
+   },
+   {
+    "answer": [
+     "s01",
+     "s02",
+     "s03",
+     "s04",
+     "s05"
+    ],
+    "hint_field": "hint",
+    "id": "2-1-filter",
+    "items": [
+     "s01",
+     "s02",
+     "s03",
+     "s04",
+     "s05",
+     "s06",
+     "s07",
+     "s08",
+     "s09",
+     "s10",
+     "s11",
+     "s12"
+    ],
+    "kind": "select",
+    "on_success": [
+     {
+      "speaker": "shensuanzi",
+      "text": "咦，原來大部分的卷子，跟問題根本沒關係？",
+      "type": "say"
+     }
+    ],
+    "prompt": "勾選和「玄鐵甲之問」真正相關的祕卷，再按送出",
+    "scored": true,
+    "type": "minigame"
+   },
+   {
+    "speaker": "popo",
+    "text": "第四式・定權威。剩下的卷子裡，有兩卷吵起來了。",
+    "type": "say"
+   },
+   {
+    "fog": true,
+    "type": "fx"
+   },
+   {
+    "speaker": "narrator",
+    "text": "宣傳單上寫著「耐 350 刻火」，試火錄寫著「耐 280 刻火」。兩卷之間冒出淡紫色的光，遠處傳來雙生妖的笑聲。",
+    "type": "say"
+   },
+   {
+    "id": "2-1-authority",
+    "options": [
+     {
+      "consequence": [
+       {
+        "speaker": "narrator",
+        "text": "宣傳單的紫光大盛。雙生妖的笑聲更近了。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "A",
+      "label": "宣傳單：數字比較大，大家也都這樣傳"
+     },
+     {
+      "correct": true,
+      "key": "B",
+      "label": "試火錄：試火場正式試過，有版本、有日期"
+     },
+     {
+      "consequence": [
+       {
+        "speaker": "narrator",
+        "text": "神算子今天說 350，明天說 280，鐵心聽得一頭霧水。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "C",
+      "label": "兩卷都先留著，到時候讓神算子看情況挑一個"
+     },
+     {
+      "consequence": [
+       {
+        "speaker": "popo",
+        "text": "傳得廣，不代表試過。說書人講的是故事，不是試火紀錄。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "D",
+      "label": "茶樓說書：講的人最多，聽過的人也最多"
+     }
+    ],
+    "prompt": "要以哪一卷為準？",
+    "retry_hint": "回頭看三卷的來歷：誰寫的、怎麼來的、有沒有版本和日期？",
+    "type": "point"
+   },
+   {
+    "fog": false,
+    "type": "fx"
+   },
+   {
+    "speaker": "shensuanzi",
+    "text": "（推了推墨鏡）換作以前，我會挑數字大的那個說。這次我先問：誰寫的？怎麼測的？",
+    "type": "say"
+   },
+   {
+    "speaker": "popo",
+    "text": "一項資料，只認一個權威來源。不然神算子今天說 350、明天說 280，誰也不知道該信哪個。",
+    "type": "say"
+   },
+   {
+    "speaker": "popo",
+    "text": "第五式・補 Metadata。拿出你在書院得到的書名標籤，替四卷貼上標籤。分三類貼：講什麼的（業務）、哪一版的（技術）、誰負責的（管理）。",
+    "type": "say"
+   },
+   {
+    "groups": {
+     "技術": [
       "日期",
+      "版本"
+     ],
+     "業務": [
+      "適用條件",
+      "用途"
+     ],
+     "管理": [
+      "Owner",
       "狀態"
-     ],
-     "scroll": "s02",
-     "values": {
-      "Owner": "試火場",
-      "日期": "天元三年",
-      "版本": "新版",
-      "狀態": "核准",
-      "用途": "耐火數值",
-      "適用條件": "新式玄鐵甲"
+     ]
+    },
+    "id": "2-1-meta",
+    "kind": "form",
+    "on_success": [
+     {
+      "speaker": "popo",
+      "text": "有了 Owner，出了問題就知道找誰；有了狀態，就不會拿草稿當定本。",
+      "type": "say"
      }
-    },
-    {
-     "blanks": [
-      "用途",
-      "版本",
-      "Owner"
+    ],
+    "on_wrong": "這一格標紅了。回頭看看卷首寫的是什麼。",
+    "options": {
+     "Owner": [
+      "試火場",
+      "鍛造房",
+      "茶樓",
+      "神算子"
      ],
-     "scroll": "s03",
-     "values": {
-      "Owner": "試火場",
-      "日期": "天元三年",
-      "版本": "新版",
-      "狀態": "核准",
-      "用途": "耐火趨勢",
-      "適用條件": "連續加熱"
-     }
-    },
-    {
-     "blanks": [
-      "適用條件",
-      "日期",
-      "Owner"
+     "日期": [
+      "天元元年",
+      "天元二年",
+      "天元三年"
      ],
-     "note": "收到的是草稿；作品質時蓋「有效」印，換成現行核准版",
-     "scroll": "s04",
-     "values": {
-      "Owner": "鍛造房",
-      "日期": "天元二年",
-      "版本": "草稿",
-      "狀態": "草稿",
-      "用途": "環境溫度",
-      "適用條件": "赤焰谷"
-     }
-    }
-   ],
-   "scored": false,
-   "type": "minigame",
-   "uses_item": "tag"
-  },
-  {
-   "speaker": "popo",
-   "text": "第六式・作品質。卷子進門前，先過五道關：完整、一致、唯一、相依、有效。四卷裡藏了五個問題，找出來。",
-   "type": "say"
-  },
-  {
-   "id": "2-1-quality",
-   "kind": "inspect",
-   "on_success": [
-    {
-     "speaker": "popo",
-     "text": "這五道關，以後不用每次靠人眼。寫成規則，卷子一進門就自動檢查。",
-     "type": "say"
-    }
-   ],
-   "on_wrong": "這個印蓋錯了地方。想想看：是缺東西、說法不一、重複、找不到配套，還是還沒核准？",
-   "problems": [
-    {
-     "fix": "標記缺頁，交給煉派補強",
-     "scroll": "s01",
-     "spot": "頁碼停在第 12 頁，目錄卻寫到第 15 頁",
-     "stamp": "完整"
-    },
-    {
-     "fix": "改正標籤",
-     "scroll": "s02",
-     "spot": "卷名寫玄鐵甲，標籤卻貼著「青銅甲」",
-     "stamp": "一致"
-    },
-    {
-     "fix": "向試火場補要曲線圖二，暫時標示待確認",
-     "scroll": "s02",
-     "spot": "表下註明「詳見曲線圖二」，但曲線圖只有圖一",
-     "stamp": "相依"
-    },
-    {
-     "fix": "只留一份",
-     "scroll": "s03",
-     "spot": "同一張曲線圖收了兩份，檔名不同",
-     "stamp": "唯一"
-    },
-    {
-     "fix": "向鍛造房換成現行核准版",
-     "scroll": "s04",
-     "spot": "卷首蓋的是「草稿」，不是核准版",
-     "stamp": "有效"
-    }
-   ],
-   "prompt": "翻閱四卷，替每個問題蓋上對應的品質印",
-   "scored": false,
-   "stamps": [
-    "完整",
-    "一致",
-    "唯一",
-    "相依",
-    "有效"
-   ],
-   "type": "minigame"
-  },
-  {
-   "school": "shou",
-   "type": "learn"
-  },
-  {
-   "item": "book_shou",
-   "type": "gain"
-  },
-  {
-   "hb": "shou",
-   "type": "tip"
-  },
-  {
-   "speaker": "popo",
-   "text": "卷子收齊了，可是試火錄缺了三頁，曲線圖也還沒人讀得懂。去丹爐坊找那個老頭子吧。",
-   "type": "say"
-  },
-  {
-   "bg": "danlu",
-   "cast": [
-    "xiaowang",
-    "danlu",
-    "shensuanzi"
-   ],
-   "id": "2-2",
-   "type": "scene"
-  },
-  {
-   "fig": "refine",
-   "id": "g-lian",
-   "points": [
-    "文字、表格、圖、經驗，各用不同的爐。",
-    "數值要連同單位、條件、出處一起保留。",
-    "驗收分三件事：有沒有找到、放對、讀對；缺口要標出來，向可信來源補齊。"
-   ],
-   "ref": "Day 2 簡報 p64 煉 Refine、p76 文字／圖片／表格",
-   "station": "lian",
-   "title": "煉：一份文件，不能只用一種方法讀",
-   "type": "guide"
-  },
-  {
-   "speaker": "danlu",
-   "text": "收進來的卷子，不等於讀得懂。你們打算拿這幾卷做什麼？",
-   "type": "say"
-  },
-  {
-   "speaker": "xiaowang",
-   "text": "要判斷玄鐵甲能不能在 300 刻火撐過護送的時間。",
-   "type": "say"
-  },
-  {
-   "speaker": "danlu",
-   "text": "好，用途清楚了，就知道哪些不能丟：數值、單位、條件、出處。這是第一式・用途導向。",
-   "type": "say"
-  },
-  {
-   "speaker": "shensuanzi",
-   "text": "那就每次都把整卷丟進丹爐，從頭煉一遍，最保險！",
-   "type": "say"
-  },
-  {
-   "speaker": "danlu",
-   "text": "每問一次就重煉一整卷，柴火錢你出？先好好煉一次，之後只取需要的那幾頁。",
-   "type": "say"
-  },
-  {
-   "speaker": "danlu",
-   "text": "第二式・適性解析。我這裡有四座爐，文字、表格、圖、經驗，各有各的煉法。",
-   "type": "say"
-  },
-  {
-   "id": "2-2-parse",
-   "items": [
-    {
-     "answer": "wen",
-     "face": "s01",
-     "id": "s01",
-     "label": "玄鐵甲試火錄・新版"
-    },
-    {
-     "answer": "wen",
-     "face": "s04",
-     "id": "s04",
-     "label": "赤焰谷地誌卷"
-    },
-    {
-     "answer": "ding",
-     "face": "s02",
-     "id": "s02",
-     "label": "玄鐵甲試火數據表"
-    },
-    {
-     "answer": "zhao",
-     "face": "s03",
-     "id": "s03",
-     "label": "玄鐵甲溫度曲線圖"
-    },
-    {
-     "answer": "feng",
-     "face": "fire",
-     "id": "fire",
-     "label": "老師傅的看火心得"
-    }
-   ],
-   "kind": "match",
-   "on_success": [
-    {
-     "speaker": "danlu",
-     "text": "一份文件，不能只用一種方法煉。四方村那份心得，在這裡派上用場了吧。",
-     "type": "say"
-    }
-   ],
-   "prompt": "把每一卷放進最適合的丹爐",
-   "scored": false,
-   "targets": [
-    {
-     "desc": "煉文字",
-     "id": "wen",
-     "img": "ui_furnace_wen",
-     "name": "文火爐"
-    },
-    {
-     "desc": "保留表格的行與列",
-     "id": "ding",
-     "img": "ui_furnace_ding",
-     "name": "方鼎"
-    },
-    {
-     "desc": "把圖轉成數值，附上單位",
-     "id": "zhao",
-     "img": "ui_furnace_zhao",
-     "name": "照影爐"
-    },
-    {
-     "desc": "把經驗整理成條件與例外",
-     "id": "feng",
-     "img": "ui_furnace_feng",
-     "name": "聽風爐"
-    }
-   ],
-   "type": "minigame",
-   "wrong_fx": {
-    "fire": "看火心得丟進方鼎，條件和例外全被切成格子，「除非是下雨天」不見了。",
-    "s02": "表格丟進文火爐，煉出來變成一串「280 2 300 3」，誰也看不懂哪個數字是什麼。",
-    "s03": "曲線圖丟進文火爐，煉出來只剩一句「一條彎彎的線」。"
-   }
-  },
-  {
-   "speaker": "danlu",
-   "text": "第三式・保留脈絡。試火錄寫著「連續兩個時辰內，耐受上限 280 刻火」。要怎麼收進丹裡？",
-   "type": "say"
-  },
-  {
-   "id": "2-2-context",
-   "options": [
-    {
-     "consequence": [
-      {
-       "flash": "crack",
-       "type": "fx"
-      },
-      {
-       "speaker": "narrator",
-       "text": "丹藥「啪」一聲裂開。沒有了「兩個時辰內」，280 就成了一句會說謊的話。",
-       "type": "say"
-      }
+     "版本": [
+      "新版",
+      "舊版",
+      "現行",
+      "草稿"
      ],
-     "correct": false,
-     "key": "A",
-     "label": "只留「280 刻火」，數字最重要，其他是雜訊"
-    },
-    {
-     "correct": true,
-     "key": "B",
-     "label": "280 刻火／連續兩個時辰內／試火錄新版第 12 頁"
-    },
-    {
-     "consequence": [
-      {
-       "speaker": "danlu",
-       "text": "出處有了，條件呢？沒了「兩個時辰內」，要撐三個時辰的人也會以為沒事。",
-       "type": "say"
-      }
+     "狀態": [
+      "核准",
+      "草稿",
+      "作廢"
      ],
-     "correct": false,
-     "key": "C",
-     "label": "留「耐受上限 280 刻火（試火錄新版）」，條件省略"
-    },
-    {
-     "consequence": [
-      {
-       "speaker": "danlu",
-       "text": "一字不漏是保住了，可是神算子得從整頁裡自己挖條件，挖錯一次就出事。",
-       "type": "say"
-      },
-      {
-       "speaker": "danlu",
-       "text": "數值、單位、條件、出處，要整理好放在一起。",
-       "type": "say"
-      }
+     "用途": [
+      "耐火判定",
+      "耐火數值",
+      "耐火趨勢",
+      "環境溫度",
+      "外觀介紹"
      ],
-     "correct": false,
-     "key": "D",
-     "label": "把整頁原文一字不漏貼進丹裡，不做整理"
-    }
-   ],
-   "prompt": "這句話要怎麼保留？",
-   "retry_hint": "只留一個數字夠嗎？想想這個數字在什麼條件下才成立、出自哪裡。",
-   "type": "point"
-  },
-  {
-   "speaker": "danlu",
-   "text": "第四式・品質驗證。煉好的丹，我抽查三處。檢查要分三件事：有沒有找到、有沒有放對、有沒有讀對。",
-   "type": "say"
-  },
-  {
-   "id": "2-2-verify",
-   "kind": "inspect",
-   "on_success": [
-    {
-     "speaker": "danlu",
-     "text": "少一個「差」字，數字還在，意思全變了。驗收不能只看有沒有讀出字。",
-     "type": "say"
-    }
-   ],
-   "on_wrong": "再對照一次原卷：是整塊漏了、位置錯了，還是字讀錯了？",
-   "problems": [
-    {
-     "fig": "v_chart",
-     "fix": "回到原卷，把小表格補煉",
-     "spot": "圖旁邊那張小表格完全沒被煉出來",
-     "stamp": "沒找到",
-     "where": "溫度曲線圖"
-    },
-    {
-     "fig": "v_table",
-     "fix": "接回表頭，重排跨頁表格",
-     "spot": "表格跨到第二頁，第二頁的數字沒接回表頭，時辰和溫度對錯了欄",
-     "stamp": "沒放對",
-     "where": "試火數據表"
-    },
-    {
-     "fig": "v_text",
-     "fix": "回看原圖，補回「差」字，確認意思",
-     "spot": "原文「升溫差 30 刻火」，煉成了「升溫 30 刻火」。少一個「差」字，兩個量變成一個",
-     "stamp": "沒讀對",
-     "where": "試火錄新版"
-    }
-   ],
-   "prompt": "把煉出來的結果和原卷對照，找出 3 處問題，並判斷是哪一種錯",
-   "scored": false,
-   "stamps": [
-    "沒找到",
-    "沒放對",
-    "沒讀對"
-   ],
-   "type": "minigame"
-  },
-  {
-   "speaker": "danlu",
-   "text": "第五式・缺口補強。試火錄最後三頁不見了。怎麼辦？",
-   "type": "say"
-  },
-  {
-   "fig": "pages",
-   "id": "2-2-gap",
-   "options": [
-    {
-     "consequence": [
-      {
-       "actor": "shensuanzi",
-       "add": "purple",
-       "type": "fx"
-      },
-      {
-       "speaker": "shensuanzi",
-       "text": "（羅盤飛轉）照前面的寫法推下去，最後一頁一定是「玄鐵甲可耐千刻火」！",
-       "type": "say"
-      },
-      {
-       "speaker": "narrator",
-       "text": "丹爐老人拿起火鉗，「咚」地敲了神算子的頭。",
-       "type": "say"
-      },
-      {
-       "speaker": "danlu",
-       "text": "缺的就是缺的。編出來的頁，比沒有更危險。",
-       "type": "say"
-      },
-      {
-       "actor": "shensuanzi",
-       "remove": "purple",
-       "type": "fx"
-      }
-     ],
-     "correct": false,
-     "key": "A",
-     "label": "請神算子依前文推測，把內容補寫出來"
-    },
-    {
-     "consequence": [
-      {
-       "speaker": "danlu",
-       "text": "你怎麼知道最後三頁沒寫「但是」？藏起缺口，結論就站不住。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "B",
-     "label": "當作沒有缺頁，直接用前 12 頁下結論"
-    },
-    {
-     "correct": true,
-     "key": "C",
-     "label": "標記缺頁，去找原作者或可信的抄本補齊"
-    },
-    {
-     "consequence": [
-      {
-       "speaker": "danlu",
-       "text": "拿不可信的卷子補洞，等於把洞藏起來。缺口要標出來，再去找可信的來源。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "D",
-     "label": "先跳過這卷，改用宣傳單上的數字頂上"
-    }
-   ],
-   "prompt": "試火錄缺了最後三頁，要怎麼補？",
-   "retry_hint": "缺的那幾頁，你沒看過。能憑感覺補嗎？",
-   "type": "point"
-  },
-  {
-   "speaker": "danlu",
-   "text": "當年寫試火錄的老匠人還在，就住在後山。去問他。",
-   "type": "say"
-  },
-  {
-   "bg": "laojiang",
-   "cast": [
-    "xiaowang",
-    "laojiang",
-    "shensuanzi"
-   ],
-   "id": "2-2b",
-   "type": "scene"
-  },
-  {
-   "speaker": "laojiang",
-   "text": "最後三頁？那年裝訂的時候被火星燒掉了。不過我有留一份手抄。",
-   "type": "say"
-  },
-  {
-   "speaker": "laojiang",
-   "text": "上面寫著：玄鐵甲連續放在 300 刻火裡，第三個時辰起，內襯就開始焦化。",
-   "type": "say"
-  },
-  {
-   "speaker": "shensuanzi",
-   "text": "（小聲）……跟我剛才寫的「千刻火」，差得有點遠。",
-   "type": "say"
-  },
-  {
-   "item": "gappage",
-   "type": "gain"
-  },
-  {
-   "bg": "danlu",
-   "cast": [
-    "xiaowang",
-    "danlu",
-    "shensuanzi"
-   ],
-   "id": "2-2c",
-   "type": "scene"
-  },
-  {
-   "speaker": "danlu",
-   "text": "第六式・回饋改進。今天修了好幾處，下次遇到一樣的問題，還要從頭摸索嗎？",
-   "type": "say"
-  },
-  {
-   "speaker": "danlu",
-   "text": "修一次，留成案例；同樣的錯反覆出現，整理成規則；整套做法穩了，寫成招式譜，誰拿到都能照著打。",
-   "type": "say"
-  },
-  {
-   "bins": [
-    "案例",
-    "規則",
-    "招式譜"
-   ],
-   "id": "2-2-feedback",
-   "items": [
-    {
-     "answer": "案例",
-     "id": "fb1",
-     "label": "這次：試火錄第 7 頁「升溫差 30 刻火」漏了「差」字，回看原圖後補回"
-    },
-    {
-     "answer": "規則",
-     "id": "fb2",
-     "label": "以後：凡是數值前後有「差、增、減」等字，煉完都要回看原圖核對"
-    },
-    {
-     "answer": "招式譜",
-     "id": "fb3",
-     "label": "整套做法：看頁面 → 分文字、表格、圖 → 各用合適的爐 → 抽查找到、放對、讀對 → 留下紀錄"
-    }
-   ],
-   "kind": "sort",
-   "on_success": [
-    {
-     "speaker": "danlu",
-     "text": "一開始，人主導、神算子幫忙；規則驗證過，讓神算子先做、人來核准；最後通過檢查的就自動放行，人只管例外和抽查。",
-     "type": "say"
-    },
-    {
-     "speaker": "shensuanzi",
-     "text": "所以……我做得越穩，就能幫越多忙？",
-     "type": "say"
-    },
-    {
-     "speaker": "danlu",
-     "text": "前提是每一步都留下紀錄，錯了查得回來。",
-     "type": "say"
-    }
-   ],
-   "prompt": "這三筆紀錄，各該留成哪一種？",
-   "scored": false,
-   "type": "minigame",
-   "why": {
-    "fb1": "只發生在這一次、這一頁的修正，留成案例。",
-    "fb2": "從案例歸納出以後都適用的檢查，寫成規則。",
-    "fb3": "一整套穩定的做法，寫成任何人都能照做的招式譜。"
-   }
-  },
-  {
-   "hb": "fb",
-   "type": "tip"
-  },
-  {
-   "school": "lian",
-   "type": "learn"
-  },
-  {
-   "item": "book_lian",
-   "type": "gain"
-  },
-  {
-   "hb": "lian",
-   "type": "tip"
-  },
-  {
-   "speaker": "danlu",
-   "text": "煉好的丹，總得有地方放。藏經閣主最會收東西，去吧。",
-   "type": "say"
-  },
-  {
-   "bg": "cangjing",
-   "cast": [
-    "xiaowang",
-    "cangjing",
-    "shensuanzi"
-   ],
-   "id": "2-3",
-   "type": "scene"
-  },
-  {
-   "fig": "store",
-   "id": "g-cun",
-   "points": [
-    "每顆丹都蓋上出處印：卷名、版本、頁數。",
-    "一句話拆成一顆事實丹：主角、性質、數值、條件。",
-    "鋪好兩條路：照字找、照意思找；再拉出關係紅線。"
-   ],
-   "ref": "Day 2 簡報 p102 存 Store、p104–108、p137 Graph",
-   "station": "cun",
-   "title": "存：讓下一次不必從頭再讀一遍",
-   "type": "guide"
-  },
-  {
-   "speaker": "cangjing",
-   "text": "丹煉好了？很好。先考你一題：你手上只有一卷《試火錄・新版》，也全讀懂了。下面四題，哪一題你答不出來？",
-   "type": "say"
-  },
-  {
-   "id": "2-3-quiz",
-   "options": [
-    {
-     "key": "A",
-     "label": "這卷試火錄在講什麼？",
-     "retry": true,
-     "then": [
-      {
-       "speaker": "cangjing",
-       "text": "這題翻開卷首就知道。再想想。",
-       "type": "say"
-      }
-     ]
-    },
-    {
-     "key": "B",
-     "label": "新式玄鐵甲的連續耐受上限是多少？",
-     "retry": true,
-     "then": [
-      {
-       "speaker": "cangjing",
-       "text": "第 12 頁就寫著 280 刻火。再想想。",
-       "type": "say"
-      }
-     ]
-    },
-    {
-     "key": "C",
-     "label": "這三年來試火場試過的所有甲，哪幾副超過 280 刻火還撐得住？",
-     "then": [
-      {
-       "speaker": "cangjing",
-       "text": "對。答案散在好幾十卷裡，一卷一卷翻，翻不完也數不準。",
-       "type": "say"
-      },
-      {
-       "speaker": "xiaowang",
-       "text": "要是把每卷的數字抽出來，排成一格一格的欄位……就能一次篩、一次比、一次算了！",
-       "type": "say"
-      },
-      {
-       "speaker": "cangjing",
-       "text": "對，這就是「存事實」。",
-       "type": "say"
-      }
-     ]
-    },
-    {
-     "key": "D",
-     "label": "溫度曲線圖在第幾頁？",
-     "retry": true,
-     "then": [
-      {
-       "speaker": "cangjing",
-       "text": "目錄上就有。再想想。",
-       "type": "say"
-      }
-     ]
-    }
-   ],
-   "prompt": "只靠這一卷，哪一題答不出來？",
-   "scored": false,
-   "type": "choice"
-  },
-  {
-   "speaker": "cangjing",
-   "text": "存派四式，各回答一個問題：你憑什麼這樣說？我能拿來比嗎？不記得名字找得到嗎？改了這個會影響別的嗎？",
-   "type": "say"
-  },
-  {
-   "speaker": "cangjing",
-   "text": "第一式・留依據。每顆丹都要蓋上出處印：卷名、版本、頁數。",
-   "type": "say"
-  },
-  {
-   "fields": [
-    "scroll",
-    "version",
-    "page"
-   ],
-   "id": "2-3-basis",
-   "items": [
-    "F1",
-    "F2",
-    "F3"
-   ],
-   "kind": "stamp",
-   "on_success": [
-    {
-     "speaker": "cangjing",
-     "text": "以後有人問「憑什麼」，翻開印記就答得出來。",
-     "type": "say"
-    }
-   ],
-   "on_wrong": "印面標紅了。卷名、版本、頁數，要和原卷一模一樣。",
-   "prompt": "替三顆事實丹蓋上出處印",
-   "scored": false,
-   "type": "minigame"
-  },
-  {
-   "speaker": "cangjing",
-   "text": "第二式・存事實。把一句話拆成四格：主角、性質、數值、條件。",
-   "type": "say"
-  },
-  {
-   "id": "2-3-split",
-   "kind": "split",
-   "on_success": [
-    {
-     "speaker": "cangjing",
-     "text": "記住：同一個數字，條件不同就不能比。「兩個時辰內的 280」和「一刻鐘的 280」，是兩回事。",
-     "type": "say"
-    }
-   ],
-   "prompt": "把句子拆進四格",
-   "scored": false,
-   "sentences": [
-    {
-     "fact": "F2",
-     "text": "玄鐵甲在兩個時辰內，連續耐受上限為 280 刻火。"
-    },
-    {
-     "fact": "F3",
-     "text": "玄鐵甲在 300 刻火下，第三個時辰起內襯開始焦化。"
-    }
-   ],
-   "slots": [
-    "主角",
-    "性質",
-    "數值",
-    "條件"
-   ],
-   "type": "minigame"
-  },
-  {
-   "speaker": "cangjing",
-   "text": "第三式・建索引。來找東西的人分兩種：記得用詞的，和只記得大概的。兩種人都要找得到。",
-   "type": "say"
-  },
-  {
-   "id": "2-3-index",
-   "items": [
-    {
-     "fact": "F1",
-     "keywords": [
-      "赤焰谷",
-      "最高溫"
-     ],
-     "shelves": [
-      "主題",
-      "條件"
-     ],
-     "synonyms": [
-      "地熱",
-      "高溫區"
-     ]
-    },
-    {
-     "fact": "F2",
-     "keywords": [
-      "耐受上限"
-     ],
-     "shelves": [
-      "主題",
-      "材料",
-      "條件"
-     ],
-     "synonyms": [
-      "耐熱",
-      "抗火"
-     ]
-    },
-    {
-     "fact": "F3",
-     "keywords": [
-      "焦化"
-     ],
-     "shelves": [
-      "材料",
-      "條件"
-     ],
-     "synonyms": [
-      "燒焦",
-      "碳化"
-     ]
-    }
-   ],
-   "kind": "shelf",
-   "on_success": [
-    {
-     "speaker": "cangjing",
-     "text": "記得用詞的，照字找；只記得描述的，照意思找。兩條路都要鋪好。",
-     "type": "say"
-    }
-   ],
-   "pass_rule": "每張卡至少放對一格",
-   "prompt": "把事實卡放上書架，再替它們掛上近義詞",
-   "scored": false,
-   "shelves": [
-    "主題",
-    "材料",
-    "條件"
-   ],
-   "tests": [
-    {
-     "asker": "鐵匠",
-     "expect": "F3",
-     "line": "記得「焦化」這個詞，照字就找到了。",
-     "mode": "尋字",
-     "query": "焦化"
-    },
-    {
-     "asker": "鏢師",
-     "expect": "F3",
-     "line": "鏢師不記得「焦化」，只說「裡面燒焦了」。靠著近義詞「燒焦」，也找到了。",
-     "mode": "問意",
-     "query": "甲裡面燒焦了"
-    }
-   ],
-   "type": "minigame"
-  },
-  {
-   "speaker": "cangjing",
-   "text": "第四式・連關係。在事實之間拉紅線，誰和誰有關係，一目了然。",
-   "type": "say"
-  },
-  {
-   "answer": [
-    {
-     "from": "F1",
-     "label": "谷裡溫度超過甲的上限",
-     "to": "F2"
-    },
-    {
-     "from": "F1",
-     "label": "都是 300 刻火",
-     "to": "F3"
-    },
-    {
-     "from": "F3",
-     "label": "焦化要第三個時辰起，那穿越要多久？",
-     "to": "GAP"
-    }
-   ],
-   "gap_card": "？穿越赤焰谷要多久",
-   "id": "2-3-link",
-   "kind": "link",
-   "nodes": [
-    "F1",
-    "F2",
-    "F3",
-    "GAP"
-   ],
-   "on_success": [
-    {
-     "speaker": "cangjing",
-     "text": "看到了嗎？連起關係，就會發現還缺什麼。",
-     "type": "say"
-    },
-    {
-     "speaker": "cangjing",
-     "text": "關係單純的，用一張關係表就夠了。要一層一層反覆追查，才值得建一整張關聯圖。",
-     "type": "say"
-    }
-   ],
-   "prompt": "在事實卡之間拉出 3 條紅線",
-   "scored": false,
-   "type": "minigame"
-  },
-  {
-   "school": "cun",
-   "type": "learn"
-  },
-  {
-   "item": "book_cun",
-   "type": "gain"
-  },
-  {
-   "hb": "cun",
-   "type": "tip"
-  },
-  {
-   "speaker": "cangjing",
-   "text": "缺的那塊，去譯言堂問通譯先生。他最會把問題聽懂。",
-   "type": "say"
-  },
-  {
-   "bg": "yiyan",
-   "cast": [
-    "xiaowang",
-    "tongyi",
-    "shensuanzi"
-   ],
-   "id": "2-4",
-   "type": "scene"
-  },
-  {
-   "fig": "understand",
-   "id": "g-dong",
-   "points": [
-    "先鎖定條件，不知道的不要猜。",
-    "依手上的線索選路：查表、尋字、問意、循線。",
-    "名詞和算法先對齊，最後回原卷核對，分清事實和推論。"
-   ],
-   "ref": "Day 2 簡報 p116–117 不同找法、p127 懂 Understand",
-   "station": "dong",
-   "title": "懂：先聽懂問題，再選取用的路",
-   "type": "guide"
-  },
-  {
-   "speaker": "tongyi",
-   "text": "資料都備好了，問題聽懂了嗎？懂派第一式・鎖定條件：哪些條件不能猜？",
-   "type": "say"
-  },
-  {
-   "fields": [
-    {
-     "answer": "新式玄鐵甲",
-     "name": "對象",
-     "options": [
+     "適用條件": [
       "新式玄鐵甲",
       "舊式玄鐵甲",
-      "青銅甲"
-     ]
-    },
-    {
-     "answer": "赤焰谷",
-     "name": "環境",
-     "options": [
+      "連續加熱",
       "赤焰谷",
-      "寒冰谷",
-      "試火場"
+      "寒冰谷"
      ]
     },
-    {
-     "answer": "最高 300 刻火",
-     "name": "溫度",
-     "options": [
-      "最高 300 刻火",
-      "最高 280 刻火",
-      "最高 350 刻火"
-     ]
-    },
-    {
-     "answer": "",
-     "name": "時間",
-     "trigger": "tiexin_call"
-    }
-   ],
-   "id": "2-4-cond",
-   "kind": "form",
-   "on_blank": [
-    {
-     "speaker": "tongyi",
-     "text": "時間這格是空的。不能猜，問。",
-     "type": "say"
-    },
-    {
-     "speaker": "system",
-     "text": "傳音符亮起。",
-     "type": "say"
-    },
-    {
-     "speaker": "tiexin",
-     "text": "（傳音）商隊走官道，穿過赤焰谷要一個半時辰。",
-     "type": "say"
-    },
-    {
-     "field": "時間",
-     "type": "set",
-     "value": "一個半時辰"
-    },
-    {
-     "fact": "F4",
-     "type": "fact_add"
-    }
-   ],
-   "prompt": "填寫問題卡",
-   "scored": false,
-   "type": "minigame"
-  },
-  {
-   "speaker": "tongyi",
-   "text": "對了，你們在藏經閣可能翻到一卷很像的：「玄鐵甲過火場，安然無恙」。那是舊式甲、一刻鐘的試火。很像，不代表能用。",
-   "type": "say"
-  },
-  {
-   "speaker": "tongyi",
-   "text": "第二式・檢索路徑。不同的問題，要走不同的路：查表路、尋字路、問意路、循線路。",
-   "type": "say"
-  },
-  {
-   "id": "2-4-path",
-   "items": [
-    {
-     "answer": "table",
-     "id": "q1",
-     "label": "新式玄鐵甲在「兩個時辰內」的耐受上限是多少？"
-    },
-    {
-     "answer": "word",
-     "id": "q2",
-     "label": "哪一卷寫到「內襯焦化」？"
-    },
-    {
-     "answer": "sense",
-     "id": "q3",
-     "label": "以前有沒有人穿甲過火場，事後說「裡面燙得受不了」？"
-    },
-    {
-     "answer": "chain",
-     "id": "q4",
-     "label": "谷裡的溫度、穿越時間和焦化，要怎麼串起來判斷？"
-    }
-   ],
-   "kind": "match",
-   "on_wrong": [
-    {
-     "speaker": "tongyi",
-     "text": "標紅的那題再想想：你手上的線索是明確條件、原文用詞、模糊描述，還是前因後果？",
-     "type": "say"
-    }
-   ],
-   "prompt": "替四個問題各選一條路，全部選完再送出",
-   "scored": true,
-   "submit": true,
-   "targets": [
-    {
-     "desc": "條件明確，直接篩欄位",
-     "id": "table",
-     "img": "ui_path_table",
-     "name": "查表路"
-    },
-    {
-     "desc": "記得原文用詞，找原句",
-     "id": "word",
-     "img": "ui_path_word",
-     "name": "尋字路"
-    },
-    {
-     "desc": "只記得描述，找意思相近的",
-     "id": "sense",
-     "img": "ui_path_sense",
-     "name": "問意路"
-    },
-    {
-     "desc": "問前因後果，沿關係追",
-     "id": "chain",
-     "img": "ui_path_chain",
-     "name": "循線路"
-    }
-   ],
-   "type": "minigame",
-   "why": {
-    "q1": "條件明確（兩個時辰內），直接查表最準。",
-    "q2": "記得確切用詞「內襯焦化」，照字找就好。",
-    "q3": "只記得描述、不記得用詞，要照意思找。",
-    "q4": "要把溫度、時間、焦化串成因果，得循線追。"
+    "prompt": "替四卷補上 Metadata（灰字已填好，只填空格）",
+    "records": [
+     {
+      "blanks": [
+       "用途",
+       "版本",
+       "Owner"
+      ],
+      "scroll": "s01",
+      "values": {
+       "Owner": "試火場",
+       "日期": "天元三年",
+       "版本": "新版",
+       "狀態": "核准",
+       "用途": "耐火判定",
+       "適用條件": "新式玄鐵甲"
+      }
+     },
+     {
+      "blanks": [
+       "適用條件",
+       "日期",
+       "狀態"
+      ],
+      "scroll": "s02",
+      "values": {
+       "Owner": "試火場",
+       "日期": "天元三年",
+       "版本": "新版",
+       "狀態": "核准",
+       "用途": "耐火數值",
+       "適用條件": "新式玄鐵甲"
+      }
+     },
+     {
+      "blanks": [
+       "用途",
+       "版本",
+       "Owner"
+      ],
+      "scroll": "s03",
+      "values": {
+       "Owner": "試火場",
+       "日期": "天元三年",
+       "版本": "新版",
+       "狀態": "核准",
+       "用途": "耐火趨勢",
+       "適用條件": "連續加熱"
+      }
+     },
+     {
+      "blanks": [
+       "適用條件",
+       "日期",
+       "Owner"
+      ],
+      "note": "收到的是草稿；作品質時蓋「有效」印，換成現行核准版",
+      "scroll": "s04",
+      "values": {
+       "Owner": "鍛造房",
+       "日期": "天元二年",
+       "版本": "草稿",
+       "狀態": "草稿",
+       "用途": "環境溫度",
+       "適用條件": "赤焰谷"
+      }
+     }
+    ],
+    "scored": false,
+    "type": "minigame",
+    "uses_item": "tag"
+   },
+   {
+    "speaker": "popo",
+    "text": "第六式・作品質。卷子進門前，先過五道關：完整、一致、唯一、相依、有效。四卷裡藏了五個問題，找出來。",
+    "type": "say"
+   },
+   {
+    "id": "2-1-quality",
+    "kind": "inspect",
+    "on_success": [
+     {
+      "speaker": "popo",
+      "text": "這五道關，以後不用每次靠人眼。寫成規則，卷子一進門就自動檢查。",
+      "type": "say"
+     }
+    ],
+    "on_wrong": "這個印蓋錯了地方。想想看：是缺東西、說法不一、重複、找不到配套，還是還沒核准？",
+    "problems": [
+     {
+      "fix": "標記缺頁，交給煉派補強",
+      "scroll": "s01",
+      "spot": "頁碼停在第 12 頁，目錄卻寫到第 15 頁",
+      "stamp": "完整"
+     },
+     {
+      "fix": "改正標籤",
+      "scroll": "s02",
+      "spot": "卷名寫玄鐵甲，標籤卻貼著「青銅甲」",
+      "stamp": "一致"
+     },
+     {
+      "fix": "向試火場補要曲線圖二，暫時標示待確認",
+      "scroll": "s02",
+      "spot": "表下註明「詳見曲線圖二」，但曲線圖只有圖一",
+      "stamp": "相依"
+     },
+     {
+      "fix": "只留一份",
+      "scroll": "s03",
+      "spot": "同一張曲線圖收了兩份，檔名不同",
+      "stamp": "唯一"
+     },
+     {
+      "fix": "向鍛造房換成現行核准版",
+      "scroll": "s04",
+      "spot": "卷首蓋的是「草稿」，不是核准版",
+      "stamp": "有效"
+     }
+    ],
+    "prompt": "翻閱四卷，替每個問題蓋上對應的品質印",
+    "scored": false,
+    "stamps": [
+     "完整",
+     "一致",
+     "唯一",
+     "相依",
+     "有效"
+    ],
+    "type": "minigame"
+   },
+   {
+    "school": "shou",
+    "type": "learn"
+   },
+   {
+    "item": "book_shou",
+    "type": "gain"
+   },
+   {
+    "hb": "shou",
+    "type": "tip"
+   },
+   {
+    "speaker": "popo",
+    "text": "卷子收齊了，可是試火錄缺了三頁，曲線圖也還沒人讀得懂。去丹爐坊找那個老頭子吧。",
+    "type": "say"
    }
-  },
-  {
-   "speaker": "tongyi",
-   "text": "第三式・共用定義。鍛造房說「火候三級」，試火場說「280 刻火」，這兩個能直接比嗎？先查對照表。",
-   "type": "say"
-  },
-  {
-   "answer": "260～290 刻火",
-   "ask": "火候三級",
-   "id": "2-4-define",
-   "kind": "match",
-   "prompt": "查對照表：「火候三級」等於多少刻火？",
-   "scored": false,
-   "table": [
-    {
-     "term": "火候一級",
-     "value": "200～230 刻火"
-    },
-    {
-     "term": "火候二級",
-     "value": "230～260 刻火"
-    },
-    {
-     "term": "火候三級",
-     "value": "260～290 刻火"
-    },
-    {
-     "term": "火候四級",
-     "value": "290 刻火以上"
+  ],
+  "lian": [
+   {
+    "bg": "danlu",
+    "cast": [
+     "xiaowang",
+     "danlu",
+     "shensuanzi"
+    ],
+    "id": "2-2",
+    "type": "scene"
+   },
+   {
+    "fig": "refine",
+    "id": "g-lian",
+    "points": [
+     "文字、表格、圖、經驗，各用不同的爐。",
+     "數值要連同單位、條件、出處一起保留。",
+     "驗收分三件事：有沒有找到、放對、讀對；缺口要標出來，向可信來源補齊。"
+    ],
+    "ref": "Day 2 簡報 p64 煉 Refine、p76 文字／圖片／表格",
+    "station": "lian",
+    "title": "煉：一份文件，不能只用一種方法讀",
+    "type": "guide"
+   },
+   {
+    "speaker": "danlu",
+    "text": "收進來的卷子，不等於讀得懂。你們打算拿這幾卷做什麼？",
+    "type": "say"
+   },
+   {
+    "speaker": "xiaowang",
+    "text": "要判斷玄鐵甲能不能在 300 刻火撐過護送的時間。",
+    "type": "say"
+   },
+   {
+    "speaker": "danlu",
+    "text": "好，用途清楚了，就知道哪些不能丟：數值、單位、條件、出處。這是第一式・用途導向。",
+    "type": "say"
+   },
+   {
+    "speaker": "shensuanzi",
+    "text": "那就每次都把整卷丟進丹爐，從頭煉一遍，最保險！",
+    "type": "say"
+   },
+   {
+    "speaker": "danlu",
+    "text": "每問一次就重煉一整卷，柴火錢你出？先好好煉一次，之後只取需要的那幾頁。",
+    "type": "say"
+   },
+   {
+    "speaker": "danlu",
+    "text": "第二式・適性解析。我這裡有四座爐，文字、表格、圖、經驗，各有各的煉法。",
+    "type": "say"
+   },
+   {
+    "id": "2-2-parse",
+    "items": [
+     {
+      "answer": "wen",
+      "face": "s01",
+      "id": "s01",
+      "label": "玄鐵甲試火錄・新版"
+     },
+     {
+      "answer": "wen",
+      "face": "s04",
+      "id": "s04",
+      "label": "赤焰谷地誌卷"
+     },
+     {
+      "answer": "ding",
+      "face": "s02",
+      "id": "s02",
+      "label": "玄鐵甲試火數據表"
+     },
+     {
+      "answer": "zhao",
+      "face": "s03",
+      "id": "s03",
+      "label": "玄鐵甲溫度曲線圖"
+     },
+     {
+      "answer": "feng",
+      "face": "fire",
+      "id": "fire",
+      "label": "老師傅的看火心得"
+     }
+    ],
+    "kind": "match",
+    "on_success": [
+     {
+      "speaker": "danlu",
+      "text": "一份文件，不能只用一種方法煉。四方村那份心得，在這裡派上用場了吧。",
+      "type": "say"
+     }
+    ],
+    "prompt": "把每一卷放進最適合的丹爐",
+    "scored": false,
+    "targets": [
+     {
+      "desc": "煉文字",
+      "id": "wen",
+      "img": "ui_furnace_wen",
+      "name": "文火爐"
+     },
+     {
+      "desc": "保留表格的行與列",
+      "id": "ding",
+      "img": "ui_furnace_ding",
+      "name": "方鼎"
+     },
+     {
+      "desc": "把圖轉成數值，附上單位",
+      "id": "zhao",
+      "img": "ui_furnace_zhao",
+      "name": "照影爐"
+     },
+     {
+      "desc": "把經驗整理成條件與例外",
+      "id": "feng",
+      "img": "ui_furnace_feng",
+      "name": "聽風爐"
+     }
+    ],
+    "type": "minigame",
+    "wrong_fx": {
+     "fire": "看火心得丟進方鼎，條件和例外全被切成格子，「除非是下雨天」不見了。",
+     "s02": "表格丟進文火爐，煉出來變成一串「280 2 300 3」，誰也看不懂哪個數字是什麼。",
+     "s03": "曲線圖丟進文火爐，煉出來只剩一句「一條彎彎的線」。"
     }
-   ],
-   "type": "minigame"
-  },
-  {
-   "speaker": "tongyi",
-   "text": "名詞要對齊，算法也要對齊。再考你一題。",
-   "type": "say"
-  },
-  {
-   "id": "2-4-metric",
-   "note": "東房：100 副甲裡 90 副合格。西房：1000 片甲片裡 900 片合格。",
-   "options": [
-    {
-     "key": "A",
-     "label": "可以，都是九成",
-     "then": [
-      {
-       "speaker": "tongyi",
-       "text": "東房按整副甲算，西房按甲片算。一副甲有幾十片，壞一片整副就不合格。分母不同，九成和九成不能直接比。",
-       "type": "say"
-      }
-     ]
-    },
-    {
-     "key": "B",
-     "label": "不行，要先確認兩邊是按「整副」還是按「片」算",
-     "then": [
-      {
-       "speaker": "tongyi",
-       "text": "正是。同一個指標，分子分母不同，就是兩件事。這些共用的說法，要寫成一份大家都照著用的說明書。",
-       "type": "say"
-      }
-     ]
+   },
+   {
+    "speaker": "danlu",
+    "text": "第三式・保留脈絡。試火錄寫著「連續兩個時辰內，耐受上限 280 刻火」。要怎麼收進丹裡？",
+    "type": "say"
+   },
+   {
+    "id": "2-2-context",
+    "options": [
+     {
+      "consequence": [
+       {
+        "flash": "crack",
+        "type": "fx"
+       },
+       {
+        "speaker": "narrator",
+        "text": "丹藥「啪」一聲裂開。沒有了「兩個時辰內」，280 就成了一句會說謊的話。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "A",
+      "label": "只留「280 刻火」，數字最重要，其他是雜訊"
+     },
+     {
+      "correct": true,
+      "key": "B",
+      "label": "280 刻火／連續兩個時辰內／試火錄新版第 12 頁"
+     },
+     {
+      "consequence": [
+       {
+        "speaker": "danlu",
+        "text": "出處有了，條件呢？沒了「兩個時辰內」，要撐三個時辰的人也會以為沒事。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "C",
+      "label": "留「耐受上限 280 刻火（試火錄新版）」，條件省略"
+     },
+     {
+      "consequence": [
+       {
+        "speaker": "danlu",
+        "text": "一字不漏是保住了，可是神算子得從整頁裡自己挖條件，挖錯一次就出事。",
+        "type": "say"
+       },
+       {
+        "speaker": "danlu",
+        "text": "數值、單位、條件、出處，要整理好放在一起。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "D",
+      "label": "把整頁原文一字不漏貼進丹裡，不做整理"
+     }
+    ],
+    "prompt": "這句話要怎麼保留？",
+    "retry_hint": "只留一個數字夠嗎？想想這個數字在什麼條件下才成立、出自哪裡。",
+    "type": "point"
+   },
+   {
+    "speaker": "danlu",
+    "text": "第四式・品質驗證。煉好的丹，我抽查三處。檢查要分三件事：有沒有找到、有沒有放對、有沒有讀對。",
+    "type": "say"
+   },
+   {
+    "id": "2-2-verify",
+    "kind": "inspect",
+    "on_success": [
+     {
+      "speaker": "danlu",
+      "text": "少一個「差」字，數字還在，意思全變了。驗收不能只看有沒有讀出字。",
+      "type": "say"
+     }
+    ],
+    "on_wrong": "再對照一次原卷：是整塊漏了、位置錯了，還是字讀錯了？",
+    "problems": [
+     {
+      "fig": "v_chart",
+      "fix": "回到原卷，把小表格補煉",
+      "spot": "圖旁邊那張小表格完全沒被煉出來",
+      "stamp": "沒找到",
+      "where": "溫度曲線圖"
+     },
+     {
+      "fig": "v_table",
+      "fix": "接回表頭，重排跨頁表格",
+      "spot": "表格跨到第二頁，第二頁的數字沒接回表頭，時辰和溫度對錯了欄",
+      "stamp": "沒放對",
+      "where": "試火數據表"
+     },
+     {
+      "fig": "v_text",
+      "fix": "回看原圖，補回「差」字，確認意思",
+      "spot": "原文「升溫差 30 刻火」，煉成了「升溫 30 刻火」。少一個「差」字，兩個量變成一個",
+      "stamp": "沒讀對",
+      "where": "試火錄新版"
+     }
+    ],
+    "prompt": "把煉出來的結果和原卷對照，找出 3 處問題，並判斷是哪一種錯",
+    "scored": false,
+    "stamps": [
+     "沒找到",
+     "沒放對",
+     "沒讀對"
+    ],
+    "type": "minigame"
+   },
+   {
+    "speaker": "danlu",
+    "text": "第五式・缺口補強。試火錄最後三頁不見了。怎麼辦？",
+    "type": "say"
+   },
+   {
+    "fig": "pages",
+    "id": "2-2-gap",
+    "options": [
+     {
+      "consequence": [
+       {
+        "actor": "shensuanzi",
+        "add": "purple",
+        "type": "fx"
+       },
+       {
+        "speaker": "shensuanzi",
+        "text": "（羅盤飛轉）照前面的寫法推下去，最後一頁一定是「玄鐵甲可耐千刻火」！",
+        "type": "say"
+       },
+       {
+        "speaker": "narrator",
+        "text": "丹爐老人拿起火鉗，「咚」地敲了神算子的頭。",
+        "type": "say"
+       },
+       {
+        "speaker": "danlu",
+        "text": "缺的就是缺的。編出來的頁，比沒有更危險。",
+        "type": "say"
+       },
+       {
+        "actor": "shensuanzi",
+        "remove": "purple",
+        "type": "fx"
+       }
+      ],
+      "correct": false,
+      "key": "A",
+      "label": "請神算子依前文推測，把內容補寫出來"
+     },
+     {
+      "consequence": [
+       {
+        "speaker": "danlu",
+        "text": "你怎麼知道最後三頁沒寫「但是」？藏起缺口，結論就站不住。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "B",
+      "label": "當作沒有缺頁，直接用前 12 頁下結論"
+     },
+     {
+      "correct": true,
+      "key": "C",
+      "label": "標記缺頁，去找原作者或可信的抄本補齊"
+     },
+     {
+      "consequence": [
+       {
+        "speaker": "danlu",
+        "text": "拿不可信的卷子補洞，等於把洞藏起來。缺口要標出來，再去找可信的來源。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "D",
+      "label": "先跳過這卷，改用宣傳單上的數字頂上"
+     }
+    ],
+    "prompt": "試火錄缺了最後三頁，要怎麼補？",
+    "retry_hint": "缺的那幾頁，你沒看過。能憑感覺補嗎？",
+    "type": "point"
+   },
+   {
+    "speaker": "danlu",
+    "text": "當年寫試火錄的老匠人還在，就住在後山。去問他。",
+    "type": "say"
+   },
+   {
+    "bg": "laojiang",
+    "cast": [
+     "xiaowang",
+     "laojiang",
+     "shensuanzi"
+    ],
+    "id": "2-2b",
+    "type": "scene"
+   },
+   {
+    "speaker": "laojiang",
+    "text": "最後三頁？那年裝訂的時候被火星燒掉了。不過我有留一份手抄。",
+    "type": "say"
+   },
+   {
+    "speaker": "laojiang",
+    "text": "上面寫著：玄鐵甲連續放在 300 刻火裡，第三個時辰起，內襯就開始焦化。",
+    "type": "say"
+   },
+   {
+    "speaker": "shensuanzi",
+    "text": "（小聲）……跟我剛才寫的「千刻火」，差得有點遠。",
+    "type": "say"
+   },
+   {
+    "item": "gappage",
+    "type": "gain"
+   },
+   {
+    "bg": "danlu",
+    "cast": [
+     "xiaowang",
+     "danlu",
+     "shensuanzi"
+    ],
+    "id": "2-2c",
+    "type": "scene"
+   },
+   {
+    "speaker": "danlu",
+    "text": "第六式・回饋改進。今天修了好幾處，下次遇到一樣的問題，還要從頭摸索嗎？",
+    "type": "say"
+   },
+   {
+    "speaker": "danlu",
+    "text": "修一次，留成案例；同樣的錯反覆出現，整理成規則；整套做法穩了，寫成招式譜，誰拿到都能照著打。",
+    "type": "say"
+   },
+   {
+    "bins": [
+     "案例",
+     "規則",
+     "招式譜"
+    ],
+    "id": "2-2-feedback",
+    "items": [
+     {
+      "answer": "案例",
+      "id": "fb1",
+      "label": "這次：試火錄第 7 頁「升溫差 30 刻火」漏了「差」字，回看原圖後補回"
+     },
+     {
+      "answer": "規則",
+      "id": "fb2",
+      "label": "以後：凡是數值前後有「差、增、減」等字，煉完都要回看原圖核對"
+     },
+     {
+      "answer": "招式譜",
+      "id": "fb3",
+      "label": "整套做法：看頁面 → 分文字、表格、圖 → 各用合適的爐 → 抽查找到、放對、讀對 → 留下紀錄"
+     }
+    ],
+    "kind": "sort",
+    "on_success": [
+     {
+      "speaker": "danlu",
+      "text": "一開始，人主導、神算子幫忙；規則驗證過，讓神算子先做、人來核准；最後通過檢查的就自動放行，人只管例外和抽查。",
+      "type": "say"
+     },
+     {
+      "speaker": "shensuanzi",
+      "text": "所以……我做得越穩，就能幫越多忙？",
+      "type": "say"
+     },
+     {
+      "speaker": "danlu",
+      "text": "前提是每一步都留下紀錄，錯了查得回來。",
+      "type": "say"
+     }
+    ],
+    "prompt": "這三筆紀錄，各該留成哪一種？",
+    "scored": false,
+    "type": "minigame",
+    "why": {
+     "fb1": "只發生在這一次、這一頁的修正，留成案例。",
+     "fb2": "從案例歸納出以後都適用的檢查，寫成規則。",
+     "fb3": "一整套穩定的做法，寫成任何人都能照做的招式譜。"
     }
-   ],
-   "prompt": "東、西兩座鍛造房都說「玄鐵甲良品九成」。可以說兩邊的品質一樣好嗎？",
-   "scored": false,
-   "type": "choice"
-  },
-  {
-   "speaker": "tongyi",
-   "text": "第四式・組合驗證。資料都在了，把推理串起來，分清楚哪句是事實、哪句是推論。",
-   "type": "say"
-  },
-  {
-   "fig": "heat",
-   "id": "2-4-chain",
-   "kind": "chain",
-   "labels": [
-    {
-     "answer": "事實",
-     "text": "赤焰谷最高 300 刻火"
-    },
-    {
-     "answer": "事實",
-     "text": "玄鐵甲連續耐受上限 280 刻火（兩個時辰內）"
-    },
-    {
-     "answer": "事實",
-     "text": "300 刻火下，第三個時辰起內襯焦化"
-    },
-    {
-     "answer": "事實",
-     "text": "穿越赤焰谷要一個半時辰"
-    },
-    {
-     "answer": "推論",
-     "text": "谷裡最熱時，已超過玄鐵甲的正式耐受上限"
-    },
-    {
-     "answer": "推論",
-     "text": "一個半時辰內，內襯還不會焦化"
+   },
+   {
+    "hb": "fb",
+    "type": "tip"
+   },
+   {
+    "school": "lian",
+    "type": "learn"
+   },
+   {
+    "item": "book_lian",
+    "type": "gain"
+   },
+   {
+    "hb": "lian",
+    "type": "tip"
+   },
+   {
+    "speaker": "danlu",
+    "text": "煉好的丹，總得有地方放。藏經閣主最會收東西，去吧。",
+    "type": "say"
+   }
+  ],
+  "cun": [
+   {
+    "bg": "cangjing",
+    "cast": [
+     "xiaowang",
+     "cangjing",
+     "shensuanzi"
+    ],
+    "id": "2-3",
+    "type": "scene"
+   },
+   {
+    "fig": "store",
+    "id": "g-cun",
+    "points": [
+     "每顆丹都蓋上出處印：卷名、版本、頁數。",
+     "一句話拆成一顆事實丹：主角、性質、數值、條件。",
+     "鋪好兩條路：照字找、照意思找；再拉出關係紅線。"
+    ],
+    "ref": "Day 2 簡報 p102 存 Store、p104–108、p137 Graph",
+    "station": "cun",
+    "title": "存：讓下一次不必從頭再讀一遍",
+    "type": "guide"
+   },
+   {
+    "speaker": "cangjing",
+    "text": "丹煉好了？很好。先考你一題：你手上只有一卷《試火錄・新版》，也全讀懂了。下面四題，哪一題你答不出來？",
+    "type": "say"
+   },
+   {
+    "id": "2-3-quiz",
+    "options": [
+     {
+      "key": "A",
+      "label": "這卷試火錄在講什麼？",
+      "retry": true,
+      "then": [
+       {
+        "speaker": "cangjing",
+        "text": "這題翻開卷首就知道。再想想。",
+        "type": "say"
+       }
+      ]
+     },
+     {
+      "key": "B",
+      "label": "新式玄鐵甲的連續耐受上限是多少？",
+      "retry": true,
+      "then": [
+       {
+        "speaker": "cangjing",
+        "text": "第 12 頁就寫著 280 刻火。再想想。",
+        "type": "say"
+       }
+      ]
+     },
+     {
+      "key": "C",
+      "label": "這三年來試火場試過的所有甲，哪幾副超過 280 刻火還撐得住？",
+      "then": [
+       {
+        "speaker": "cangjing",
+        "text": "對。答案散在好幾十卷裡，一卷一卷翻，翻不完也數不準。",
+        "type": "say"
+       },
+       {
+        "speaker": "xiaowang",
+        "text": "要是把每卷的數字抽出來，排成一格一格的欄位……就能一次篩、一次比、一次算了！",
+        "type": "say"
+       },
+       {
+        "speaker": "cangjing",
+        "text": "對，這就是「存事實」。",
+        "type": "say"
+       }
+      ]
+     },
+     {
+      "key": "D",
+      "label": "溫度曲線圖在第幾頁？",
+      "retry": true,
+      "then": [
+       {
+        "speaker": "cangjing",
+        "text": "目錄上就有。再想想。",
+        "type": "say"
+       }
+      ]
+     }
+    ],
+    "prompt": "只靠這一卷，哪一題答不出來？",
+    "scored": false,
+    "type": "choice"
+   },
+   {
+    "speaker": "cangjing",
+    "text": "存派四式，各回答一個問題：你憑什麼這樣說？我能拿來比嗎？不記得名字找得到嗎？改了這個會影響別的嗎？",
+    "type": "say"
+   },
+   {
+    "speaker": "cangjing",
+    "text": "第一式・留依據。每顆丹都要蓋上出處印：卷名、版本、頁數。",
+    "type": "say"
+   },
+   {
+    "fields": [
+     "scroll",
+     "version",
+     "page"
+    ],
+    "id": "2-3-basis",
+    "items": [
+     "F1",
+     "F2",
+     "F3"
+    ],
+    "kind": "stamp",
+    "on_success": [
+     {
+      "speaker": "cangjing",
+      "text": "以後有人問「憑什麼」，翻開印記就答得出來。",
+      "type": "say"
+     }
+    ],
+    "on_wrong": "印面標紅了。卷名、版本、頁數，要和原卷一模一樣。",
+    "prompt": "替三顆事實丹蓋上出處印",
+    "scored": false,
+    "type": "minigame"
+   },
+   {
+    "speaker": "cangjing",
+    "text": "第二式・存事實。把一句話拆成四格：主角、性質、數值、條件。",
+    "type": "say"
+   },
+   {
+    "id": "2-3-split",
+    "kind": "split",
+    "on_success": [
+     {
+      "speaker": "cangjing",
+      "text": "記住：同一個數字，條件不同就不能比。「兩個時辰內的 280」和「一刻鐘的 280」，是兩回事。",
+      "type": "say"
+     }
+    ],
+    "prompt": "把句子拆進四格",
+    "scored": false,
+    "sentences": [
+     {
+      "fact": "F2",
+      "text": "玄鐵甲在兩個時辰內，連續耐受上限為 280 刻火。"
+     },
+     {
+      "fact": "F3",
+      "text": "玄鐵甲在 300 刻火下，第三個時辰起內襯開始焦化。"
+     }
+    ],
+    "slots": [
+     "主角",
+     "性質",
+     "數值",
+     "條件"
+    ],
+    "type": "minigame"
+   },
+   {
+    "speaker": "cangjing",
+    "text": "第三式・建索引。來找東西的人分兩種：記得用詞的，和只記得大概的。兩種人都要找得到。",
+    "type": "say"
+   },
+   {
+    "id": "2-3-index",
+    "items": [
+     {
+      "fact": "F1",
+      "keywords": [
+       "赤焰谷",
+       "最高溫"
+      ],
+      "shelves": [
+       "主題",
+       "條件"
+      ],
+      "synonyms": [
+       "地熱",
+       "高溫區"
+      ]
+     },
+     {
+      "fact": "F2",
+      "keywords": [
+       "耐受上限"
+      ],
+      "shelves": [
+       "主題",
+       "材料",
+       "條件"
+      ],
+      "synonyms": [
+       "耐熱",
+       "抗火"
+      ]
+     },
+     {
+      "fact": "F3",
+      "keywords": [
+       "焦化"
+      ],
+      "shelves": [
+       "材料",
+       "條件"
+      ],
+      "synonyms": [
+       "燒焦",
+       "碳化"
+      ]
+     }
+    ],
+    "kind": "shelf",
+    "on_success": [
+     {
+      "speaker": "cangjing",
+      "text": "記得用詞的，照字找；只記得描述的，照意思找。兩條路都要鋪好。",
+      "type": "say"
+     }
+    ],
+    "pass_rule": "每張卡至少放對一格",
+    "prompt": "把事實卡放上書架，再替它們掛上近義詞",
+    "scored": false,
+    "shelves": [
+     "主題",
+     "材料",
+     "條件"
+    ],
+    "tests": [
+     {
+      "asker": "鐵匠",
+      "expect": "F3",
+      "line": "記得「焦化」這個詞，照字就找到了。",
+      "mode": "尋字",
+      "query": "焦化"
+     },
+     {
+      "asker": "鏢師",
+      "expect": "F3",
+      "line": "鏢師不記得「焦化」，只說「裡面燒焦了」。靠著近義詞「燒焦」，也找到了。",
+      "mode": "問意",
+      "query": "甲裡面燒焦了"
+     }
+    ],
+    "type": "minigame"
+   },
+   {
+    "speaker": "cangjing",
+    "text": "第四式・連關係。在事實之間拉紅線，誰和誰有關係，一目了然。",
+    "type": "say"
+   },
+   {
+    "answer": [
+     {
+      "from": "F1",
+      "label": "谷裡溫度超過甲的上限",
+      "to": "F2"
+     },
+     {
+      "from": "F1",
+      "label": "都是 300 刻火",
+      "to": "F3"
+     },
+     {
+      "from": "F3",
+      "label": "焦化要第三個時辰起，那穿越要多久？",
+      "to": "GAP"
+     }
+    ],
+    "gap_card": "？穿越赤焰谷要多久",
+    "id": "2-3-link",
+    "kind": "link",
+    "nodes": [
+     "F1",
+     "F2",
+     "F3",
+     "GAP"
+    ],
+    "on_success": [
+     {
+      "speaker": "cangjing",
+      "text": "看到了嗎？連起關係，就會發現還缺什麼。",
+      "type": "say"
+     },
+     {
+      "speaker": "cangjing",
+      "text": "關係單純的，用一張關係表就夠了。要一層一層反覆追查，才值得建一整張關聯圖。",
+      "type": "say"
+     }
+    ],
+    "prompt": "在事實卡之間拉出 3 條紅線",
+    "scored": false,
+    "type": "minigame"
+   },
+   {
+    "school": "cun",
+    "type": "learn"
+   },
+   {
+    "item": "book_cun",
+    "type": "gain"
+   },
+   {
+    "hb": "cun",
+    "type": "tip"
+   },
+   {
+    "speaker": "cangjing",
+    "text": "缺的那塊，去譯言堂問通譯先生。他最會把問題聽懂。",
+    "type": "say"
+   }
+  ],
+  "dong": [
+   {
+    "bg": "yiyan",
+    "cast": [
+     "xiaowang",
+     "tongyi",
+     "shensuanzi"
+    ],
+    "id": "2-4",
+    "type": "scene"
+   },
+   {
+    "fig": "understand",
+    "id": "g-dong",
+    "points": [
+     "先鎖定條件，不知道的不要猜。",
+     "依手上的線索選路：查表、尋字、問意、循線。",
+     "名詞和算法先對齊，最後回原卷核對，分清事實和推論。"
+    ],
+    "ref": "Day 2 簡報 p116–117 不同找法、p127 懂 Understand",
+    "station": "dong",
+    "title": "懂：先聽懂問題，再選取用的路",
+    "type": "guide"
+   },
+   {
+    "speaker": "tongyi",
+    "text": "資料都備好了，問題聽懂了嗎？懂派第一式・鎖定條件：哪些條件不能猜？",
+    "type": "say"
+   },
+   {
+    "fields": [
+     {
+      "answer": "新式玄鐵甲",
+      "name": "對象",
+      "options": [
+       "新式玄鐵甲",
+       "舊式玄鐵甲",
+       "青銅甲"
+      ]
+     },
+     {
+      "answer": "赤焰谷",
+      "name": "環境",
+      "options": [
+       "赤焰谷",
+       "寒冰谷",
+       "試火場"
+      ]
+     },
+     {
+      "answer": "最高 300 刻火",
+      "name": "溫度",
+      "options": [
+       "最高 300 刻火",
+       "最高 280 刻火",
+       "最高 350 刻火"
+      ]
+     },
+     {
+      "answer": "",
+      "name": "時間",
+      "trigger": "tiexin_call"
+     }
+    ],
+    "id": "2-4-cond",
+    "kind": "form",
+    "on_blank": [
+     {
+      "speaker": "tongyi",
+      "text": "時間這格是空的。不能猜，問。",
+      "type": "say"
+     },
+     {
+      "speaker": "system",
+      "text": "傳音符亮起。",
+      "type": "say"
+     },
+     {
+      "speaker": "tiexin",
+      "text": "（傳音）商隊走官道，穿過赤焰谷要一個半時辰。",
+      "type": "say"
+     },
+     {
+      "field": "時間",
+      "type": "set",
+      "value": "一個半時辰"
+     },
+     {
+      "fact": "F4",
+      "type": "fact_add"
+     }
+    ],
+    "prompt": "填寫問題卡",
+    "scored": false,
+    "type": "minigame"
+   },
+   {
+    "speaker": "tongyi",
+    "text": "對了，你們在藏經閣可能翻到一卷很像的：「玄鐵甲過火場，安然無恙」。那是舊式甲、一刻鐘的試火。很像，不代表能用。",
+    "type": "say"
+   },
+   {
+    "speaker": "tongyi",
+    "text": "第二式・檢索路徑。不同的問題，要走不同的路：查表路、尋字路、問意路、循線路。",
+    "type": "say"
+   },
+   {
+    "id": "2-4-path",
+    "items": [
+     {
+      "answer": "table",
+      "id": "q1",
+      "label": "新式玄鐵甲在「兩個時辰內」的耐受上限是多少？"
+     },
+     {
+      "answer": "word",
+      "id": "q2",
+      "label": "哪一卷寫到「內襯焦化」？"
+     },
+     {
+      "answer": "sense",
+      "id": "q3",
+      "label": "以前有沒有人穿甲過火場，事後說「裡面燙得受不了」？"
+     },
+     {
+      "answer": "chain",
+      "id": "q4",
+      "label": "谷裡的溫度、穿越時間和焦化，要怎麼串起來判斷？"
+     }
+    ],
+    "kind": "match",
+    "on_wrong": [
+     {
+      "speaker": "tongyi",
+      "text": "標紅的那題再想想：你手上的線索是明確條件、原文用詞、模糊描述，還是前因後果？",
+      "type": "say"
+     }
+    ],
+    "prompt": "替四個問題各選一條路，全部選完再送出",
+    "scored": true,
+    "submit": true,
+    "targets": [
+     {
+      "desc": "條件明確，直接篩欄位",
+      "id": "table",
+      "img": "ui_path_table",
+      "name": "查表路"
+     },
+     {
+      "desc": "記得原文用詞，找原句",
+      "id": "word",
+      "img": "ui_path_word",
+      "name": "尋字路"
+     },
+     {
+      "desc": "只記得描述，找意思相近的",
+      "id": "sense",
+      "img": "ui_path_sense",
+      "name": "問意路"
+     },
+     {
+      "desc": "問前因後果，沿關係追",
+      "id": "chain",
+      "img": "ui_path_chain",
+      "name": "循線路"
+     }
+    ],
+    "type": "minigame",
+    "why": {
+     "q1": "條件明確（兩個時辰內），直接查表最準。",
+     "q2": "記得確切用詞「內襯焦化」，照字找就好。",
+     "q3": "只記得描述、不記得用詞，要照意思找。",
+     "q4": "要把溫度、時間、焦化串成因果，得循線追。"
     }
+   },
+   {
+    "speaker": "tongyi",
+    "text": "第三式・共用定義。鍛造房說「火候三級」，試火場說「280 刻火」，這兩個能直接比嗎？先查對照表。",
+    "type": "say"
+   },
+   {
+    "answer": "260～290 刻火",
+    "ask": "火候三級",
+    "id": "2-4-define",
+    "kind": "match",
+    "prompt": "查對照表：「火候三級」等於多少刻火？",
+    "scored": false,
+    "table": [
+     {
+      "term": "火候一級",
+      "value": "200～230 刻火"
+     },
+     {
+      "term": "火候二級",
+      "value": "230～260 刻火"
+     },
+     {
+      "term": "火候三級",
+      "value": "260～290 刻火"
+     },
+     {
+      "term": "火候四級",
+      "value": "290 刻火以上"
+     }
+    ],
+    "type": "minigame"
+   },
+   {
+    "speaker": "tongyi",
+    "text": "名詞要對齊，算法也要對齊。再考你一題。",
+    "type": "say"
+   },
+   {
+    "id": "2-4-metric",
+    "note": "東房：100 副甲裡 90 副合格。西房：1000 片甲片裡 900 片合格。",
+    "options": [
+     {
+      "key": "A",
+      "label": "可以，都是九成",
+      "then": [
+       {
+        "speaker": "tongyi",
+        "text": "東房按整副甲算，西房按甲片算。一副甲有幾十片，壞一片整副就不合格。分母不同，九成和九成不能直接比。",
+        "type": "say"
+       }
+      ]
+     },
+     {
+      "key": "B",
+      "label": "不行，要先確認兩邊是按「整副」還是按「片」算",
+      "then": [
+       {
+        "speaker": "tongyi",
+        "text": "正是。同一個指標，分子分母不同，就是兩件事。這些共用的說法，要寫成一份大家都照著用的說明書。",
+        "type": "say"
+       }
+      ]
+     }
+    ],
+    "prompt": "東、西兩座鍛造房都說「玄鐵甲良品九成」。可以說兩邊的品質一樣好嗎？",
+    "scored": false,
+    "type": "choice"
+   },
+   {
+    "speaker": "tongyi",
+    "text": "第四式・組合驗證。資料都在了，把推理串起來，分清楚哪句是事實、哪句是推論。",
+    "type": "say"
+   },
+   {
+    "fig": "heat",
+    "id": "2-4-chain",
+    "kind": "chain",
+    "labels": [
+     {
+      "answer": "事實",
+      "text": "赤焰谷最高 300 刻火"
+     },
+     {
+      "answer": "事實",
+      "text": "玄鐵甲連續耐受上限 280 刻火（兩個時辰內）"
+     },
+     {
+      "answer": "事實",
+      "text": "300 刻火下，第三個時辰起內襯焦化"
+     },
+     {
+      "answer": "事實",
+      "text": "穿越赤焰谷要一個半時辰"
+     },
+     {
+      "answer": "推論",
+      "text": "谷裡最熱時，已超過玄鐵甲的正式耐受上限"
+     },
+     {
+      "answer": "推論",
+      "text": "一個半時辰內，內襯還不會焦化"
+     }
+    ],
+    "on_wrong": "這一格再想想：這句話是卷上白紙黑字寫的，還是你從幾句話推出來的？",
+    "order": [
+     "F1",
+     "F2",
+     "F3",
+     "F4"
+    ],
+    "prompt": "① 把四條事實排成推理鏈　② 替每句貼上「事實」或「推論」",
+    "scored": false,
+    "type": "minigame"
+   },
+   {
+    "id": "2-4-conclusion",
+    "options": [
+     {
+      "consequence": [
+       {
+        "speaker": "tongyi",
+        "text": "谷裡最熱時已經超過 280 刻火的正式上限，你把這條事實丟掉了。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "A",
+      "label": "可以安全通過：商隊只走一個半時辰，焦化還沒開始"
+     },
+     {
+      "consequence": [
+       {
+        "speaker": "tongyi",
+        "text": "焦化要到第三個時辰才開始，商隊只要一個半時辰。你忽略了這個條件。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "B",
+      "label": "不能通過：谷裡最熱 300 刻火，超過 280 的上限"
+     },
+     {
+      "correct": true,
+      "key": "C",
+      "label": "可以通過但沒有餘裕；建議加強內襯或避開正午"
+     },
+     {
+      "consequence": [
+       {
+        "speaker": "tongyi",
+        "text": "缺頁補了，時間也問到了。資料已經夠了，不要躲。",
+        "type": "say"
+       }
+      ],
+      "correct": false,
+      "key": "D",
+      "label": "資料不足：缺頁剛補上，要再試火一次才能判斷"
+     }
+    ],
+    "prompt": "③ 給鐵心的結論是？",
+    "retry_hint": "回頭看比對結果：是剛好過，還是輕鬆過？結論要老實反映還剩多少餘裕。",
+    "type": "point"
+   },
+   {
+    "speaker": "tongyi",
+    "text": "一個問題，往往要走好幾條路：先鎖條件、查表、尋字、循線，最後還要回原卷核對。這才叫懂。",
+    "type": "say"
+   },
+   {
+    "school": "dong",
+    "type": "learn"
+   },
+   {
+    "item": "book_dong",
+    "type": "gain"
+   },
+   {
+    "hb": "dong",
+    "type": "tip"
+   },
+   {
+    "fog": true,
+    "type": "fx"
+   },
+   {
+    "speaker": "boss_twin",
+    "text": "（從萬卷窟深處傳來）哈哈哈！結論？我這裡還有好幾卷，說法全都不一樣！",
+    "type": "say"
+   },
+   {
+    "speaker": "tongyi",
+    "text": "雙生妖躲在萬卷窟深處。帶著你學會的二十式，去吧。",
+    "type": "say"
+   }
+  ],
+  "kitchen": [
+   {
+    "type": "scene",
+    "id": "2-x1",
+    "bg": "kitchen",
+    "cast": [
+     "xiaowang",
+     "cook",
+     "shensuanzi"
+    ]
+   },
+   {
+    "type": "say",
+    "speaker": "cook",
+    "text": "少俠來得正好！我在熬補氣湯，可是灶台上壓著三張方子，鹽量都不一樣。"
+   },
+   {
+    "type": "say",
+    "speaker": "cook",
+    "text": "一張是我娘手寫的，一張是隔壁大嬸抄給我的，還有一張……沒寫是誰的。"
+   },
+   {
+    "type": "choice",
+    "id": "2-x1-recipe",
+    "prompt": "三張補氣湯方子，該照哪一張？",
+    "options": [
+     {
+      "key": "A",
+      "label": "大嬸她娘手寫的：有落款、有日期，上面還記著「試過三次」",
+      "then": [
+       {
+        "type": "say",
+        "speaker": "cook",
+        "text": "對嘛！寫了誰、什麼時候、試過幾次，這張我最放心。"
+       },
+       {
+        "type": "say",
+        "speaker": "xiaowang",
+        "text": "跟祕卷一樣：先看誰寫的、哪一版、有沒有試過。"
+       }
+      ]
+     },
+     {
+      "key": "B",
+      "label": "鹽放最多的那張：味道一定最夠",
+      "then": [
+       {
+        "type": "say",
+        "speaker": "cook",
+        "text": "味道夠，不代表對。你看，這張連是誰寫的都不知道。"
+       },
+       {
+        "type": "say",
+        "speaker": "xiaowang",
+        "text": "……對，先看出處，再看內容。"
+       }
+      ]
+     },
+     {
+      "key": "C",
+      "label": "三張的鹽量取平均",
+      "then": [
+       {
+        "type": "say",
+        "speaker": "cook",
+        "text": "平均出來的數字，三張都沒寫過，誰也沒試過哪！"
+       },
+       {
+        "type": "say",
+        "speaker": "xiaowang",
+        "text": "……對，要找有出處、試過的那一張。"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "say",
+    "speaker": "cook",
+    "text": "湯好了！我另外搓了幾顆回氣丹，打架打到沒力的時候吞一顆。"
+   },
+   {
+    "type": "gain",
+    "item": "qi_pill"
+   }
+  ],
+  "laojiang": [
+   {
+    "type": "scene",
+    "id": "2-x2",
+    "bg": "laojiang",
+    "cast": [
+     "xiaowang",
+     "laojiang",
+     "shensuanzi"
+    ]
+   },
+   {
+    "type": "say",
+    "speaker": "xiaowang",
+    "text": "老匠人，您見過一種沒寫版本、也沒寫日期的玄鐵甲抄本嗎？我師父三年前用過一卷。"
+   },
+   {
+    "type": "say",
+    "speaker": "laojiang",
+    "text": "（停下手上的槌子）……見過。這幾年南邊流傳好幾卷，都出自一個雲遊的抄書人。"
+   },
+   {
+    "type": "say",
+    "speaker": "laojiang",
+    "text": "他從正本抄一遍，賣了；買的人再抄一遍，又賣了。抄到第三手，連缺了幾頁都沒人記得。"
+   },
+   {
+    "type": "say",
+    "speaker": "shensuanzi",
+    "text": "一手一手傳下去，版本、日期、缺頁的註記……一樣一樣掉光。"
+   },
+   {
+    "type": "say",
+    "speaker": "laojiang",
+    "text": "要是你師父那卷也是這樣來的，問題就不在他的手藝。去萬卷窟深處看看吧，正本應該還在。"
+   },
+   {
+    "type": "say",
+    "speaker": "xiaowang",
+    "text": "（握緊拳頭）……我會查清楚的。"
+   },
+   {
+    "type": "tip",
+    "hb": "lore_copy"
+   }
+  ]
+ },
+ "hub": {
+  "type": "map",
+  "title": "鑄劍山莊：四站修練",
+  "map_bg": "hall",
+  "hint": "收、煉、存、懂要依序修練，完成一站才會開下一站。金色的是支線，可以隨時去逛，有回氣丹和江湖見聞。",
+  "continue_label": "前往萬卷窟深處，追查雙生妖",
+  "return_scene": {
+   "bg": "hall",
+   "cast": [
+    "xiaowang",
+    "tiexin",
+    "shensuanzi"
    ],
-   "on_wrong": "這一格再想想：這句話是卷上白紙黑字寫的，還是你從幾句話推出來的？",
-   "order": [
-    "F1",
-    "F2",
-    "F3",
-    "F4"
-   ],
-   "prompt": "① 把四條事實排成推理鏈　② 替每句貼上「事實」或「推論」",
-   "scored": false,
-   "type": "minigame"
+   "id": "2-0"
   },
-  {
-   "id": "2-4-conclusion",
-   "options": [
-    {
-     "consequence": [
-      {
-       "speaker": "tongyi",
-       "text": "谷裡最熱時已經超過 280 刻火的正式上限，你把這條事實丟掉了。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "A",
-     "label": "可以安全通過：商隊只走一個半時辰，焦化還沒開始"
-    },
-    {
-     "consequence": [
-      {
-       "speaker": "tongyi",
-       "text": "焦化要到第三個時辰才開始，商隊只要一個半時辰。你忽略了這個條件。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "B",
-     "label": "不能通過：谷裡最熱 300 刻火，超過 280 的上限"
-    },
-    {
-     "correct": true,
-     "key": "C",
-     "label": "可以通過但沒有餘裕；建議加強內襯或避開正午"
-    },
-    {
-     "consequence": [
-      {
-       "speaker": "tongyi",
-       "text": "缺頁補了，時間也問到了。資料已經夠了，不要躲。",
-       "type": "say"
-      }
-     ],
-     "correct": false,
-     "key": "D",
-     "label": "資料不足：缺頁剛補上，要再試火一次才能判斷"
-    }
-   ],
-   "prompt": "③ 給鐵心的結論是？",
-   "retry_hint": "回頭看比對結果：是剛好過，還是輕鬆過？結論要老實反映還剩多少餘裕。",
-   "type": "point"
-  },
-  {
-   "speaker": "tongyi",
-   "text": "一個問題，往往要走好幾條路：先鎖條件、查表、尋字、循線，最後還要回原卷核對。這才叫懂。",
-   "type": "say"
-  },
-  {
-   "school": "dong",
-   "type": "learn"
-  },
-  {
-   "item": "book_dong",
-   "type": "gain"
-  },
-  {
-   "hb": "dong",
-   "type": "tip"
-  },
-  {
-   "fog": true,
-   "type": "fx"
-  },
-  {
-   "speaker": "boss_twin",
-   "text": "（從萬卷窟深處傳來）哈哈哈！結論？我這裡還有好幾卷，說法全都不一樣！",
-   "type": "say"
-  },
-  {
-   "speaker": "tongyi",
-   "text": "雙生妖躲在萬卷窟深處。帶著你學會的二十式，去吧。",
-   "type": "say"
-  },
+  "areas": [
+   {
+    "key": "shou",
+    "label": "第一站・萬卷窟（收）",
+    "x": 20,
+    "y": 30,
+    "desc": "找齊祕卷、認出正本"
+   },
+   {
+    "key": "lian",
+    "label": "第二站・丹爐坊（煉）",
+    "x": 45,
+    "y": 22,
+    "after": [
+     "shou"
+    ],
+    "desc": "把每種卷子讀對"
+   },
+   {
+    "key": "cun",
+    "label": "第三站・藏經閣（存）",
+    "x": 70,
+    "y": 30,
+    "after": [
+     "lian"
+    ],
+    "desc": "讓下一次不必重讀"
+   },
+   {
+    "key": "dong",
+    "label": "第四站・譯言堂（懂）",
+    "x": 80,
+    "y": 62,
+    "after": [
+     "cun"
+    ],
+    "desc": "先聽懂問題"
+   },
+   {
+    "key": "kitchen",
+    "label": "支線・山莊伙房",
+    "x": 25,
+    "y": 72,
+    "optional": true,
+    "desc": "伙房大嬸遇上三張方子"
+   },
+   {
+    "key": "laojiang",
+    "label": "支線・老匠人工坊",
+    "x": 52,
+    "y": 78,
+    "optional": true,
+    "desc": "打聽師父那卷抄本的來歷"
+   }
+  ],
+  "unlock_after_all": "after_areas"
+ },
+ "after_areas": [
   {
    "bg": "wanjuan_deep",
    "cast": [

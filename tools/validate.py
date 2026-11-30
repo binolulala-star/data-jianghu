@@ -73,6 +73,19 @@ def run(d, tpl, art_dir):
         node.flow = fl
         _walk(f, node)
 
+    for fl, f in d['flow'].items():
+        h = f.get('hub') if isinstance(f, dict) else None
+        if not h: continue
+        keys = {a['key'] for a in h['areas']}
+        for a in h['areas']:
+            if a['key'] not in f.get('areas', {}): E.append(f"[{fl}] 地圖地點「{a['key']}」沒有對應的劇情")
+            for k in a.get('after', []):
+                if k not in keys: E.append(f"[{fl}] 地圖地點「{a['key']}」的前置「{k}」不存在")
+                elif any(x['key'] == k and x.get('optional') for x in h['areas']): E.append(f"[{fl}] 主線地點「{a['key']}」不可以把支線「{k}」當前置")
+        if h.get('unlock_after_all') not in f: E.append(f"[{fl}] 地圖完成後要接的段落「{h.get('unlock_after_all')}」不存在")
+        for bg in (h.get('map_bg'), h.get('return_scene', {}).get('bg')):
+            if bg and bg not in bgs: E.append(f'[{fl}] 地圖背景「{bg}」不在 backgrounds 裡')
+        if not [a for a in h['areas'] if not a.get('optional')]: E.append(f'[{fl}] 地圖沒有任何主線地點')
     for b in d.get('bonds', []): flags_used.add(b['flag'])
     for f in sorted(flags_used - flags_set): E.append(f'記號「{f}」有被判斷，但整個遊戲沒有地方設定它')
 
