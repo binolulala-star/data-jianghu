@@ -113,14 +113,24 @@
    "type": "fx"
   },
   {
+   "type": "say",
    "speaker": "mohen",
-   "text": "我是百工谷主墨衡，用派掌門。那個冒牌貨說的話，聽起來全都像真的，所以谷民才會信。",
-   "type": "say"
+   "text": "我是百工谷主墨衡。那冒牌貨說得頭頭是道，谷民才會照做。"
   },
   {
+   "type": "say",
+   "speaker": "xiaowang",
+   "text": "可是……蜂蜜這種答案，怎麼會有人說得出口？"
+  },
+  {
+   "type": "say",
+   "speaker": "shensuanzi",
+   "text": "（小聲）要是我手上只拿到半句話……大概也會這樣猜。"
+  },
+  {
+   "type": "say",
    "speaker": "mohen",
-   "text": "他為什麼會說出蜂蜜？不是他笨，是答題的時候出了斷層。",
-   "type": "say"
+   "text": "說對了。不是他笨，是答題的路上斷了一截。"
   },
   {
    "button": "明白了",
@@ -132,14 +142,19 @@
    "type": "show"
   },
   {
+   "type": "say",
    "speaker": "mohen",
-   "text": "你們從鑄劍山莊帶來的備料真經，我看過了：收、煉、存、懂都做好了。可是資料備好，還得會「用」。",
-   "type": "say"
+   "text": "你們帶來的備料真經，收、煉、存、懂都做好了。可是卷子備好了，谷民還是照樣被騙。"
   },
   {
+   "type": "say",
+   "speaker": "xiaowang",
+   "text": "所以……問題不在卷子，在怎麼「用」？"
+  },
+  {
+   "type": "say",
    "speaker": "mohen",
-   "text": "用派的功夫，就是在對的時候、用對的方法，把對的資料交給對的人，再驗證它真的對。",
-   "type": "say"
+   "text": "（點頭）這一谷的難題，就交給你們練。"
   },
   {
    "item": "quest_clone",
@@ -174,14 +189,24 @@
     "type": "scene"
    },
    {
+    "type": "say",
     "speaker": "cai",
-    "text": "要讓神算子回答得準，第一步不是叫他讀全部，是先把卷子切成一頁一頁，好找、好引用。",
-    "type": "say"
+    "text": "（搬出一整卷三百頁的《玄鐵甲試火錄》）神算子，玄鐵甲放在 300 刻火裡，第幾個時辰開始焦？"
    },
    {
+    "type": "say",
+    "speaker": "shensuanzi",
+    "text": "（翻得滿頭大汗）呃……第一百二十頁好像說三個時辰，第兩百頁又說……兩個？還是四個？"
+   },
+   {
+    "type": "say",
+    "speaker": "xiaowang",
+    "text": "第兩百頁講的是 250 刻火！整卷塞給你，你就全混在一起了。"
+   },
+   {
+    "type": "say",
     "speaker": "cai",
-    "text": "來，這句話要怎麼切？",
-    "type": "say"
+    "text": "那你說，該怎麼給他？就拿這一句：要怎麼切？"
    },
    {
     "fig": "chunk",
@@ -249,9 +274,14 @@
     "type": "point"
    },
    {
+    "type": "say",
+    "speaker": "xiaowang",
+    "text": "一塊只講一件完整的事，再加個標題……這樣他一看就知道這頁在說什麼。"
+   },
+   {
+    "type": "say",
     "speaker": "cai",
-    "text": "對。一塊講一件完整的事，再加上標題，找的人一看就知道這頁在說什麼。",
-    "type": "say"
+    "text": "（笑）你比我還會教。"
    },
    {
     "button": "明白了",
@@ -263,9 +293,14 @@
     "type": "show"
    },
    {
+    "type": "say",
+    "speaker": "shensuanzi",
+    "text": "書頁一多，我又要一頁一頁翻了……"
+   },
+   {
+    "type": "say",
     "speaker": "cai",
-    "text": "切好的書頁，要放進尋頁櫃。每一格都有關鍵詞，還掛著近義詞，記得哪個說法都找得到。",
-    "type": "say"
+    "text": "所以要放進尋頁櫃。每一格寫上關鍵詞，再掛上近義詞，記得哪個說法都找得到。"
    },
    {
     "answer_field": "shelf",
@@ -320,9 +355,19 @@
     "type": "minigame"
    },
    {
+    "type": "say",
+    "speaker": "shensuanzi",
+    "text": "上架了！那我回答的時候，直接講答案就好了吧？"
+   },
+   {
+    "type": "say",
+    "speaker": "xiaowang",
+    "text": "不行。上一個說得頭頭是道的，叫谷民塗蜂蜜。每一頁都要蓋出處印：卷名、版本、頁數。"
+   },
+   {
+    "type": "say",
     "speaker": "cai",
-    "text": "最後一步，替每頁蓋上出處印：卷名、版本、頁數。原卷都攤在架上了，句子對得上的那一頁，就是出處。",
-    "type": "say"
+    "text": "原卷都攤在架上了。句子對得上的那一頁，就是出處。"
    },
    {
     "fields": [
@@ -388,9 +433,9 @@
     "type": "gain"
    },
    {
-    "speaker": "cai",
-    "text": "有了出處印，神算子的回答你就驗得了。沒附出處的，直接退回去。",
-    "type": "say"
+    "type": "say",
+    "speaker": "xiaowang",
+    "text": "以後你說的話，沒附出處的，我就直接退回去。"
    },
    {
     "button": "收下出處印",
@@ -402,9 +447,9 @@
     "type": "show"
    },
    {
+    "type": "say",
     "speaker": "shensuanzi",
-    "text": "（推了推墨鏡）退回去……好吧，我會乖乖附上。",
-    "type": "say"
+    "text": "（推了推墨鏡）退回去……好吧，我會乖乖附上。"
    },
    {
     "hb": "chunk",
@@ -423,9 +468,9 @@
     "type": "scene"
    },
    {
+    "type": "say",
     "speaker": "mohen",
-    "text": "谷外有三條尋經道，每條適合不同的問題。書頁切好了，還要選對路去找。",
-    "type": "say"
+    "text": "谷外有三條尋經道。路不一樣，適合的問題也不一樣。"
    },
    {
     "id": "3-2-steles",
@@ -459,9 +504,9 @@
     "type": "minigame"
    },
    {
-    "speaker": "mohen",
-    "text": "谷民們正好有三個問題。替每個問題選一條道。",
-    "type": "say"
+    "type": "say",
+    "speaker": "xiaowang",
+    "text": "正好，谷民排著隊在等。我們一個一個來。"
    },
    {
     "cast": [
@@ -493,9 +538,9 @@
         "type": "say"
        },
        {
-        "speaker": "mohen",
-        "text": "答案就寫在保養手冊的某一頁，不必拉線。",
-        "type": "say"
+        "type": "say",
+        "speaker": "lulu",
+        "text": "我只是想知道上什麼油啊……保養手冊翻一頁就有了吧？"
        }
       ],
       "correct": false,
@@ -510,9 +555,9 @@
         "type": "say"
        },
        {
-        "speaker": "mohen",
-        "text": "殺雞用牛刀。翻到那一頁就答得出來。",
-        "type": "say"
+        "type": "say",
+        "speaker": "lulu",
+        "text": "跑了一整天，就為了這兩個字？"
        }
       ],
       "correct": false,
@@ -545,9 +590,9 @@
         "type": "say"
        },
        {
-        "speaker": "mohen",
-        "text": "齒輪、水車、工坊之間有一串關係。只翻一頁，看不到其他座。",
-        "type": "say"
+        "type": "say",
+        "speaker": "suo",
+        "text": "可是我們有三座水車都裝了那種齒輪……只翻一頁，另外兩座呢？"
        }
       ],
       "correct": false,
@@ -567,9 +612,9 @@
         "type": "say"
        },
        {
-        "speaker": "mohen",
-        "text": "藏經閣早就把關係線連好了，沿著線走就行。",
-        "type": "say"
+        "type": "say",
+        "speaker": "shensuanzi",
+        "text": "藏經閣早就把關係線連好了呀……沿著線走，不就一下子找到了？"
        }
       ],
       "correct": false,
@@ -592,9 +637,14 @@
     "type": "say"
    },
    {
+    "type": "say",
+    "speaker": "shensuanzi",
+    "text": "沿著線就找到三座，那就直接說三座都有問題吧？"
+   },
+   {
+    "type": "say",
     "speaker": "mohen",
-    "text": "不過記住：圖上連得起來，只是線索。每一條線，還是要回原卷核對才算數。",
-    "type": "say"
+    "text": "線是線索，不是證據。每一條，都要回原卷核對過才算數。"
    },
    {
     "speaker": "tao",
@@ -629,9 +679,9 @@
         "type": "say"
        },
        {
-        "speaker": "mohen",
-        "text": "這題要先查、再判斷、再查下一步。光沿著線走不夠。",
-        "type": "say"
+        "type": "say",
+        "speaker": "tao",
+        "text": "位置是知道了……可是今年雨下多大、庫裡還剩多少料，誰去查？"
        }
       ],
       "correct": false,
@@ -663,9 +713,14 @@
     "type": "show"
    },
    {
-    "speaker": "mohen",
-    "text": "沒有一條道能走遍天下。問題長什麼樣，就選哪條道。",
-    "type": "say"
+    "type": "say",
+    "speaker": "xiaowang",
+    "text": "一頁就有答案的，翻頁；要串起關係的，拉線；要邊查邊想的，派人去走。"
+   },
+   {
+    "type": "say",
+    "speaker": "shensuanzi",
+    "text": "（掰著手指）……原來沒有哪條道最厲害，是看問題長什麼樣。"
    },
    {
     "school": "route",
@@ -749,9 +804,14 @@
     "type": "say"
    },
    {
+    "type": "say",
+    "speaker": "tongzi",
+    "text": "（拖著一把比自己還高的大刀）我要這個！"
+   },
+   {
+    "type": "say",
     "speaker": "mohen",
-    "text": "隊友要做事，還得配上兵器。兵器庫裡有四樣，各有用途。",
-    "type": "say"
+    "text": "（把刀拿走）兵器不是越大越好。四樣兵器，各有各的用處。"
    },
    {
     "id": "3-3-equip",
@@ -827,14 +887,19 @@
     }
    },
    {
-    "speaker": "mohen",
-    "text": "最後是 Agent 的規矩。派出去之前，先講清楚三件事。",
-    "type": "say"
+    "type": "say",
+    "speaker": "tongzi",
+    "text": "那我現在就出發！先把藏經閣的書全搬回來，再把大水車拆開看看！"
    },
    {
+    "type": "say",
+    "speaker": "xiaowang",
+    "text": "等等等等！你要碰哪些資料、做到哪一步、要交回什麼，都還沒講好！"
+   },
+   {
+    "type": "say",
     "speaker": "mohen",
-    "text": "一、能碰什麼資料。二、能做到哪一步。三、做完要交出什麼證據。",
-    "type": "say"
+    "text": "小王說得對。派出去之前，先講清楚三件事：一、能碰什麼資料。二、能做到哪一步。三、做完要交出什麼證據。"
    },
    {
     "speaker": "shensuanzi",
@@ -886,9 +951,14 @@
     "type": "choice"
    },
    {
+    "type": "say",
+    "speaker": "shensuanzi",
+    "text": "還有一件事我想不通：查到什麼時候，才算查完？"
+   },
+   {
+    "type": "say",
     "speaker": "mohen",
-    "text": "還有一條：什麼時候停下來。證據夠了就回答；要做工程判斷、要動手修的，交回給人；再查也查不出新東西，就停，老實說還缺什麼。",
-    "type": "say"
+    "text": "證據夠了就回答；要動手修的，交回給人；再查也查不出新東西，就停下來，老實說還缺什麼。"
    },
    {
     "id": "3-3-stop",
@@ -953,14 +1023,9 @@
     }
    },
    {
+    "type": "say",
     "speaker": "tongzi",
-    "text": "所以……我不能自己跑去藏經閣把書都搬走？",
-    "type": "say"
-   },
-   {
-    "speaker": "mohen",
-    "text": "不能。沒有規矩的 Agent，比沒有 Agent 更危險。",
-    "type": "say"
+    "text": "（放下大刀）好啦……先講好規矩，再出門。"
    },
    {
     "school": "agent",
@@ -1168,9 +1233,14 @@
    "type": "say"
   },
   {
+   "type": "say",
+   "speaker": "xiaowang",
+   "text": "一半的工坊都停了……谷主，這一次讓我們來。"
+  },
+  {
+   "type": "say",
    "speaker": "mohen",
-   "text": "這就是谷主試煉。用的四步，一步一步來。第一步：定任務。",
-   "type": "say"
+   "text": "好。這就是谷主試煉：定任務、取證據、組應用、驗成果。先寫任務單。"
   },
   {
    "id": "3-4-task",
@@ -1188,9 +1258,9 @@
        "type": "say"
       },
       {
-       "speaker": "mohen",
-       "text": "任務沒寫清楚，童子只好全部帶回來。",
-       "type": "say"
+       "type": "say",
+       "speaker": "xiaowang",
+       "text": "……是我沒寫清楚要什麼。"
       }
      ],
      "correct": false,
@@ -1210,9 +1280,9 @@
        "type": "say"
       },
       {
-       "speaker": "mohen",
-       "text": "對象有了，可是範圍沒劃、交付也沒說。找得多，不等於找得準。",
-       "type": "say"
+       "type": "say",
+       "speaker": "shensuanzi",
+       "text": "我們要的是原因，他扛回來的是一整座圖書館。"
       }
      ],
      "correct": false,
@@ -1232,9 +1302,9 @@
        "type": "say"
       },
       {
-       "speaker": "mohen",
-       "text": "要動手修的，是工程判斷，該交回給人。任務單要寫清楚交付的是原因和建議。",
-       "type": "say"
+       "type": "say",
+       "speaker": "xiaowang",
+       "text": "……修不修，是老轆的判斷。任務單只該要原因和建議。"
       }
      ],
      "correct": false,
@@ -1256,11 +1326,6 @@
    "type": "show"
   },
   {
-   "speaker": "mohen",
-   "text": "任務清楚，童子就知道該找什麼。第二步：取證據。",
-   "type": "say"
-  },
-  {
    "speaker": "tongzi",
    "text": "帶回來了！八份！",
    "type": "say"
@@ -1275,9 +1340,14 @@
    "type": "show"
   },
   {
-   "speaker": "mohen",
-   "text": "哪幾份才算「有關」，不是我們說了算。老轆，你是修水車的，你來認。",
-   "type": "say"
+   "type": "say",
+   "speaker": "shensuanzi",
+   "text": "八份我一眼就看得出哪幾份有關！"
+  },
+  {
+   "type": "say",
+   "speaker": "xiaowang",
+   "text": "不，該由修水車的人來認。老轆？"
   },
   {
    "speaker": "lulu",
@@ -1285,9 +1355,9 @@
    "type": "say"
   },
   {
-   "speaker": "mohen",
-   "text": "懂行的人先定好標準，照標準認出來的答案，就叫 Ground Truth。有了它，才量得出找得齊不齊、準不準。",
-   "type": "say"
+   "type": "say",
+   "speaker": "shensuanzi",
+   "text": "懂行的人先定好標準，照標準認出來的才算數……這就是 Ground Truth？有了它，才量得出我找得齊不齊、準不準。"
   },
   {
    "first_drop_tip": "刪掉關鍵資料，Recall 召回率就會下降。對照老轆的三條標準再看一次。",
@@ -1321,9 +1391,9 @@
      "type": "say"
     },
     {
-     "speaker": "mohen",
-     "text": "童子找得多，是好事；但要有人把關，才找得準。",
-     "type": "say"
+     "type": "say",
+     "speaker": "tongzi",
+     "text": "（抓抓頭）原來找得多，不等於找得準……"
     }
    ],
    "pass": {
@@ -1341,9 +1411,9 @@
    "type": "meter"
   },
   {
-   "speaker": "mohen",
-   "text": "第三步：組應用。把三份證據交給對的人。",
-   "type": "say"
+   "type": "say",
+   "speaker": "xiaowang",
+   "text": "三份證據要比對出差異……這是比對劍客的本事。"
   },
   {
    "after": [
@@ -1408,9 +1478,9 @@
    "type": "say"
   },
   {
-   "speaker": "mohen",
-   "text": "第四步：驗成果。請道姑一句一句看。",
-   "type": "say"
+   "type": "say",
+   "speaker": "daogu",
+   "text": "慢著。結論寫好了，我要一句一句看過。"
   },
   {
    "actions": [
@@ -1542,9 +1612,9 @@
    "type": "show"
   },
   {
-   "speaker": "mohen",
-   "text": "大水車，換回原規格齒輪！",
-   "type": "say"
+   "type": "say",
+   "speaker": "lulu",
+   "text": "換回原規格齒輪！"
   },
   {
    "speaker": "narrator",
