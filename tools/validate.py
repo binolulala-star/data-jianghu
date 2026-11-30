@@ -85,6 +85,7 @@ def run(d, tpl, art_dir):
         if h.get('unlock_after_all') not in f: E.append(f"[{fl}] 地圖完成後要接的段落「{h.get('unlock_after_all')}」不存在")
         for bg in (h.get('map_bg'), h.get('return_scene', {}).get('bg')):
             if bg and bg not in bgs: E.append(f'[{fl}] 地圖背景「{bg}」不在 backgrounds 裡')
+        if h.get('map') and f"{h['map']}.webp" not in art: E.append(f"[{fl}] 地圖圖檔缺檔：{h['map']}.webp")
         if not [a for a in h['areas'] if not a.get('optional')]: E.append(f'[{fl}] 地圖沒有任何主線地點')
     for b in d.get('bonds', []): flags_used.add(b['flag'])
     for f in sorted(flags_used - flags_set): E.append(f'記號「{f}」有被判斷，但整個遊戲沒有地方設定它')

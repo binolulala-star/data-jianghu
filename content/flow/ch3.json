@@ -1091,7 +1091,6 @@
  "hub": {
   "type": "map",
   "title": "百工谷：學會「用」",
-  "map_bg": "sunset",
   "hint": "先到書匠坊把卷子切成書頁；之後三條尋經道和兵器庫可以任選順序。金色的是支線。",
   "continue_label": "前往大水車，交出第一份任務",
   "return_scene": {
@@ -1107,15 +1106,15 @@
    {
     "key": "shufang",
     "label": "書匠坊・切成書頁",
-    "x": 22,
-    "y": 35,
+    "x": 17,
+    "y": 44,
     "desc": "讓神算子好找、好引用"
    },
    {
     "key": "sancha",
     "label": "三條尋經道",
-    "x": 55,
-    "y": 25,
+    "x": 46,
+    "y": 22,
     "after": [
      "shufang"
     ],
@@ -1124,8 +1123,8 @@
    {
     "key": "armory",
     "label": "兵器庫・三位 Agent",
-    "x": 78,
-    "y": 45,
+    "x": 82,
+    "y": 37,
     "after": [
      "shufang"
     ],
@@ -1134,21 +1133,22 @@
    {
     "key": "market",
     "label": "支線・谷口市集",
-    "x": 30,
-    "y": 75,
+    "x": 18,
+    "y": 63,
     "optional": true,
     "desc": "兩張答案吵成一團"
    },
    {
     "key": "attic",
     "label": "支線・書匠坊閣樓",
-    "x": 60,
-    "y": 72,
+    "x": 16,
+    "y": 20,
     "optional": true,
     "desc": "三十年的借閱簿"
    }
   ],
-  "unlock_after_all": "after_areas"
+  "unlock_after_all": "after_areas",
+  "map": "map_baigong"
  },
  "after_areas": [
   {

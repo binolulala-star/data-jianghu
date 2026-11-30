@@ -2063,7 +2063,6 @@
  "hub": {
   "type": "map",
   "title": "鑄劍山莊：四站修練",
-  "map_bg": "hall",
   "hint": "收、煉、存、懂要依序修練，完成一站才會開下一站。金色的是支線，可以隨時去逛，有回氣丹和江湖見聞。",
   "continue_label": "前往萬卷窟深處，追查雙生妖",
   "return_scene": {
@@ -2086,7 +2085,7 @@
    {
     "key": "lian",
     "label": "第二站・丹爐坊（煉）",
-    "x": 45,
+    "x": 47,
     "y": 22,
     "after": [
      "shou"
@@ -2096,8 +2095,8 @@
    {
     "key": "cun",
     "label": "第三站・藏經閣（存）",
-    "x": 70,
-    "y": 30,
+    "x": 78,
+    "y": 38,
     "after": [
      "lian"
     ],
@@ -2106,8 +2105,8 @@
    {
     "key": "dong",
     "label": "第四站・譯言堂（懂）",
-    "x": 80,
-    "y": 62,
+    "x": 86,
+    "y": 70,
     "after": [
      "cun"
     ],
@@ -2116,21 +2115,22 @@
    {
     "key": "kitchen",
     "label": "支線・山莊伙房",
-    "x": 25,
-    "y": 72,
+    "x": 20,
+    "y": 77,
     "optional": true,
     "desc": "伙房大嬸遇上三張方子"
    },
    {
     "key": "laojiang",
     "label": "支線・老匠人工坊",
-    "x": 52,
-    "y": 78,
+    "x": 48,
+    "y": 88,
     "optional": true,
     "desc": "打聽師父那卷抄本的來歷"
    }
   ],
-  "unlock_after_all": "after_areas"
+  "unlock_after_all": "after_areas",
+  "map": "map_zhujian"
  },
  "after_areas": [
   {

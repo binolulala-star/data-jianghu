@@ -1039,7 +1039,6 @@
  "hub": {
   "type": "map",
   "title": "論劍峰：可信真經的三道試煉",
-  "map_bg": "lunjian",
   "hint": "先完成「說清楚」寫好說明卡；「用得到」和「管得好」可以任選順序。金色的是支線，決戰前去看看。",
   "continue_label": "三道試煉完成，回到論劍台",
   "return_scene": {
@@ -1056,15 +1055,15 @@
    {
     "key": "card",
     "label": "試煉一・說清楚",
-    "x": 25,
-    "y": 35,
+    "x": 22,
+    "y": 18,
     "desc": "神算子起草的真經說明卡"
    },
    {
     "key": "access",
     "label": "試煉二・用得到",
-    "x": 55,
-    "y": 25,
+    "x": 42,
+    "y": 14,
     "after": [
      "card"
     ],
@@ -1073,8 +1072,8 @@
    {
     "key": "owner",
     "label": "試煉三・管得好",
-    "x": 78,
-    "y": 42,
+    "x": 62,
+    "y": 17,
     "after": [
      "card"
     ],
@@ -1083,21 +1082,22 @@
    {
     "key": "stands",
     "label": "支線・論劍峰看台",
-    "x": 32,
-    "y": 74,
+    "x": 22,
+    "y": 60,
     "optional": true,
     "desc": "各派掌門有事請教"
    },
    {
     "key": "dove",
     "label": "支線・山門石獅",
-    "x": 66,
-    "y": 76,
+    "x": 80,
+    "y": 52,
     "optional": true,
     "desc": "一隻信鴿落了下來"
    }
   ],
-  "unlock_after_all": "after_areas"
+  "unlock_after_all": "after_areas",
+  "map": "map_lunjian"
  },
  "after_areas": [
   {
